@@ -1,9 +1,548 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-17T21:59:22.774718+00:00",
+  "attempted_at": "2026-12-18T01:28:18.630991+00:00",
   "markets": {
     "kr": {
       "news": [
+        {
+          "title": "다비오, 코스닥 입성 첫날 141% 급등",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9hVGRGMl9zUzNPZXZpZlptREZ3LUdLYnQ3SmxPMUF0dHZhcmR3MGQ2N0dKQlgtMjFRV0Y1Yl85ZVEyTVlHRmNZT2ZyeFRHa204MVdCc2M4T2Q3V3hzRkNQRC1IUWhKei02?oc=5",
+          "source": "뉴스포스트",
+          "published_at": "2026-12-18T01:22:14+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "외국인, 코스피서 10거래일간 12.9조 순매도…반도체 팔고 2차전지·바이오 담았다",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8ybUxET2QybUxmRTZScnpMRXo1ZTlsLTZXLXpHLWFYZmhwaUY2VV9lMmFZRHFQalloMEstdDd4R0w1Znp5dXg5SlVrcEJfYmZ4bWlOa3hPUGY3ZFU3N0hIeEZxX1M1RWZ5ZUZV?oc=5",
+          "source": "뉴스인",
+          "published_at": "2026-12-18T01:14:38+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "외국인, 지난달 국내 주식 20조원 가까이 순매도…3개월째 매도세",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8tSUEtYTFBbFJxUmpRTG80U29zTFRRSWtMR1pPdFh4RjdKU0xlS2dMdVU5RTJLa3RkLVl2SVhTYl9reUxPUXQwaU9OMDhtVHJ3Ym9QajVWdENLUUd6LVFxM0FzNjRtaWVYWXVj?oc=5",
+          "source": "BBS불교방송",
+          "published_at": "2026-12-18T01:13:02+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "코스피, 나스닥 급등에도 장초반 5100 보합권 등락...마이크론 하락 영향",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9BN1dneWRrUkk3SEc4NEJKT1hyYk1zd25HeWNHNzFHR3JtZFY1SzBkZHJrYlFKaGNEWl9lUmIzRmJKSnFINWlEblU1LUVwUjJmdUpCbjhWcXZxUkplWC1rbzdwYWRlSnpsR3hVbktHeHhyQQ?oc=5",
+          "source": "오피니언뉴스",
+          "published_at": "2026-12-18T01:11:01+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "'삼전닉스' 반등에 코스피 5,200선 회복…기관 순매수 전환",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0zck4zd0VCRjBlSVRKVnBVcjBSUDRzbG9RLWVtQkdDeW15YW1vaHpONDAxUnRWYVBDc0J4NTk5N1RneVpwVFpVeHUwREhEdkkxbFh4T1ZuMDk4a0FqS0p6TkN6S1ZiU0I3UTlNUmhsQk0?oc=5",
+          "source": "연합인포맥스",
+          "published_at": "2026-12-18T01:08:00+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "코스피, 하락 출발 딛고 5200선 회복…‘검은 금요일’ 벗어날까",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XVE11WHZrN0ZXUXpvYU5HY1VGbHhWUGF3Y1dPVVdKNmJzcnVRLVloUzA3Q3d3aHBUbGk3eFk0QVZMRmwtd3dnSEFMQWFLclAzeFhvMzNnWVBvQXVsMFdvUGRfWVVPd2k3aXZ3eQ?oc=5",
+          "source": "뉴시안",
+          "published_at": "2026-12-18T01:05:57+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "[개장시황] 마이크론 시간외 약세에…코스피 5160선 보합",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5fWkNfelRMTk9qRlpYY0ZnZ3FjNDRKYy1aelZ1RDdFYl9UN3J5SzF3Y2ctM09FMDhpSHlSMDFEV3ppMHgxaU9yU2Znd1ZUanlnbmZ6eDBaYms2M2xDaTBvblBDWTNUUVk4?oc=5",
+          "source": "자본시장뉴스",
+          "published_at": "2026-12-18T01:03:03+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "코스피, 개인 순매수에 5,160선 강보합…삼성전자↓·SK하이닉스↑",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1URFl4bG1wYXBvQ3B3RzQ3ZXJVRWVVUWxxMzRHYXN0LUt1Wi1aNnRDalZUZ2F4Y2pWWVFzMk5paDhTSUw5eGFhTDZ6YlZac3ktcmZnMHlydV8zX20zaEE?oc=5",
+          "source": "뉴스투데이",
+          "published_at": "2026-12-18T01:00:00+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "[개장시황] 반도체 상승 전환에 코스피 5200 회복...양자보안·조선주 강세",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8ybnMyRzd1M2tHWnBoQTZlbkN2bDg3MDI5LXN5SVNKWnRlWG9fVC1pNnZrWFltekJLRm4yVG8zeXZfbUtGbFVMQXptdUR1VzI2UnNqWW0tRWV0UQ?oc=5",
+          "source": "한국경제",
+          "published_at": "2026-12-18T00:55:58+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "코스피, 美 증시 급등에도 보합권 등락…외국인 11거래일째 매도",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QMThkNVA2N3dFeExWWmxFQmppdndzZ2hfZThXNHdtdkYzLUJwZTNjbGtCRVU1M29JQS16TFctdFFmQ3JJdDBRckgwZ1JXZmdjQ2otZExJOUhaR19fWGFNd0lOeTRnaVIzWmxVcEVHVmrSAXRBVV95cUxOdDVsNkIwTEFhNVRTZjNBX1NpdGlpUGRvUzVTWmFibmY1Z2tUbmVsTHFkc0g1V3duUUhQYjFWNEx4bnBaTWxiZ1JGOGFfVWQ2cHNnZkwxajRFdzZGaG1XM2UzeERyQTBqWEVuV29STW4xdzlVbg?oc=5",
+          "source": "산경투데이",
+          "published_at": "2026-12-18T00:54:48+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "비앤비코리아, 코스닥 상장예비심사 통과",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0xRzdtUVFLTEpvdVBMaDdJbjJjdURJNkNscW9nSFBuMjIwVzdtZ2swaDhkNDFMZ0pSSXdVMG16ZVladFBoMDJUU0t4T2M1Tk4xR1hzNEhHT2ZiQVpqMmRWMWRQdw?oc=5",
+          "source": "코스모닝",
+          "published_at": "2026-12-18T00:50:51+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "뉴욕증시 급등에도 코스피 ‘제자리’...삼성전자·SK하이닉스 보합권 등락",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE00VVo3WkY3YldrMzBxT081MDdDaTQ3YmlyM25rVWtYQlhwLVd0M3ViNzNmMTRtUHRRaUR4VUIxcm9oVXlMOHp5OVJldmVSMUJUSTF2dHJDWFBfLUppMGEyUGpTZXJCSDA?oc=5",
+          "source": "M이코노미뉴스",
+          "published_at": "2026-12-18T00:48:12+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "코스피, 美 반도체주 급등에도 약보합 출발…마이크론 시간외 급락 여파",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4TklpeUNkcDdxMGpLSEdQTm1iOEJ4cGxEdnN0SV9tNVRPanhNYXg2NzdDd0ttYkdSalk1ODA4S1JyM002Nk1JYzVaNFN6S3FfbWEyYU5EanRoa2hGR3ozMFZXaDFDV1lNMkF5Nmh1QlM?oc=5",
+          "source": "연합인포맥스",
+          "published_at": "2026-12-18T00:43:27+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "코스피, 美 반도체 랠리에도 5100선 횡보…외국인·기관 '팔자'",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE12T2lqMmgzTTFOdmVKaUNVNWZfTmxjdVZUYTVoSU9ZVEZoRl9sSkZyczhrMGRTOTZpM1g2cTd5RTlTekRMQ0x5N2lsQ205UGNJTTE1c2RkSTVFamxwczRHY2szV09mM0NM?oc=5",
+          "source": "녹색경제신문",
+          "published_at": "2026-12-18T00:42:44+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "코스피, 약보합 출발 후 상승 전환…5100선",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4xZW1udFdtRHBnVWhEdHJkQXNfbEVocGRJUF84UFFBOVpJeWRNTTBBekpXeFBVQkpRZ2FVaVdiVmVzbElQckZSek5zR1lTaWNUSzBvS3hEd2U2N1hlaFVLbg?oc=5",
+          "source": "아시아경제",
+          "published_at": "2026-12-18T00:38:58+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "\"삼전닉스 20% 이상 오를 것\"…전문가가 손절 만류한 까닭",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9vcnFabG9iQ05wbU94eW1wVnI2NHd1Z0lTeHc0ODBaMnE2dDR3UDhpRkJoMHc5c2t4dndUNjExZ2Zad1RkclprVzhFNEtyenpITjZWNXQ5aUVPdw?oc=5",
+          "source": "한국경제",
+          "published_at": "2026-12-18T00:38:57+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "코스닥 750선 회복…로봇·조선주 강세 속 반도체 혼조 [이 시각 시황]",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5vM0Rmek1kZVJFQ1AtazZMMFNwWmNyRlM4VHBGLVFVbWtIZ1VpY2lKdC14WFVScFQtS1lBRlVZR0xselUxdG9mM255YWw5dnIzcXR30gFYQVVfeXFMT2lmU21aYy1jamtXOWRDN2tVRUl5cFlhVDZsTGVKbGdPZ0NPa3hWaUNJSDNoNkp4YzE1UXJVYVdBY2E5c3RUUDEtY1g0Y2RxNFVZQl8tXzJCZQ?oc=5",
+          "source": "SBS Biz",
+          "published_at": "2026-12-18T00:38:00+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "코스피, 보합권 등락하며 방향성 탐색…코스닥 1% 안팎 상승(종합)",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1iRGgzVk1oT3RFSy1xRHVWNU5rWkVPUlJIRExuU0swakZ0TG9HOTVBUWZxdUY2RUtjMjJNYnNOc1ctQkNrZzI4U1VFTXBXM1g1VWc?oc=5",
+          "source": "매일경제 마켓",
+          "published_at": "2026-12-18T00:37:41+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "美 증시 급등에도…코스피, 5100선 약보합 출발",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0wZ1lPQlRIYW9TZmo0UjVQRG1UWTEyN1RyWWRhM0FxTzFaYVFFQ2M3ZThVSDBnamNOUTBBUk1nNnZjdVV6WThIeG8xRno2Zw?oc=5",
+          "source": "전자신문",
+          "published_at": "2026-12-18T00:35:57+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "[포토] 美 AI주 급등에도 하락 출발한 코스피",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0zWWJDalE0YUxUSG9VTEdpNWRjbHUzZmpScEprZnZBWTF6RHBxbWQ5RmF1bFFvWGlscHZQNmhxbFlhUl9TSXhNd0tpQVAwNld5NGt1RmdqQjlmVGkxSmRxeA?oc=5",
+          "source": "아시아경제",
+          "published_at": "2026-12-18T00:35:31+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "코스피, 장 초반 상승 전환…뉴욕증시 훈풍에 5170선 회복",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1qZTB3SWtfWWg1dnRKdmp4NGR4MFBxS1pCS2lPUUlyOXJUc2hyN3F3QlZtN1N3a1RRNjBGeFlEd2J0MWt3enZkSG1KS1ZQZ1Flb083MUpYY0I3aEFBQnh0NGYyWlNUdUh5VDRNdjVZdHZwQQ?oc=5",
+          "source": "인더스트리뉴스",
+          "published_at": "2026-12-18T00:35:16+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "[포토] 소폭 상승한 코스피",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzN05RcHpubk5udXdLNlhNVGhwcTdvVXkwb3FTZndOMlVHWHc4OFEyRDJnbVBENHBmRVhzbXpHRjJ2ZnVyVXVGaS1mTzVVcU12WXhYS2llNGdUcnFBWUFLVg?oc=5",
+          "source": "아시아경제",
+          "published_at": "2026-12-18T00:34:14+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "[속보] 코스피 하락 출발 후 상승 전환…코스닥 0.86% 상승",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wOW5FS2RvQWR2LW80eXNlUktEQmNjNi10dnl1NVdHUG0yUnpXYWFJRVFCcGNhSV9DSzVLT3ZqemFfb0V4aTczS0ktUnVkeXNMNUZpeTV5MEQ5SDh0QTFNVmdfT0JRN0E?oc=5",
+          "source": "강원도민일보",
+          "published_at": "2026-12-18T00:34:04+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "[포토] 보합권 등락 이어가는 코스피",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE52VEhvaWdNZEk4dFZMUjgwa1ctU0R1STlTYm15ckYtWjhtcmRGa1FQTVo3cmxRbzdVVk1xNDN3X0tSSEhubzNDQlJHRjMwQlFQcXY1WU1tZkJMaE1BRzZkUg?oc=5",
+          "source": "아시아경제",
+          "published_at": "2026-12-18T00:34:01+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "[개장시황] 코스피, 美 증시 급등에도 외국인 매도세에 약세",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ZQ3FpbkVlemJfVmlvNzBZNEoxdW5OY2pRMzh6aFdzYUlTNDFMVzd3RjRBdDg5cjZNX0V2aFQyYllVdy1wZl9XMHpiMWhVN05sVURReWl5NGVSVnJ5?oc=5",
+          "source": "뉴스핌",
+          "published_at": "2026-12-18T00:34:00+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "“美 증시 폭등에도 힘 못 쓰는 코스피”…외국인 11일째 순매도",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB0ZFVnbXotRm9iZGlQZ003NHh3VWhkY3VfdXV2bnJhM2NCSFU3NGU0QUJmd1dIRkZvWHVRa0pOTlgyYUZISkhHVEdCZ3QyOEhkV195OHdZS1UzbVZZR2FOMWt3?oc=5",
+          "source": "디지털데일리",
+          "published_at": "2026-12-18T00:33:37+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "코스피, 내림세 출발..코스닥 상승 개장",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5sbko2Nl9Oc20tMWJXNHBQRWJSWDVXcTd6VGp0N1pfbWxaWkdnNnpZV1RNNjdvdEFrOGNISXRvOHVkTFYwM1lXRlpQTzNlLUhfWGJpOFMtc0NsVHBpbnRlVjdyX3FZSEo1V2tN?oc=5",
+          "source": "한강타임즈",
+          "published_at": "2026-12-18T00:33:01+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "美 반도체 훈풍에도 코스피 '눈치보기'…금요일 급락 징크스 깰까",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1VSWVUczltUGZlT0U2NUREZndDb2liUWtCZXpXb01yZ1B4cGJxaVhkVkN2QVZnS0NtUGYwUFNzaFU2SmEzRXFnZnpwb3ltUG5Qb2RHaHRtbzRnaWw2ZkVyM9IBeEFVX3lxTE9vbzV1YTk2aWdqOW9sZ1FEb0pocHdJU05MUWZYYmhuckE5NjkwNl9EeTI5T2lGakhCOWI4alY0aWlmMmw0M2d5TEpTU29mbDdySGVSSE11Vk9Jdk9LSU0xVS1pdndHTEhIU1YzMFRaWWJiX191SEFnNw?oc=5",
+          "source": "뉴시스",
+          "published_at": "2026-12-18T00:32:31+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "코스피, 미증시 폭등에도 '마이크론 반락'에 약보합 출발···5160선 등락",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8zUUxoRkhpTHcxRzctMGQxZDVnQWxFa0lDSVZnUnAtdGhEVHF2S2pyd0djMnU4RFZ2MFZucGJvZXp1elZnOXR1cWlrdEppektjZmplTWJUblRCVGhTSkRrRTV5eTJWYWYxN2c?oc=5",
+          "source": "서울파이낸스",
+          "published_at": "2026-12-18T00:31:45+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "[특징주] 다비오, 코스닥 상장 첫날 공모가 대비 68%↑",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE94ZnY2azk1TDJQaXpmc1NBMWUxRHkyVjVTczROSDByQnBLbk95eUw2c0FpX0dmX0Y2U18yTndmNFlpSlI1WEFVZV9ZWmV6OHNIMGJrZHJkYTF1ZlZ1?oc=5",
+          "source": "뉴스핌",
+          "published_at": "2026-12-18T00:31:00+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "美 반도체주 날았다…'삼전닉스' 엇갈려도 코스피는 상승 전환",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1RV3JETGZSRnZoY052RmNCV1Z4LWQ4ZE9nZnhzbFVJTllCWkVYM3ItOWJXWXpLSGtSVnNYRm5hWVA5WHl4T0tWSEJ4VHk3cUI0N2Nrd0R5MVJEd9IBVEFVX3lxTE9HT29rWmFIbGVoN21jTk9TT3NJLVc1bmRCWGJWRXJHblRUTWZGeFVQZ0JsS3ZLWWFTaG9XcnpZemd2REFYWDE3WE9ncjZPRGpKbXNjQg?oc=5",
+          "source": "더팩트",
+          "published_at": "2026-12-18T00:30:30+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "코스피, 5150선 보합",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4yNVprTkRfOTRxRVhmUkNQZXhodEVGcHVpUnFLSjI4eUNfXzFNeU5NNk42WUpTTGJmMGRDNmU1OWlIZ2FrLTBtMFBSWXhnRk00eFRqODVxTzE0R0Zm?oc=5",
+          "source": "뉴스핌",
+          "published_at": "2026-12-18T00:29:00+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "코스피, 美 증시 급등에도 상승 제한…마이크론 실적에 발목 By EBN",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE41cDFzMWFrNkhXOWRXMFpDekYzOTFGT053WU9jdmxMbXNydEpHcGNSc3NTbG5PNnVKeWJlNmpTS2x5Z25Ca3dDS3IxOXh5X1luZlptZTZ5NTZ3Ry1BdnRrU0dkeDFRNXluRGJVc2x5UE8?oc=5",
+          "source": "Investing.com 한국어",
+          "published_at": "2026-12-18T00:27:00+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "코스피 회복에도 내 주식은 제자리…반대매매 현명하게 대응하려면",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYRTVDcUZkLXN2SUsxekJsS2NGc2xESW9PNmZYeFdCLVIyZEJ6SHVaRERUTHZ1dzdlRnNGSVdKaEs4WmxLMXByQkw5RTRUZ2pWLTZXd3daVE54UmxaTjRxOA?oc=5",
+          "source": "아시아경제",
+          "published_at": "2026-12-18T00:27:00+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "코스피 소폭 하락 출발 뒤 강보합‥5,100선 등락",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1oZmZfZHVFX2tCMF81N1VqYVlVUWRQR3B5SzRLUmVfTVVUMXhMM0gyRHBwNkFBM1o5UmYwN1diZk1BTjliSUg0ZlBNNTU5WmgwaGN4UEhzRTRpWEEzSGUtWExaWi1DYUZmWnc3RzNJejRFcEw0QlHSAXZBVV95cUxQX3g4NGROTHlON3V2ekU1OGVBaHR1WmlycWhmcTNDVDdfcWdGaGE3eVFtcEx5bEVUeHFUUTdQeU1YVlV3QVdyWVQ1ZVYydEpFbVdxa0xLMjJKVlJVOEh3RzI2Y2RYbHI0cHJ5T1NCOGhaRUZWLXdB?oc=5",
+          "source": "MBC 뉴스",
+          "published_at": "2026-12-18T00:26:18+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "마이크론 호실적에 美 반도체 강세…코스피, 약세 출발 후 낙폭 축소",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVG1oLVVBU2ZPTHlEYzVzT3RxY0ZaTHdXNHhiZDJZY0FJSmVmdlQtLWVqME56UGRaSFFOMVhaVlhHWUZSRDhEdlExWEYwNTRiZFN1MzhObW5KVVdtaHhuYmpTdU56QUU1Rkswa1NQUjdtbGI0TWJaekQxTHN4R05nSHpEb3I?oc=5",
+          "source": "글로벌이코노믹",
+          "published_at": "2026-12-18T00:26:05+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "코스피, 미 증시 급등에도 강보합..마이크론 시간외 급락 탓",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5RV2Z5YUhhelZ6S3dPb01Wb0ZhYlhrRHVLUG05UF91dktIenZuNmVLX01iNU92Zi1vd0hmSEk0WVdaM3FGTnJWa25EVUl3V24yQUFmcnVuYUxfTXMydmVN?oc=5",
+          "source": "스마트투데이",
+          "published_at": "2026-12-18T00:26:00+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "[속보] 코스피 0.37% 하락한 5134.71… 코스닥은 상승세",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5rZmg2V2FhRy1VZ2Y1QjlRWG9aWDJ2U0U0UlBKX1hnbW1JNzJqZE5WdlJRX3RtQml5NTlmWnh5VWpadHlDd1RQeUNhbWNIN0M0eTBXMXdyeTdhREVEQlBoV09wQUFpcC1sakI3TGU0RdIBc0FVX3lxTFBpNDhlWlRDZ1NBaUpMR3c2UTkxdGNkby1zdXpBV05ySVJoYzlIQ0daZmZSV0lmZXZRdkJpVG9hcHlwakc1U2ZXNlJ3dEdCcjhTTHJac2xKckcwZzREc1VVb1pVeHN0cjVzTEtRTkxROUV3ZjQ?oc=5",
+          "source": "대전일보",
+          "published_at": "2026-12-18T00:24:00+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "코스피-코스닥, 소폭 하락 출발",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5uYkZrUWp3Qzk4UlJSVVlnekFpVjNCYkpESXlDWjhNeUo0b0dPYUc5aGlxVWVvYmRoVDE0em51TjdEeFNhTW5hdG9nVQ?oc=5",
+          "source": "뉴스1",
+          "published_at": "2026-12-18T00:22:24+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "[서울데이터랩] 코스닥, 장 초반 0.85% 올라 749.80…개인·외국인 동반 순매수",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5nc2V0SkJyekJhOUc0bFljajQ5dWVtWUlBNHJfMGFFcS1lOC1Oay1Zd0lKMm93M1ZyVkhYdHRMN3hjMnhlWU5YZUd6U1VIVDJJdFdQZWl0X1NybDFfZnNZXzZjQQ?oc=5",
+          "source": "www.twig24.com",
+          "published_at": "2026-12-18T00:21:21+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "코스피, 소폭 하락 출발…5100대서 상승·하락 오가며 혼조세",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBxdk9FaDlEdmRfaFRxSGZtdGNkTmYxaTdrTlZoenkzbTJCMHBCZ0JDaGJiekFaYUc5X0JpTmNIUmY4TVl2d0RLcnQzTFJoeVV1aTQ4aDBBeVRmclVEcjJXV2cwcVF6dllBUDQ3aWFUdw?oc=5",
+          "source": "전남일보|진일보",
+          "published_at": "2026-12-18T00:20:45+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "코스피, 마이크론 실적 전망 부진에 혼조세...0.16% 내린 5145.57 출발",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOHUzaUFYcVF4U2ppZ2tER09taV9xUWpYcFgtT1YyS2pBT3I1SldmRGFGRENjaHVZRHl1UUZfUzdiN3lhYzdMS0U2al9JT1R2WTZRNkI3M3RzcG9wRnRSWDg0c0VXejNDQWhQYm4xN1FOZF9VRWlfZXhGd2g3cUFVN056MDlpQm5jeF92Y0V1Y25vUmVkSFRMT1cyWG_SAZwBQVVfeXFMTzh1M2lBWHFReFNqaWdrREdPbWlfcVFqWHBYLU9WMktqQU9yNUpXZkRhRkRDY2h1WUR5dVFGX1M3Yjd5YWM3TEtFNmpfSU9Udlk2UTZCNzN0c3BvcEZ0Ulg4NHNFV3ozQ0FoUGJuMTdRTmRfVUVpX2V4RndoN3FBVTdOejA5aUJuY3hfdmNFdWNub1JlZEhUTE9XMlhv?oc=5",
+          "source": "Chosunbiz",
+          "published_at": "2026-12-18T00:18:00+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "코스피, 마이크론 주주환원 실망에 보합권…삼전닉스 1%대↓",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kWWJyU0toUktJT2gyaEV5MEhWT1dJeWtwV2Z2QVlFTXdYUGVGNEE4VmtYcGF2bTNoLXFZX0ptNmMzcnhyYVhNWVdjMEI3cTZlenVTUnBiTW51Zw?oc=5",
+          "source": "한국경제",
+          "published_at": "2026-12-18T00:17:57+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "힘 못 쓰는 코스피…美 반도체 지수 급등에도 보합권서 혼조세",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9qd1dHeHE4dlh0aTE3MWc3ZXMxOE5lSmVhLW14eGV0WGg4WHNIRGZhRjlLd3J0RHJvSnJsdGdJRzFfWllxRER5MHBUYzhfU0oyT2ZTYg?oc=5",
+          "source": "이투데이",
+          "published_at": "2026-12-18T00:17:00+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "[특징주] 다비오, 코스닥 입성 첫날 장 초반 80% 상승",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MUVFNZE13ZjBGM2p2Nlg5VDBWd0doMndJMzAwWUlhS1NMNm4wd0xIWk1YNHBILVNDVk9rejFRaDhzcm83MmEwMWNIWE1GcmhDcTVWY24yNFR2UFk?oc=5",
+          "source": "에너지경제신문",
+          "published_at": "2026-12-18T00:16:53+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "\"6개월 하락한 코스피, 거의 다 빠졌다\"…삼성닉스 20% 이상 상승 '장밋빛'",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB3YjFqRGpsRmVQX1FEMDMtdlFWemhLWjBxZ2M4cWxyc0U1eTY5Y1BrZnljV19ybGl1U1dUa2FZaTBCRU5YS3NaeWY4YjF1allQUXFqRkt0TGNfMkV3bWhPU1NR?oc=5",
+          "source": "뉴스1",
+          "published_at": "2026-12-18T00:15:35+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "[속보] 코스피, 0.16% 내린 5,145.57 개장",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBISnlPZW9POG9uSWtnc210UnE3X21VRFk1RTlCVU9KZ2cxVndqVy1IWHBjbEJpak9KcGFmRm42WDZyNWR2dm9jdjk0OHFOSGpzcUtTakR4R1BRLTlSLVE2NzdXN21nNVU?oc=5",
+          "source": "연합뉴스TV",
+          "published_at": "2026-12-18T00:15:00+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "한국장 브리핑(12/18): 코스피 5,153.66으로 5,100선 회복, 야간선물·EWY 급등 속 5,192.30~5,210.00 저항 돌파가 관건입니다",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQm1rbkxyVkZEaThKNXliMGNNRFJhc1VSVUJha0YyMFdwOUtJN2NTSWlkcUxiOXpVRlNEVkhNTVE3RkNiek8ybFoyY0hkQ3VlZE1HNEMwNTFWUXRmTjc0QXpLaDd1WW4xeE41TzdkcFN2UERBZ2tPTFU5VW1yYzZ3d0Z2MlMtSjRSQzBPMHNQOXRlV3RreUE2OWVtSQ?oc=5",
+          "source": "네이버 프리미엄콘텐츠",
+          "published_at": "2026-12-18T00:15:00+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "코스피, 0.16% 하락한 5,145.57에 출발…코스닥은 소폭 상승",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91UzZUY01TSmlwZTF5cEJzRHo2c3BaV0VmaGRmZXZLRTNQZXhoUjZQUU01c3hxa3RQWWYxeFQtTjZxUS1haWJxT0V0V3MyUVgweE1uQnktRldKSE4tWXdNaWZjYTFVcU0?oc=5",
+          "source": "연합뉴스TV",
+          "published_at": "2026-12-18T00:14:00+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "외국인, 11월 국내 주식 20조원 가까이 순매도…보유 비중 33.0%로 하락",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAyZVVFZ0FsM0pvZEU1N1pmeFRLWmJWd3ZGUF9kTF9SdzlPbWF0cUNvcmxNUGVsMGplZktWVjkwTjlXWHB4Z0dnMnpjSjgwRXJTRXdJMQ?oc=5",
+          "source": "타임뉴스",
+          "published_at": "2026-12-18T00:12:18+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "\"다음 주 코스피, 저가매수에 반등 기대…상단 5,800\"",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Jdkh2TWN6Vk8zb1pUZm1uaVFfS0ZFaE92VkExWWc0eTQ2OVRMcVN0VTdjZjdtVWxkZ2NWbnJKOXI5QmFNbzJUUUlwbTlUemQzby13OGpfR3AtWVdkalE?oc=5",
+          "source": "뉴스투데이",
+          "published_at": "2026-12-18T00:11:00+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "다비오, 코스닥 상장 첫날 장 초반 70%대 급등",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NaVpyYWpVYWc4WUljSWlMOG9LeFA3d3A3Wmx1SnJhTGRUOFdqUkhwcjdvNm9idlJNbW9LYnZMTl9raEczUHRGZ1R5emJiSUVnTkE4aGw1M3JHdw?oc=5",
+          "source": "한국경제",
+          "published_at": "2026-12-18T00:10:51+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "[개장시황] 코스피, 8.09포인트(-0.16%) 내린 5145.57 출발",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5BcFhZWkZlblFfd0RjODBGeWVJSFNzZmxoMl94a3NpVlY0Yl80RVJQTlNKbzBIa1hudWpRdDVCYzJ1NEtkMFFxck1rZGYweWtnS18yM25RU2dIVEdiREREYUJJSHJDWGJ2WGhN?oc=5",
+          "source": "라이센스뉴스",
+          "published_at": "2026-12-18T00:10:09+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "코스피, 0.2% 하락 출발 후 보합권서 등락",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFByazBVSDZ4WDFuM2NBRHpqazJCQnJERHlDN3RTb0oxLVJBak1yNWhzZXp5R1RnV0thaVdON19DX3QtQ1BkVG5Za1lPTjhZZlkwOWViOTFVcXhGUzFmSTlSSWJpaUFTM1Mtc2FheFE2ZzBSQTBw?oc=5",
+          "source": "부산일보",
+          "published_at": "2026-12-18T00:08:41+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "[개장시황] 코스피 5130선 약세…코스닥 상승 출발 후 하락 전환",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1VOGhNdnlwSnM0RDYwRDA3dnhvVm8zN3g1Q2JMZU5yeFpLU3JPeWxOd1Z3UFFNbEgyZmlXV0xwbjdwZ2tNOVlqT1dnRVFrTUVvRDdhSXBrSXhnZw?oc=5",
+          "source": "브릿지경제",
+          "published_at": "2026-12-18T00:08:00+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "코스닥 새내기株 다비오, 상장 첫날 80%대 상승",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBBNGdKdndKSHIyYjR5bThsNjE0N3RXZGN2cXFUQ191cldqektaMDNNOFExS2l5VFFNb05GSEJaRUw2R2ItMGd4cWFUakVNRDU5ckJKeFZiZ1RpaGh3UnZzaVN5dkcwSXlo0gFuQVVfeXFMTmNsMmFxQ0JFQkhSX01qbnRSYnN4US05b1RlSWZUOVJPUWlvLTNEV3dlNnZfTkxWWG16N2JGWjVZV3FtbFM1QVpSQUswaXp4UGkxZGFDUU14aE1zMVF4MEU2NDBpZFEtYUh1LVo4dHc?oc=5",
+          "source": "머니투데이",
+          "published_at": "2026-12-18T00:07:46+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "[코스피 개장] 8.09P(0.16%) 내린 5145.57",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPUmItU2pmZ0xwWE16V0RkTnJaQlROQ2w2MFFScG10bDN3TS1UZXVES2Z4SkF5ZEhtUXhlaUdBMHhmR0ctV2twaEZSYjg4bWNmNkhOa2tKaGVDQ1BUMlNHWU80dnI2dklHTkE?oc=5",
+          "source": "서울파이낸스",
+          "published_at": "2026-12-18T00:04:32+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "코스피, 0.16% 내린 5140선…코스닥은 0.55% 상승",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1MLVg5QXRVdEUyRzRCZEhmd04yUmdoYkRnc2drUWxKWG0tYTVLX1FJVU0yQnd4ZEN4M3JyWU1rWlZibjhwNnp0U0hScm5XQnVta2NjakJ5VzUtQ2Vfa3p0N1J6ZnBmUmx5R2ZBQVNKUDd3S3M?oc=5",
+          "source": "마켓인",
+          "published_at": "2026-12-18T00:03:15+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "[속보]미국발 반도체 훈풍에 코스피 상승 전환…코스닥 1.3%↑",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdG9QX3BuVVA4Z2lHQlpDOWZaRHNXQ0paNmd1aFo3NTR4LXJLcEtrSWo2MWdmcDlsdVZPRk1nckFlbE9yVEZGQ3NnUjJFRkR3Ri0zelpBS2FLMC1vOVVyQUE2NVE2cGNuSWdZTzRLZkEzREhyQWxpd252S0FqdEZfZg?oc=5",
+          "source": "이데일리",
+          "published_at": "2026-12-18T00:03:15+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "코스피, 0.16% 하락한 5,145.57 출발…코스닥은 0.55%↑",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ydzExdTE5SVNBVXAtcVU5N3ktcWhucy1aUm1UXzZvdFd0bGk4dElseUhicExzOFpCcjdyNzVYdEp3ZVFjTE55M0VXMzZhZ1I5bVdsUXRmYlN4dUd3NFlTY2xEQ1ROYlhzZGJ1djVKN0bSAXRBVV95cUxQc1B5S29UYXZ4aV9abWM5eTNzdTcwY2FaTGRCVHc2aWUyQmUxcm5URVZJbzdLZHp1NGFpamZPQUVGR3pBZ1kteGYtcjBIbE96dFhPMlpPRVRMQmhZbFl4SE9BcVRadWNWRU84eHB6eU5IX1Q3NQ?oc=5",
+          "source": "연합인포맥스",
+          "published_at": "2026-12-18T00:02:41+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "나스닥 4% 필반 8% 급등에 코스피 훈풍 부나 '외국인 매도세 진정 여부가 관건'",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zYVFzS25mcERUUGdBWFNzZGZWSmVYV2JYMWlpMGRNV0p1VVZGZEozTjJBMS03UUIwaHhJSXo1cUlPdnhMMzkwSnRYXzk4S2pUS0t0bE1GZktReDVCRE11aEpWSExSMEpyMEJkeg?oc=5",
+          "source": "베이비타임즈",
+          "published_at": "2026-12-17T23:59:32+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "외국인, 지난달 한국 주식 20조원 팔았다…석 달간 65조원 순매도",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZGRDRnFVSGE5UEhqdnFoSTJvNFlJNTFNUmRaQXBvMHhGSXFuaHY3QzFlM3NHbTdFX3JlTUdSUjktRzEzUDB3UHRJRVZUM3l5eGFPcGVMbWRrTElteUF1dVlrcnhQdngwVnBYTkdUYTNZTmNoYTVxTHFaY25ib1I5OVA4Uzd0cTNMM3h4UkF3?oc=5",
+          "source": "조선일보",
+          "published_at": "2026-12-17T23:49:00+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "美 반도체 '불기둥'에도 코스피는 주춤…사흘째 상승 시험대",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HS3ZTN0lsYThWOG1mSTlHQy15U2R0LXdSVDFIVHNKc1ZCazdlaDc4YTU3Y043TC1yTXh5ZTVTRUZaWDRDc1lOdUpqZEhPVzEwUjVTNlBfSVJVdw?oc=5",
+          "source": "한국경제",
+          "published_at": "2026-12-17T23:37:02+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "키움證 \"코스피, 반도체 훈풍에 상승출발 전망…마이크론·BOJ 변수\"",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9MRDhiNDVnSU0xOTN6NV9ZNFMtNVBtR2Fhenp3YklJVEQyTU9OVWs4aXo4VC1Fd0RyekU3Q2xxQkdvLThtb3JGU2owQkVqX0d4ekdJV2NIUFo4QklkajNpVlZzQm1lRXZ2YjJrLXNvZmg?oc=5",
+          "source": "연합인포맥스",
+          "published_at": "2026-12-17T23:27:25+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "[모닝 리포트] \"美 반도체 랠리…코스피 상승 출발 전망\"",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE95MTA2OEtNaE95M1RWYU1IQnZxZWtRT2dhNndTcE9MbnVjN1IwUmw1NlhlNlFXNmpFZVh0ZlJqN0trMTJ2UndHa05aQUhMZjhuWV9maGxodGRfY2hE?oc=5",
+          "source": "뉴스핌",
+          "published_at": "2026-12-17T23:27:00+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "전망｜뉴욕은 반도체를 샀다…코스피 5200선, 외국인의 선택은",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ORUY2YkZ0bjdnaGhRMENnSlRDMkphcGpNNVdYcWdfaEhlQjFWclpPSnhUVElmRnpOdjBYMEQ4MlJHSjYxYWVnYWlWUGVlMVY5VUd4TkpzWXEweUhKMEFqZ2I2bDJHTkFRalE?oc=5",
+          "source": "OBC 뉴스",
+          "published_at": "2026-12-17T23:19:39+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "[마켓라이브] 美 반도체 '불기둥'에도 코스피는 주춤…사흘째 상승 시험대",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1pVkRDMk1lUUViLW5SenB1RWFHcU83bzhPQVc2ZTdJcEdENXAtTFVpdWU4cm5BWks4TW03VXhwUjAxSmFQUG55SzhCdm1nWjRTd1lMMGZCTXcydw?oc=5",
+          "source": "한국경제",
+          "published_at": "2026-12-17T23:13:04+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "[마켓뷰] 美 AI주 급등…'이틀 연속 상승' 코스피, 반등세 이어가나",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9YOEd1cjgySzRfTndEeUxyMUZPZ05uMnlNNzZQdFZCRXVEbWZSTXdhbHR1eWc1OU1tdmJnTzctUmRaYW9ObjJ4elNEa0thWlA0MlE?oc=5",
+          "source": "매일경제 마켓",
+          "published_at": "2026-12-17T23:11:12+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "[AI MY 증시전망] 美 반도체주 급등에 코스피 상승 출발 전망",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4xckNFdk81bko3bklWSXZrSDV3QzU5enVuX09MWi1XN2x0dXhjTVVJdE1uV1VtVksxVTVKNFY0Ui1aLXd2U1ZFRExzNDlxM0J0NF9ZMjRMdUcyLURN?oc=5",
+          "source": "뉴스핌",
+          "published_at": "2026-12-17T23:11:00+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "외국인, 11월 국내 주식 20조원 가까이 팔아치워…석 달째 순매도",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hdWZJeERvTm9DbC1lRU44ckpGSUYyT2F5Y0VrbkpBeEh4T25NMUtwYm1UZUJGR1BIV28wMVF6b3FDRnF4OVUydnZ1LVAtUDV4aWYwZXAzR0dJWFk?oc=5",
+          "source": "경기일보",
+          "published_at": "2026-12-17T23:08:31+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "코스피 반등 이어지나…1400억달러 주식 매수 수요 주목",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPY2JXNUIzNkNoSHBrRktPczdBaVgtdS1VVzVzQXJ6T3c2bnZHdmw2Q1F2WHZKRU5xTWdyRGYwdW53WEp6WXhqNkRWRXR3VnNlVWE3ZHJyU29UblN2Ml9OUldmOC1lZ211MEJOSzd1aTVObXVmRFhVbUJJeldKdDFCRg?oc=5",
+          "source": "이데일리",
+          "published_at": "2026-12-17T22:57:48+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "11월 외국인 국내 주식 20조원 순매도···3개월 연속 ‘팔자’",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XWmF4dER2YkZfblQwcTZvbG9ZcFRiTEtzb0VrVFlVb2dIVW9oNVVxMElTamxVQzhMTnc2dDkxTWJDMUdLNlZXQ1FpTkNleEhjcWl2TDJVMmJDZ9IBX0FVX3lxTE1sVVZHa0xfY3dNTzRGVVVpbERqOFY1ejBMcVZXenJLalY4S1NSalpvakNyZ3VQQUprZEstUnNGYUtVSHUxLVpJQ2huT0djbWphTTB6QU5RUEZFS3otSkh3?oc=5",
+          "source": "경향신문",
+          "published_at": "2026-12-17T22:41:00+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "외국인 석 달째 ‘셀 코리아’…지난달 국내 주식 20조 순매도",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1fRFd4VmZyaXljakhXbTZ1bW5HbVBvYURqMEtvbmVrLVFfMEIxRGlJYXFGTzlYeTNsZVdPbEtFeTlNcGVQXzdNRVduc3haQVJJWWhvMzY3bmxnbGo0bkVwUWtUeGFIMlRoRUF0aUxnZFVFUDFrdmfSAWZBVV95cUxPNGJaeTd3a0F5aUdVU1NDdDdjaHpWNUg5WGU1aWhOODg5ZUZzNGVoM0dRSGZZb21BS0J6TkJOU01VVXV3OWRNbWxVWXQ2MExKcG50aUNuX0ZSWGZUZUJKUFFGQ0xLU2c?oc=5",
+          "source": "동아일보",
+          "published_at": "2026-12-17T22:29:30+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "미국서 온 좋은 소식에 \"삼전닉스 좋겠네\"…코스피 5100선 회복",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzZHhsZDFFWXV4ZThwZGVrd01vOGpYcmE1eloyeXJQczBPMmktZHRTLUFyWnpqSm5TRWFGdWdGVS1jTzFRNUJYaklGX3d6OXFYb2pCdnc3U1FTTkpEd2tTbG84ZTdxM2th0gFuQVVfeXFMTUR4UXd3MTB2Z1lOWldVQmh5Z3haSW1iNXdhU2pUUS1kSVVrWUM4TjU4cG5SUDc4V3dQd3JlX2UzTnJYYzdBNGFXWjctZWNWdmxMdk9tUk1kNjg0T1lQYkZGTXRaaXEzWWVtOEgwVGc?oc=5",
+          "source": "머니투데이",
+          "published_at": "2026-12-17T22:27:29+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "외국인, 11월 국내 주식 20조원 순매도…3개월째 자금 이탈",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA2QWpQZTgzdmhieHJMQ2hSV3BPQzVpOWRIRVh3SDBjaTdaLUJlaVJ4U2x2a0hMZGplcXNWX3RZR3RoRXk3T18zOEU3LUwtS1puYUdFbDEwdnlwdV9feTFKSmplcXpsb3BDUnBaUngxRjLSAXRBVV95cUxPTzRTOGJKb2RtcVduMDB4SkJEUVlpMW9vTHZUZUh4X0poNFFRcnN4eE5OQjVtUVhhd1lTQWNmbjRnR09tS2ZSMV9CazI5UXA0d2poRU50bHhyZUpsWUtjME5mV0xXTVU2T1FOdWdjX3l0MWZTWA?oc=5",
+          "source": "산경투데이",
+          "published_at": "2026-12-17T22:09:16+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "SK하이닉스, 20조 자사주 매입 끝…일 9천억 수급 공백 우려",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fSW9TLTNfTnJBWUIxbnRpa3BiR3p4bnZoZHYwaDdaYm5KOVJqMlFwbXVUbFEyU1N2S3F5b3Y0NE1aWS03cVhrWHQ4U0hDMkQzR1E00gFYQVVfeXFMTUlJclB4bFJoQWY2dlFGLVJTZUJCcnRvMEk0dUh2a2YwaG8yN29DS0o4ck4zQ0FkaXk2NkFWNXZEQ2Vlc3l5RWtSZE5DWmxzR25CY3czU3hndg?oc=5",
+          "source": "SBS Biz",
+          "published_at": "2026-12-17T22:02:00+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "“하루 9000억 매수세 사라져”…SK하닉 ‘자사주 공백’ 코스피 향방은[코주부]",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5maE0yMnVmNlZCY0laZkdhc0JPX1VPZ0hFQjlJV0RpQUdBdFZ6VVk2VHBvNDFBb3ZEZkUwSWZZWnRlVzN1OTdVRlBFbmFvSjh4N0HSAVNBVV95cUxOcGNnU1NWS0QtRmJKSmRyZjRRRjZLM002UkxWM2ZmZndlXzR0N3NPX0xyX29RRXRRMXlXNS05RUw2bW1Ib0R1ZS10S3lPUUF6QWdSNA?oc=5",
+          "source": "서울경제",
+          "published_at": "2026-12-17T22:00:00+00:00",
+          "category": "KR"
+        },
         {
           "title": "외국인 떠나고 개인도 지쳤다…증시 버팀목 사라진 코스피",
           "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50RVl4TlJVN21uaWUydl9xM21BUFJydFBpblY4VVdkSEJnem10WVBQeHpEbnZRakM1YndPZWxlX0M2Q011NTVjSUtiSmZDbjA0R29UbXVyWEFyZlJSZFRR?oc=5",
@@ -12,10 +551,59 @@
           "category": "KR"
         },
         {
+          "title": "외인, 석 달간 국내 주식 65조 순매도",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBnNm52czhaR2EzajdUVU9lSmlqcExWT1AwN3Rqd3N3V3JnOW0xemcyWU5EcWRiVW9rOW1zRnRVdTViZ2R1bVJKOE1GTEEtOVhXNF9YSF9rbmlLczRXOFJ2R25JQlNXeFVzZENPZDB3N09yOFHSAXdBVV95cUxPN1F0NmEwZ3RxYV81aWN0REJuOTltaE85ZmZIRDlRLWlCN1dNZnFJeDBKSFJlVndsMklrMGNZZXU2V05paU1jdldKZlQwZERxeVNOTXRuOC1YTnlIckUtM2gxQ1UxWG90dTdJdDNxRG41ZkxpZTNzcw?oc=5",
+          "source": "스트레이트뉴스",
+          "published_at": "2026-12-17T21:41:12+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "외국인, 11월 국내주식 19.9조원 순매도…3개월 연속 ’팔자’",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jaU1fdllQRFRvZnk5M1RodWdobmF6M3NQaWp5RnBsMFBhZFlKZE1jMWhnbEpkR1E0eVVCVkFDX3NCN3ZvYVFnODc3SDA5bFoyQVVVUVVkMV9jdFZManBMajZaOUk1Njg?oc=5",
+          "source": "연합뉴스TV",
+          "published_at": "2026-12-17T21:26:00+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "삼성전자 17만9천원 마감…AI·반도체 기대에 2.87% 상승",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBHdEhsMGRObzduOW80SVVjNmRMTFcyTjBGaEI1VURaTTZDWGY0QU1qelZ5T0p3VFFvZGxFZGlyV0RoWGNvckFCbXp6OA?oc=5",
+          "source": "재경일보",
+          "published_at": "2026-12-17T21:18:00+00:00",
+          "category": "KR"
+        },
+        {
           "title": "11월 국내 주식 20조원 가까이…외국인, 3개월째 순매도",
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MMnQtdWEzVlVCMlBKcmo4bGhvX05YaGxxMzdZaWhYZU1iYWluenpaUVFtUnBIakxHMTJjbm1WRzF4cHRnOTN5aEhCX19lcXB0Snc?oc=5",
           "source": "매일경제",
           "published_at": "2026-12-17T21:17:45+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "수억원 ‘예금’ 신고한 공직자…뜯어보니 삼전·닉스 담은 ETF",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9DYnJlZFJ2aUtOU2Q5dXBrUjhVaGwwLWczWEp2S3VGTk1XU0hrYUtVaWpXSEZpNEFTN21pZm5feVdaZ004MGc?oc=5",
+          "source": "매일경제",
+          "published_at": "2026-12-17T21:16:12+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "코스피 5150선 회복…이제 눈은 마이크론 실적으로",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GeFdZdFZNTEg3NTBNQkxOY28tOTYtOHNaSU41aW1OaWw3eWlBV1BXRDNZNTA0OW1vb29QdG52MFR2X25sSFdpb2duRlN3bUVwZ3plTEdzLUlyYUE4YVJHbzQxdlIxTUda0gFuQVVfeXFMT054dG9NdDFDbl9nV3hWTHZLbk9qblBCRDI5Tk1VWHc4TGE4d3pPbXZEaTlKdWxnQkRkQXRkMXFjTXBsdXhBTEt3QW9uSktoTWVEaFVHdDF5Q1RqeXBNNmY3RUUyc3k1ekVOaFhGT1E?oc=5",
+          "source": "머니투데이",
+          "published_at": "2026-12-17T21:08:28+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "외국인 올해 국내 주식 260조 원 순매도…지난해의 22배",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4ybXpzZUlmQk56YjFlbWx3THEtME1LNXdLcDZhZFZaZTJFZkNJTk9sRGRubjc3T3lyYTM4VUV2R0pUZjdrVU1UOW9fbTJGS01YZC1xYk5mVXlmblE?oc=5",
+          "source": "KBS 뉴스",
+          "published_at": "2026-12-17T21:05:07+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "[코스피·코스닥 전 거래일(17일) 주요공시]",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5DWXo3dzNnalNuX0poSzk5X0VkYVFEYUlUWUphOEh1NXgxMGpYRUJsS3JzWEFPcGx0cXpCTDQ3TEtpbGVUTWozeEd5cV9ja0FvQjllSmw0YUJJclQySUs2UtIBYEFVX3lxTE5DWXo3dzNnalNuX0poSzk5X0VkYVFEYUlUWUphOEh1NXgxMGpYRUJsS3JzWEFPcGx0cXpCTDQ3TEtpbGVUTWozeEd5cV9ja0FvQjllSmw0YUJJclQySUs2Ug?oc=5",
+          "source": "연합뉴스",
+          "published_at": "2026-12-17T21:05:00+00:00",
           "category": "KR"
         },
         {
@@ -57,6 +645,13 @@
           "title": "외국인, 11월 국내 주식 19.9조 순매도…3개월 연속 '팔자'",
           "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5SNlZ1UnVGTThBRWFldXZRVGhOV0h6d2tTaFMxQy11QnhSSF9PQW5rNmRrcU8xcU9LOVRxZGJVR05Fak1UaGtTSXFBbnNpN1dZSjdYRk5OaUdlU0VE?oc=5",
           "source": "뉴스핌",
+          "published_at": "2026-12-17T21:00:00+00:00",
+          "category": "KR"
+        },
+        {
+          "title": "외국인, 올해 국내 주식 260조원 팔았다",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9mSTl0LVhYMGJwaUluSHdqeDJXU1dRQlEweUQxa2lmeXlQX3dhUG5jMDR2aDZMYmZsRGxkQjFXbXVHQTlDMUViS0JZTkMtcUxqTmp2SnI1MDg3TlNnUEtfb1l6c19QMEZj?oc=5",
+          "source": "www.ebn.co.kr",
           "published_at": "2026-12-17T21:00:00+00:00",
           "category": "KR"
         },
@@ -108,635 +703,40 @@
           "source": "JTBC",
           "published_at": "2026-12-17T20:07:02+00:00",
           "category": "KR"
-        },
-        {
-          "title": "미국서 온 좋은 소식에 \"삼전닉스 좋겠네\"…코스피 5100선 회복",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzZHhsZDFFWXV4ZThwZGVrd01vOGpYcmE1eloyeXJQczBPMmktZHRTLUFyWnpqSm5TRWFGdWdGVS1jTzFRNUJYaklGX3d6OXFYb2pCdnc3U1FTTkpEd2tTbG84ZTdxM2th0gFuQVVfeXFMTUR4UXd3MTB2Z1lOWldVQmh5Z3haSW1iNXdhU2pUUS1kSVVrWUM4TjU4cG5SUDc4V3dQd3JlX2UzTnJYYzdBNGFXWjctZWNWdmxMdk9tUk1kNjg0T1lQYkZGTXRaaXEzWWVtOEgwVGc?oc=5",
-          "source": "머니투데이",
-          "published_at": "2026-12-17T19:24:47+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "코스피 23% 폭락할 때 수익률 243% 대박…대학생 투자왕 비결은[부꾸미]",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBadFZBYkpIQ3hha094OUliLW00VEFKd1JBclRzQk04Smp1WUU0eFlTNW1rNUNyMmtUTC12NmFVQV9uUFhPaHpBZ0dsVmgxSi0wY1BmcTJLc1R1dFdPeldKekFBRENQYlFL0gFuQVVfeXFMUHRHODgwU3kwQXpUOEY0Z1o5Y1oxOVJ1Y2lscWZjTWpBSWRGSVZ4TkZDdGpkUE84dEltYTNUVVh5dGZEVno4RXdRS0NZWjlpZ2plamlGb285ZHpVVV8wTWNsRGo1ZUdrSDlIaXJldmc?oc=5",
-          "source": "머니투데이",
-          "published_at": "2026-12-17T18:30:00+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "비대면 진료·코스닥 상폐 완화…'규제개혁 장관' 된 이소영",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tMFZXWmx2aWEyQ19kYS1Pa2s5c0JLV3BmbFREbWpEazVMWHRvZUxPX2d5STdpWnJhVzJ1WkdJWlMxRnB2akRsaEJvY25WN1VaQ003OS1KcFdXZw?oc=5",
-          "source": "한국경제",
-          "published_at": "2026-12-17T17:37:00+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "[속보] 증시 폭락에 코스피·코스닥 '매도 사이드카' 발동",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Eamd2anVfYjhoY1JMZmlkXzFIbGVzeEozYWd1VFFzT0lnWEZWbm5XOWJuNHFjQ2xvYVctU2J4T1ItbHdRWWRwNTBkM3d2Z0ZwOGwxYnhZUDRXSkZXaDNLRUc1Sjh4SDlp?oc=5",
-          "source": "TradingView",
-          "published_at": "2026-12-17T14:22:15+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "코스피, 기관 순매수세에 2% 상승...5100선 회복",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB1al9wMzZ3aGluY0hLUTJqUy1RWHhmb1J3OUg1NTdBMGpyekxBSmU4b1VmbHB5X1ZJS0tvU1VQWFZ0UDVVTG9qU1A3TDFyaFdqdzRCdVU4LU80VjctRk8wem40TDc?oc=5",
-          "source": "베타뉴스",
-          "published_at": "2026-12-17T13:58:15+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "“오늘 코스피 왜 오른 거예요?”…열흘째 던진 외국인도 이긴 호재",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBhcHBUcGlSX3NTaHp4N0dVSVhBVzhVMHl4VHJNeTIzU1RSUmtuQmZYZC1GZ2puQW1HaDVvRDlKVFpISGJfUDZZQll4WDJBUTVLckE?oc=5",
-          "source": "매일경제",
-          "published_at": "2026-12-17T13:26:35+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "반도체 호재에 코스피 2%대 상승…삼전닉스도 강세",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JbHNfQVlMbWpGN19zYWVCQ0NZMENYc3JIeHZGT3dZVF9TbVN2a1g4Ym85ckxPU3lFcV9WaGdkOVBhVVRaQ2xVS3U2Ylc2Mlo4ckhtZ0pheUZHdEVrT3NiNF81T2dtLU0?oc=5",
-          "source": "연합뉴스TV",
-          "published_at": "2026-12-17T13:06:00+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "Micron and SK Hynix Stocks Are “Absurdly Cheap” Now. Time to Buy?",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMDRqZEt5ektjN1poakNYWXQwYnZVZTFKa3k1b2Rrb0xNZkp1XzRKOS05dU90OTU0VGo1dFhwR25pRl9MbVhWcHEtXzY3UFh0Z19OTjFhWnczdmFQdXhfRlB4MUtEWVRaWU5yVF9OV0J0bmd2Um5DdmYtRllyT1lnazJNbW9nUXBESUZOVHJiNGxfMms1?oc=5",
-          "source": "TIKR.com",
-          "published_at": "2026-12-17T11:55:01+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "[춘추칼럼] 냉정과 열정 사이… 코스피 9000이 남긴 교훈",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WZTBNT09YQVlkMnpZeFJPZ3B5Nmx4b3RxdHpYLTYxRTZFbi1zZm1QTjBjYzRaRjNUZm1uakxNSnY3Q2FuSjh1ZXVfTl95SlJrYnc?oc=5",
-          "source": "경인일보",
-          "published_at": "2026-12-17T10:44:20+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "SK hynix Keeps Sliding: Why J.P. Morgan Sees 37% Upside Even If Memory Prices Fall in 2028",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSDlLb2lSdlRENUxMdEhSMzcza2N5MUo3V0VxVEZwSU93Xy1lZzE2ZXFUd3JyNlYwRXFVSGNCWU5HcTVFZFNQWkttRnNXeEVLUTRzcDROSjZFUjhLdFM1SW5RaEIzUzJWS28wd0ptRzRzWmkzdFU2RXVkRF9zNHlHaUhvbnI5TnFYbllMc2NFWExDN2xqNXNlY3hxV1NzalVCTFZFN2I1R2VuUFBfWGlTU3dqUVRxVmM?oc=5",
-          "source": "TIKR.com",
-          "published_at": "2026-12-17T10:41:15+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "넉 달간 60조원 사들인 SK하이닉스…이제 누가 주가 떠받치나",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAwS0VXSDJ2bUt2anB5SUh4d243aGFydU9PSXg0YjIwUC12RGVYM3kxZnVnQ2hPVGc3XzZ6aFg2M2tQN0t6R0R0d2ticFh6NFVXc3kxU0VrY0hGTkl4emZ4ZDhSYW0zSlhHQl91d1ZsNmg1aUnSAXdBVV95cUxQQ1M1Z2huLTdweml6X0lCd1VNaVhEUlpwN3lsVWIyRVR0by0tYXVvbkdWNVhrb1B0NUZLS2lzRkpNa0J2UDVFQllPVTMzZTVSZnpucE1mYy1EWVJsNE1PTnFrQUxMV1N4dGdLQkRBU1ZMUmRzazZjcw?oc=5",
-          "source": "핀포인트뉴스",
-          "published_at": "2026-12-17T10:31:47+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "SK하이닉스, 자사주 2차 매입 절차 끝…연말 증시 촉각",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5YVXlaS2EzdElEc1MxSlJMZlN0ZnBjNXowMW85S2JBbzRTZWd6cnFlSzFDbGFvbm9nU1JkVHN3VkRCa0RtMjNpR21LeUZ2S2ZwMG1MSTAtTkhPNzNoT2JqMFlhYkFHRVBsX09nS3p2M3HSAXRBVV95cUxOdUVaUlFZTEJfMkNMdGJLTzNOUkRlZEduUUplcXlaTmxreWRlTDloUnVMclZGTlJIb2VhcnZmaW9LMXRYUmZGXzhIQmdUUk5JQnhHVHVGNE1NcGpHZVlqRjM0ODY2ZlZLdkI3Zi05bFZGN2ZhTg?oc=5",
-          "source": "주간한국",
-          "published_at": "2026-12-17T10:24:52+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "인터엑스, 21일 코스닥 상장…공모가 8천원",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tOTU1SF96Q2tFYWtrNkF4c25HWDQ0LVAyZGsxaUVNcEZNbm5vanM3aDBoLXdvZW5idXFLSE5TcEVSTzJSTWdGNTFSUjRGNG50R0g2YWplc0NHSGxqOFp5MmYtbXdFLVU5UUtBNU12MHU?oc=5",
-          "source": "코리아리포트",
-          "published_at": "2026-12-17T10:23:17+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "코스피, 2%대 상승 5150선 마감...소프트웨어株 ‘상승’도",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE54RTA2cDBLY2J3aENBOGRaZE5QM3ZCLU5ZLWdZRlBmd2tLdFFlcVBrMTRma2p3SmJHQVZRWUFCTWV2M3Y1d0dOYU11SFNSWGQ3b09BT0tlVm1JemNYa1pJM3ZxQTBVejR2MFdv?oc=5",
-          "source": "www.ksdaily.co.kr",
-          "published_at": "2026-12-17T10:09:15+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "잇단 호재에 반도체주 강세…코스피 5,153 마감",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WZi1JTk9KRG1EOFZxTVpvSmJNejBwTEwteWVkSkt0c2p4YWtCa3hiNWdwZllGSFJkVTFYUTRGTnBUVHAzNW1ReFBHSUJZdldlU0p1S2ZVeS1sLU1vTDYtMlJycnlqNEk?oc=5",
-          "source": "연합뉴스TV",
-          "published_at": "2026-12-17T09:51:00+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "반도체 훈풍에 코스피 5153 마감, 보안·보험주 강세",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ONGtjZmRucEhkbWVuel82c3BSSk5FODczU2FSdFhRQ2hWcjJkYkdQS1pIU01WZF9IbmFkVHpWYjdGQlp3VG90d1Y0WlhsT2hZZEpfZnJ3WktSZw?oc=5",
-          "source": "네이버페이 머니스토리",
-          "published_at": "2026-12-17T09:42:03+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "코스피 2.3% 상승…3거래일 만에 5100대",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YODFxZ085ZjN3dUMyWlotZUc3QTR0RXA1TUExRFZSR3BJSXVpWEFrUURtOF9iaFlfcWI1TmxWRWdTMjNPb25TZk16aV9EVU03VDBsZVR4SGU5WXNZZnljVm91NGdqdUdvaklzYzFzSVk?oc=5",
-          "source": "코리아리포트",
-          "published_at": "2026-12-17T09:35:50+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "김경훈(연구위원), SK하이닉스 지분 1억1,770만원 ↑",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aVmdLSUh1aGR2ZFc2OExvQlhmN0NDdlNtTHpZc3dhb09FNkNoVGRCS3lobzRJVkJSel9xVndZWnNtb2Rqck43MjllaFhSTktlT2NKc0ZyTFVFWi1uNDR2YTV2Y3o1M05nX0toTdIBb0FVX3lxTFA1a0RQVXN0Y1J2WTFISVNMV1NJWjFEX0NpSUtVbWk4ZDczYzlZOWdvazdZVDVab3FUVWkydFZ4bG5vREhCTEdHTDI2TzRKM1pVVzVJbUtxbXo2QlExZlhSOGctQmg1NXdnUVExMUhXdw?oc=5",
-          "source": "데일리인베스트",
-          "published_at": "2026-12-17T09:35:08+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "거래소, 바이다·비앤비코리아 코스닥 상장예심 승인",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTFQ0azRzYjJibDBLRThKQ3NPQWdhTUJPR2ZoZlpET05hY09fcGFSWkNlZFliWVNhMW0ybm5ITkNMSWZCLXhKQ3l6TzRIYTkyMk53MkVETDVOVDdUeEd6NUVRX0FjeG9GRE1qQnZQQUtwN0pCSUhPeEtIN2NqRHpXVw?oc=5",
-          "source": "이데일리",
-          "published_at": "2026-12-17T09:26:41+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "SK하이닉스 안현 사장·이강욱 부사장, 81억 스톡옵션 행사…차익 실현 대신 주식 보유, 책임 경영 의지",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4ydS1rNm5aQ1JkU1kxX2Y3dDY0Y290MmdpdUJOV3pmTi0zOXJDYy04UklPamNUOEV0Z2c1T1Z4NkRqeXVKbWVTZFltcmtxOXdqRlBEb0Mwdm9zS1BVSEpCMtIBeEFVX3lxTFBWc29qTEM1aDlBMFBpeXRyVmFmOHh2SHpja1dWcmRyck9JX0tUV0xaajlQRVNDNGdXc2RYQzJFSC1OdmpSM01FUFJjRktFT053aGF6VFJMX0IwWmpqWG1VYm1wXzU3Z1pVSFhWVjBzdnNFMUlpTWsxZw?oc=5",
-          "source": "뉴시스",
-          "published_at": "2026-12-17T09:18:06+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "[외환-마감] 코스피 회복에 네고까지…1,340원대로 하락",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZR1U5bVB1REhqX1VKWGgzQXRpTmVxVHdnQVl0bVNXVGM2eWNCRWJLUUxuWWVFYWNGUHRCMDVtbGpyQktGYm9qUzB3TEVvVGczMWJ6ckROT3p5aDZGTVh0Nzh4aXo3TkROU3UxSDdXdDM?oc=5",
-          "source": "연합인포맥스",
-          "published_at": "2026-12-17T09:15:57+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "SK하이닉스 안현 사장, 스톡옵션 행사…71억원 상당 주식 취득",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5meDQ0WXV4LXhNMGUteEZmTGpfZy1xbEEwUUp4OXVGZkQ2cEUzbFdNamRORlZ0cS1qeFVkNV9ydjRpSG1yRHFPS1B2cGtqTWEzU2hXS0ZUOEpETnpTZ3Y3clczUTRKUV9YZVltZkRUb2Q?oc=5",
-          "source": "연합인포맥스",
-          "published_at": "2026-12-17T09:11:11+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "코스피, 2.26% 오른 5,153.66 마감…3거래일 만에 5,100선 회복",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OcTZEUGdSVHF4VEZGdDkxbjh2NTdYZFE5WlhQVmdjSmlLOE5yTG0zRS1OTlBkcU1fT1ZLLVU0N21INjZsX3l5RnBXeVhrZDI1RW1qZ3dGRXp6dzI2dkJSbVNHMVZSaHI1YTJZetIBcEFVX3lxTE1BblpiRkxvY1ZHcjlrdW1mNnNORmk5U0VGbzNIektDODFYMjZ2YUkyaElpTk1EbUdxdnhubDRqb2xkOUJKcGxtczFKWi13RUtEbHFHbEtUeG1wYmpVVmVkSHYzcy00bTNZcFN0d2hxMTM?oc=5",
-          "source": "데일리굿뉴스",
-          "published_at": "2026-12-17T09:10:40+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "코스피, 美 반도체 훈풍·기관 ‘사자’에 2%대 상승…5100선 회복",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9NXzdBSmpuMlZPQW41NjJyQmdxME9Ib21UdWZJMWtwOTZKY1hPRGxmMDZxWTBqNDJvejZFT1RxUXBRQ3YwVkh2OUhLdmQ2LXd3Q3c?oc=5",
-          "source": "더나은미래",
-          "published_at": "2026-12-17T09:00:00+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "코스피 5150선 회복…삼성전자·SK하이닉스 동반 상승에 2.26% 올라",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB6UERTV0Voc2h5OXVfYWpKQ1IySjk4aTd2MjVPY0ZwOVNiQUFPMGRadkF2cmptMTQwQ09oTFFwZlJHQ1U4OEl5MFRxdVhFdWJWRGFKTnNPbEhycGVaXzZpcm1STTFOdUpmMG1FRTdDaw?oc=5",
-          "source": "전남일보|진일보",
-          "published_at": "2026-12-17T08:58:00+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "'반도체 아직 탄탄'…코스피 5100선 회복",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBNajJKNHRmSWNoSFpvbFBKbW5weHFXalhVTTZteW05TnRVWkx6YTlyM09oLUlPYmxHQWllV0V5bVN0Z3hCRXBxTVNOZms4Z1VjcTR30gFYQVVfeXFMUHhuTC1nRXhXMjNRVk5DTXdYUGZEa2JhRDFTTUtxZF9pX0tSVDB0eGFGQ0JZaTYzcVRXV3VlU3o3ajRVeEdUZTFmVU1LUFdpLXl4WV9FSzZTMw?oc=5",
-          "source": "SBS Biz",
-          "published_at": "2026-12-17T08:51:00+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "삼성전자 '로봇기업 인수' 미공개정보로 주식거래…24억 챙긴 12명 재판행",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE53NmJBR0o3RUs1U0ttQ2lXaG52RW45WmtJV2FlLVRudHg3TktzSmFDMnRKMy03TDNmR1diNy04SFZnZlhkV2k2TEpVbHd1aU1kcUsybVEwckVzMFp3?oc=5",
-          "source": "뉴스핌",
-          "published_at": "2026-12-17T08:48:00+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "SK하이닉스, 2차 자사주 20조 매입 완료…누적 소각 규모 ‘50조원’ 눈앞",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14ZU5YUGtXVXg5VXR5aGFnaTc5UTVXdDBmb3ZnQ1NudEtkbFBhUTY3cWRLNlA0Mjl2Q0loeUIwWHJTMzVkaW82aUpPLUgtYWdSYTFtRWN5aEpPQjZETUxJMVhNT3Z0eVJsVF96cWtn?oc=5",
-          "source": "뉴스인사이드",
-          "published_at": "2026-12-17T08:44:31+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "SK하이닉스, 20조 자사주 매입 마무리…하루 9000억 ‘매수 공백’ 변수[투자360]",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYUXNSM0J3WF9MUHQ5YnZvM0RYMkQ2WFc2emtsQmN0Y0EwdUl1SUY0SzV6VFprQjJ3WWFhYUlTTFlBczZzbzR5aTJtYXZXNHRtazd1eDJ3?oc=5",
-          "source": "헤럴드경제",
-          "published_at": "2026-12-17T08:43:42+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "하루 9천억 '큰손' 사라진다...SK하이닉스 자사주 매입 종료에 코스피 긴장",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1zVlZrSWU1SDNiUGZBWm9BUkFPS04xVWtiLTlMelh1TDBDRE9xWmhnSlk0cmVObGVHdTk4empCTVVzU084Uy1tMEt6UDVPQmphUUtlSjZIaHhVVWI3TnR0Uw?oc=5",
-          "source": "KBC광주방송",
-          "published_at": "2026-12-17T08:35:01+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "미국發 반도체 훈풍에, 모처럼 이틀연속 오른 코스피",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GMDVfck01ZDQ3RHhVM1RzNVh0ZWpKRHg5NzNyeFpwb1BQelZOVEo1TUY3ME5EVjJKTUthdWo0R3VWSG1pTTdtVGtpUFI5SzV6ZGc?oc=5",
-          "source": "매일경제 마켓",
-          "published_at": "2026-12-17T08:33:27+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "코스피 이틀째 상승...애플 12조원 베팅에 삼전닉스 살아났다",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5yZVVMcVNfWHFJeFBWOF90dFFNelJGM0RrcDZKcjM2RndrelEwMUdCbktVUG95OFEyMWJBZC1FdGRGbEEwQzlONU5kMXhlaGtBclEyYzBQQlkzSXRORVBJME1sU0FlMWM5Nmc?oc=5",
-          "source": "금융소비자뉴스",
-          "published_at": "2026-12-17T08:32:00+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "'100억대 예금' 신고한 공직자, 알고보니 ETF 부자",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1yWXFoWDZ5elJROC01YVExNUItOTR0b1BWRkoxWk5aeWR1SzdzQk14emRlNWhrcG5wak9pSUdjY3c1SmpRcml3by1jWmItS2tuR1E?oc=5",
-          "source": "매일경제 마켓",
-          "published_at": "2026-12-17T08:26:38+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "SK하이닉스 안현 사장 보유주식 8,319주에서 14,081주로…주식매수선택권 행사",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfNkJqSnZkY085b3VkOGZPVWp4ZmVpTU9TaE5nWlRhamhqd2pBT2dBZHNlRmlwZ2s5b01qRmgyZUE0Q0E4ZXE0QTRsWUxFWTlCQ3U3TFp1YjRsRVFvWmQ1cEl2cDN4WTJ6cUxLVw?oc=5",
-          "source": "파이낸스투데이",
-          "published_at": "2026-12-17T08:24:18+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "코스피, 기관 9640억 순매수에 5153.66 마감…이틀째 상승",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE10LUtZRWVnc3QxMnNSTG1vdWpGRGhUQXJnY0NqbXlhTGoyRW94UUdaQ09VMXQ5TjhrQ29Dcmw1T0tIV3RwZzdJTTFDb2lMbVM4ZlFkemxndGUwTE1vNVllZzV6M1FuZzRyYUR3eQ?oc=5",
-          "source": "굿모닝경제",
-          "published_at": "2026-12-17T08:21:33+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "[1217마감체크] 코스피, 美 반도체 훈풍에 2% 급등... 5100선 회복 By 인포스탁데일리",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA3Si0xVFRCR0tTR0xOa0hEcWVzbVQyYnVLQnNKUnM0T3ZyWDg5bnMwSjNTM18wX1dMUTdQVE5HenhiV0w1dUxXN3ZBMWYzQl9aTlo5ejl5S3FTZDI3Qi1mUmwtVld6bnBCeVFMcUVtSW0?oc=5",
-          "source": "Investing.com 한국어",
-          "published_at": "2026-12-17T08:20:00+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "코스피, 美반도체 훈풍에 2.26%↑…3거래일 만에 5100선 회복",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jczVTRExuZHBNaHZrZzJycWVQMVdJNlNEaFZpbUh1QWtnS21fQ3hucWo4MktSTF81S3dBRE1tSzl3UFU3Y210bkE0bEpUX1B0bXVtZXBFa3R4QjNvek1VU29oY3Y0cXU5RldyVA?oc=5",
-          "source": "뉴시안",
-          "published_at": "2026-12-17T08:09:54+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "코스피 5150선 회복…이제 눈은 마이크론 실적으로",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GeFdZdFZNTEg3NTBNQkxOY28tOTYtOHNaSU41aW1OaWw3eWlBV1BXRDNZNTA0OW1vb29QdG52MFR2X25sSFdpb2duRlN3bUVwZ3plTEdzLUlyYUE4YVJHbzQxdlIxTUda0gFuQVVfeXFMT054dG9NdDFDbl9nV3hWTHZLbk9qblBCRDI5Tk1VWHc4TGE4d3pPbXZEaTlKdWxnQkRkQXRkMXFjTXBsdXhBTEt3QW9uSktoTWVEaFVHdDF5Q1RqeXBNNmY3RUUyc3k1ekVOaFhGT1E?oc=5",
-          "source": "머니투데이",
-          "published_at": "2026-12-17T08:09:53+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "코스피 떨어질때도 돈 벌었다…'수익률 85%' 헤지펀드 어디길래",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXb3g2VDU5ZERjTHpRQXZhTThnT0daZWFrQjJXY3c4bS1kMmhBRHlvcURWSW5IUDNIN25OMUdadmt1b08xaVBrS2gzN29DMGV2cUZrMVNJSTB2UzQwMngzb0JhOTdMQlZ00gFuQVVfeXFMT0hnTGRiQW45eHBTWVFLU3g4M1Z4VGpKb1pabnRXdlNEQXViLXVHQWoxMzNuR3ZSb0hnTHQ2TnNvdzI5dDdiRW16T0I2Z0t3Y1pUNTZxcUM0a3VXaFFQdm4yTmRiZTc5Q3VqWEV1cVE?oc=5",
-          "source": "머니투데이",
-          "published_at": "2026-12-17T08:07:53+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "자사주 4000만주 사들인 SK하이닉스…내년 초 추가 매입이 변수",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE92cHoxejctcGVWb1M0VXhDQ1FQdXVfaURzYWdMWTlnVFcxSGRacWVTYnhNWVpqNW9GQTF6RXQ1MGR3NjFlUi1ub3pDUmw4Q2dPUVMyVkE3dFRocVpCUThPbkQ0cDVkOElfMEJsR3Y2RTUyX3PSAXdBVV95cUxNZU05bGY1QnplQ25DNl9ibjVqdlU3SzQ2YzlOQWNBYXRzeGQteVRRbWZWZVJaWThXcjRkWDlrcG8tZkZtRnlKVERBbjlrUFBkU0NWR2RBRXlJeUgtUmw0QUtCWTJaUUhTUFEyOG5uTmNqUU9oTEVMUQ?oc=5",
-          "source": "핀포인트뉴스",
-          "published_at": "2026-12-17T08:06:22+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "코스피, 이틀 연속 강세… 5100선으로 마감",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tbnA4YXVkeUttZVp5VFdGV0w5aHc2UWkxNnZwUTc1RGRjVVlxU2lQWXdEZDUzWm5TdUN4SFdKNWtzQmhCN3loemVqQlU0SEY5SnNfajRUblZ6RHBRY2U0MFZBcE9ESm9QNFE?oc=5",
-          "source": "천지일보",
-          "published_at": "2026-12-17T08:00:00+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "코스피 2%대 급등…반도체·보험주 강세에 5,150선 돌파",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB1Q0lJYTBfTTA5SnRBTXhDQWZEZ0xqMFA1MVlDcXdPM2Fvd0JHbWU2WDY1SHExNUlwY1NPbG9HTkI0bmdDMk0wSndUTDFWYWV0d1hDdlJkQzlOU3JHMzR0TWpSNEZlemthSktmS0RKTUHSAXRBVV95cUxQc2doeEZfbl9QaklCSnp6ZDctNUZsZ1JRVi1LOXptVTBCWklzQ2lnTHZYUEt0dktTc2xNdlZCZzV2eXBoT0x3VzRWRmFjdjZrQU81VmtjTGhWQUZzZk5paEg2TEtCUzloeENBbG5uMk5RcjVEWQ?oc=5",
-          "source": "산경투데이",
-          "published_at": "2026-12-17T07:58:04+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "반도체 훈풍에 코스피 상승 마감…5,100선 회복",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50YzNhdXFRcXlWSHNQU3dBWWRpSWY1Q3Y2YlhpN1VPN1VobjlxRm1EQU5pZUZ5TWRGZVhva1FZY2djVWxFQkw0ejI2VEdHdVhKRGs0UG04R1dnVWfSAWBBVV95cUxPenZxeHl4T3lSeV9CelZRSy1xUW15RXU3ZUoxeVZNNGJIeGF3c1ZpUkpvemdNbzg3bm9FS3Zrajh0OTRQRklHYUhBa2tNa04zOHB3aVd6WFRnOVVlOUJyTDU?oc=5",
-          "source": "연합뉴스",
-          "published_at": "2026-12-17T07:56:40+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "주가 밀리자 더 사들인 SK하이닉스…자사주 1천631만주 매입",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1WQTNOMjVGSUlhM29iM1dhd213d0dIaGxodVBLRzRBU0NyZld5RVNMZ0ZEZlRNcUJNUEFMcTlFVnl4dnpWVTM5UTRfQQ?oc=5",
-          "source": "재경일보",
-          "published_at": "2026-12-17T07:55:57+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "“기관 8300억 넘게 담았다”…코스피, 2.3% 상승한 5150선 마감",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1EdDRTdmRYSVFpSzlIQWhCUDJmWlFubkpIZGdacnZKZ0VsVGtvSDVna0RQSWFVeDlqY3VSUkxxQlFoTVRIMmdYTlEtYkJGb1o1ejBjeURzakt1VTRkYmpkdFB0SDk?oc=5",
-          "source": "디지털데일리",
-          "published_at": "2026-12-17T07:53:41+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "[친절한 경제] 삼성전자 28일 사서 29일 팔면, 배당은 누가 받을까",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1yRHlQNkg2RjdqNHBlVk1UTmpYenMzUkJHNHIwMExYQzhDUUsySjFxa0szMlRXQUtHVF95UWdlWHpqNFJobkhHaXhoc2x3YWg0U0NzNjAzYUxzSzRoY0p1MlFpS0x3a0VuZm80?oc=5",
-          "source": "https://www.standingout.kr/",
-          "published_at": "2026-12-17T07:53:33+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "[마감] 코스피, 美 반도체 급등에 2.26% 상승…5150선 마감 By 알파경제 alphabiz",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZN2U2ZXhENV9hSUQtb1hlOGZpRDhZd1pPRkZ4V1UtSnotVmFwUUEtQmlNdWFNc0ZMWE0wdjFadkZ0ejk0bU5vcU1qLWp1VmNGVXdpUUVLZm5zamFxWFk0V29HU0JGRFZnRjBPM1NGc04?oc=5",
-          "source": "Investing.com 한국어",
-          "published_at": "2026-12-17T07:52:00+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "코스피, 2.26% 오른 5150선 마감…반도체주 강세",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5PRkZGZmdMOE9NaDBEZm5RNlZ3cGo1aF9YcVItOThHSDhXQldkczNFYVUtOVc1b3ZzWWxta0ZLWTd5R0lJZ2NzUHNiQjIxcy1V?oc=5",
-          "source": "블루밍비트",
-          "published_at": "2026-12-17T07:51:37+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "코스피에 밀렸던 코스닥, 반격 시작하나…12월 들어 수익률 격차 축소 By 인포스탁데일리",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9kMHBWOHlpUjQ0cno5QXpnTnJ0Um9kUTRQRzdjZWNZR2FWYjZRM2Y3ZzFlbjlQTmwzT1p1Zko5OE9DZ2p4YzZ2Mi1uUWQ5NVlCSnBURVc0alRzdG1pWGZLV0lDRmhLVktDWDNqWHlHY0Q?oc=5",
-          "source": "Investing.com 한국어",
-          "published_at": "2026-12-17T07:50:00+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "[마감시황] 코스피 5100선 회복…기관 8367억 순매수",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iNWl0OUhTdUhlOGFWX0ExbHJQZ3lJY1VOQUtWWHoyTTVrSTNoTkwxSkVBTFl2cXMxRXdJZlBaR0x5R1hsbEc0ZnVaSGEtTXBxWjV4M1BTa3hhem9ta2VoTnlJdEIzQ09Z?oc=5",
-          "source": "자본시장뉴스",
-          "published_at": "2026-12-17T07:50:00+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "“반도체 수요 아직 탄탄”…코스피 2.26% 올라 5153 마감",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1aLTBxLUQwNW5mNjRraGozWVpEekJCQTJZWGRRbGxsajVFTmhnaVpmWV9xU1JXXzlTTmNqbXZzdHRxWU9hLU5QUFAybFVFRUdhZWVQZ1IzMmUxczM1ZUlGV1N4QkN5VHAzTjVYcVk4NDItNnhVUVHSAWZBVV95cUxOa1BRUzlHOF91ZUg5SDVocUVXLWNvaDJ1YU0xYllTMEtxUGdxUTBQSi0yczVTOVVsdktOSjVzVDhnRnBLQy1uQ0lUOHQ5SlFZTmxJV0xHRVpGemhEZWhWaXpGbUdvTUE?oc=5",
-          "source": "동아일보",
-          "published_at": "2026-12-17T07:48:00+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "코스피 하락에 베팅한 외국인…코스닥 반등에 승부수",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5VNURTdEpEd2lXQmltU0syY3V0azc1MjduRWJTZzA2TU1pRDRHZUZvZnp0WFE4SVlCaHZuUVdIQ09WaTdLeHphQzBXbkJrTmp3N1Y5S0JJTTgzZFJMaXE1dw?oc=5",
-          "source": "뉴스토마토",
-          "published_at": "2026-12-17T07:47:42+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "SK하이닉스, 20조원 규모 2차 자사주 매입 완료",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xZ3k2RnQ1cktlRmtEbGZFVVpKOVFaNmRVenJLQ0tRUG4xcV91WGtaVVVqbXMxb2l6dFJWS0NYYmxick80Z0JwWjA3cDBkMDR3ZFJRemdhTFY1ZlnSAWBBVV95cUxOWXFkeUtWb0tPMDVQdGJZaUF1LTN5OFVhYmJWbm5QUzgtblNoRGcxcXdqa3RIY3B1QWRBRndNcnNFaDl0X1J4aDBJZnpqLTVhUXVsdHlQQ2c2VTZsMUg4d2g?oc=5",
-          "source": "연합뉴스",
-          "published_at": "2026-12-17T07:42:21+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "백약이 무효?..코스닥, 자사주 매입 늘어도 지수 ‘요지부동’",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRjZEQllhZTRiSmlyNlFDXzUwTXpiMUUzeFl6TFVINXdUaDNlTTRwclFkekk5Z3FHWTZkbVItdlN2VU5JMDNmY0lOTEpkY3JsNlRoQTNsZUJGNFIta21Ec2RUTndQUGxHOU1mX1JFSExpMkN3LTR0dlA1ZXU3VHp3WA?oc=5",
-          "source": "이데일리",
-          "published_at": "2026-12-17T07:41:41+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "코스피, 미국 기술주 훈풍에 2%대 상승…5100선 회복",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42Q2lKVE04bEZMQjZqQmp6U2RjQ0FwcUYyWDE0ZktaZ0E5T295ZEctbDRmOVQ4RE4taXQ4b2FjU3BXSzBLWkQ2ejhpNVB3emx6WDU4c2pNbTA1WFlOcVZoUQ?oc=5",
-          "source": "뉴스토마토",
-          "published_at": "2026-12-17T07:41:32+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "코스피 2.26% 급등…반도체 강세에 5150선 회복",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5oc1JYY1JhR1FWbW1LLWFvOHVuUmlkM0U2OUJTREI5YkRhdUZQT2hTUlJMYzdZLVJyOWU1U0xJcktkb0R2am5aSFBLdVM3dThYWk50RGpkZXpSUQ?oc=5",
-          "source": "경북매일",
-          "published_at": "2026-12-17T07:41:00+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "코스피, 美 반도체주 급등에 이틀 연속 상승…5100선 회복",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11LUJnWlNhY2JFQVdLMGhlU1RZdUkzNFNJekpyWkZUTXMyRFhyakxvNG5NcnlNc2kyZVo0bGRRRnMwNUpLM0d1ME5JU3JYN2lBSGQ1eUdjSTN4R2FpUGhBWEZUWm1rdkM3TkE?oc=5",
-          "source": "경북도민일보",
-          "published_at": "2026-12-17T07:37:30+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "코스피 2.26% 상승…반도체·보험주 강세에 5100대 회복",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9vWU15TDlTVnd6YU8zSU43S19NX3R1QTloVWg4Uk9BU1YzYkFuN083ckRQNmJRZXUxRm5yUDQzYzllYnY1aVRwbUU1QVRSR3FIWGpXUEVBSXJ4ZjIwRDRIMG5BS0hVczJMZVFv?oc=5",
-          "source": "애드뉴스인천",
-          "published_at": "2026-12-17T07:37:00+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "美 반도체 훈풍에 코스피 반등…기관 홀로 ‘사자’[마감시황]",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BVDV4cXBZV093V2NpUm1aNnV2WXkxTXVXWWt5NWdtMXE2aFFjcElYazU2cU5vNk8yZ0t5RVdkeEIyejZIN3RzYldHUXVaQ3ZvdzNzaHF2Z0lEYjZsdV96dHU2dw?oc=5",
-          "source": "에너지경제신문",
-          "published_at": "2026-12-17T07:35:05+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "美 반도체 훈풍에 코스피 5100선 회복…삼전·하이닉스 '반등'",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA4VEQ3UU5NeEVqdWs0OGktTDRzT2U1cmVRWE13bUMxOTZvZW1GZGV2NkozNk14YUd2SjN0TkU1cWZaSVdEY1VHMlJTb1JlRFFsTXZlcE1pc2UwdmxjQ3phUFpxOEk3VVFRVkVRZ0RKONIBc0FVX3lxTE1pU2pzR29YbXNkQ1JKc2d4NmYxeEJCNGlvckJKWldCLVNxV0ZtNXgxYng3VU9Ub0tnRFJnaF9wNVAydlJkaDczWTFlMjk5ZkhOT2xCQnhJSFVsU1JyOThVWUczRi1TTDFka3N2d0NsZDExeUU?oc=5",
-          "source": "뉴스웍스",
-          "published_at": "2026-12-17T07:32:23+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "코스피, 美 반도체주 급등에 2.26% 상승…5100선 회복",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1qX3ZqYjFid2kwWnEySWZVWm9Xd2FjQ0dtUk1Bc0hEN1hNTDVoeHQ4dW9JUkxJeC1PTG1iMXZYUVJJaGwteEZRbEttQWZ1WXdScFNqNHNxeUNLODMwSl81T3VNWHdabWhub1k4OTJmN2dDUQ?oc=5",
-          "source": "인더스트리뉴스",
-          "published_at": "2026-12-17T07:29:24+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "코스피, 美 반도체株 훈풍에 이틀 연속 상승 '5150선 안착'…코스닥 1.49%↑",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zeGRUUTZHRzZWRU5RT193S3dfMlJLaHlzaGJOaFNJSGItRWxoZFljRUlCazk4THNGeXBFWDlIamk4cUVjT0hlNkEwazBYaDh2NTJ1ZWx1OEl3SU9icmVFSGVSaEdXU1ZxdW1SNg?oc=5",
-          "source": "프라임경제",
-          "published_at": "2026-12-17T07:28:22+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "삼전·닉스가 끌고 기관이 밀었다…코스피 5100선 회복(종합)",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5xSjFaa3lHQzZsdkZmVEFFY1FkUURYY2R5d2ZmdjhJckZPemJaLUJfcUx2LUlaSDdTT0pvUU1uLXNGMW5IWU53M2I1NExfeWRWbTgyR2hob2p1WFZGdE1qbHpYVzFDaTJ4ZEt2dDZJODQyb3hTQ242WdIBeEFVX3lxTE5xSjFaa3lHQzZsdkZmVEFFY1FkUURYY2R5d2ZmdjhJckZPemJaLUJfcUx2LUlaSDdTT0pvUU1uLXNGMW5IWU53M2I1NExfeWRWbTgyR2hob2p1WFZGdE1qbHpYVzFDaTJ4ZEt2dDZJODQyb3hTQ242WQ?oc=5",
-          "source": "뉴시스",
-          "published_at": "2026-12-17T07:26:37+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "[마감시황] 코스피, 기관 매수에 2.26% 상승...5100선 회복",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zMFJBdUFjUTV3MkhYTVZwMG5nSlA2VWRNQ0tEM01qUVNqUkhhYnVkNFdqSkdsZTVRR2xFUVhkckcwSC11dXdjOHVwRXZBX3dpVnlmMkU1VmNOR0s3ZWoxR19aTlB6UkJ0NkVVOHByT0NGdw?oc=5",
-          "source": "한양경제",
-          "published_at": "2026-12-17T07:25:12+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "코스피 2.26% 올라 5100대 회복…코스닥은 1.5% 상승",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FQi1Ed05ybnJaMW5UdEZ6NWw1Z19ZdjIwSGYwSlpPRGU3OE10eV9KakZoam5aak5mYTN6blNyLTVLZmhkSDItb3JmUVBFeWFNanJEUTRIeThrR00?oc=5",
-          "source": "KBS 뉴스",
-          "published_at": "2026-12-17T07:24:00+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "코스피, 반도체주 강세에 2.26% 상승...5,100선 회복",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TeDhsY3FxdXQ1RDVIdDV5azFHNmJTS2duWHNMQ245RExFYUoxcm9YTnZfbF9MNlpkYTd4T3ZPMDB2eXprM2JNVWVoRnRKZmktRkJFUXRucEhpMDZwZHdJQTIxZm8zcE0?oc=5",
-          "source": "M이코노미뉴스",
-          "published_at": "2026-12-17T07:21:36+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "코스피, 2%대 올라 5150선 회복…기관 매수에 반도체 강세",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE43NEZmZjZuaE10RVNfa1g1bFF5Njk4V0FhdktvNVpUcXptTEtMN0pKdVMtMnAxbGpvRGlpNFBvNzE3X3ZNMkZ5ajlUbXJZOFFnMnYtRDNTTmxCRHFmNksyRnI4STc?oc=5",
-          "source": "서울경제TV",
-          "published_at": "2026-12-17T07:15:32+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "코스피, 2.26% 오른 5150선 마감",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RUHE4Mi1CNjBOVjZkX3lUb1BnTmM0TzN3OTBadGE5QnFQNEs1UUxMMUFZYi1zeXEyck1sMloxMFJwWXRPOE9vVGNOMHlfUktIM1EwOFlXbUdxYUFweGlkUUZVMU4?oc=5",
-          "source": "서울경제TV",
-          "published_at": "2026-12-17T07:15:05+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "외국인 10거래일째 '팔자'에도 코스피 5150선 회복…반도체주 강세 [fn마감시황]",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5POU8yS2s3ZTNHQTJyb0I3MF96bTBGc1BiWVRESW8zRlVqdnJUazl3TjRObnZNT1hLbGFvaUU5dDhwLXY0cDdJYndLUFJ0ZGhKekdEUmFQdWdEUQ?oc=5",
-          "source": "파이낸셜뉴스",
-          "published_at": "2026-12-17T07:12:02+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "코스피, 美 반도체 훈풍에 5150선 안착 … 기관 8300억 '폭풍매수'",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5wSnhfNHNhOFNyc3RkdEo5c3hPa2xkS2J5Ni05U242cDZ1MVQydFdsRlVIYWJNMFB6Y3BYZXk2Z3diMVBnb3hHV09YRGlRX242MTUwT05GSHpRdkJMRURPWUE4WDRYY3c4dmNQQTU4MDVqaEF3SjNhczJwb9IBgAFBVV95cUxPQUE1eTlBQjRocEp4Um90QnFYSHB4aWpKcFQxTEZXNk9ESG1DWVR1MklrWkZVYXpiOC1NTGZnTC11U3F6a3RYaDFEODkwdlpCR3otanowZTE4ZmxqQ2s0b3BzZGt5cXpOY2xjdk40M05lSUl5MVBnbEZvV1lCNW8tTA?oc=5",
-          "source": "뉴데일리 경제",
-          "published_at": "2026-12-17T07:11:26+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "코스피 2%대 상승…5,150선 회복",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA4ZEFNVDRYYmRjMFZTbGRpZ1hIU2pzcXdKV01zbUZvX2NDeXlEVDJMdW5vZUxZNzRSVlpYMi1qNWpHenRpbzhXVzhHMk9PZUZYbDZfQTBiTnJnMWJBQmhUMnZEX21pVkRiTGw4?oc=5",
-          "source": "BBS불교방송",
-          "published_at": "2026-12-17T07:08:59+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "코스피 2.26% 오른 5153.66 마감…코스닥 소부장 강세",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5aZVpaSTM3dFpTeXhmcUlHa196cUh6QWNlQUZtMjQ1TlJ2a0lsR3p2U0ZnWGUtVkhCeUtVdXoyT0FGLUUxdDZKZVZ0RFpxSmNjNXBTNE05X29TQWhFeGMwSGpGd3dsSXM?oc=5",
-          "source": "강원도민일보",
-          "published_at": "2026-12-17T07:08:04+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "[마감시황] 삼전닉스가 끌고 기관이 밀었다…코스피 5100선 탈환",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNWVFmd3JoSDFZckFyNnQwUXFhMjByRU5NeWFQZjRqdklKS0tjTkpxNTBwTGZJT3N5NGNlZ19DMTFOel9jTTczYUpFVndLVVI1a1gtMW9HR21TSE5i?oc=5",
-          "source": "뉴스핌",
-          "published_at": "2026-12-17T07:07:00+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "코스피, 기관 8800억원 매수에 2%대 상승…5150선 회복",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Hc2tpSnJnYnBTU09mSTVodkJ5TE1LS3hOOGdXS0x4bkxURU9BUkJkODdEaVNLWC1oVnJLR21mdHRSZWtIVXluOHZ6SXNYNnNLU0FBeDhlUndoMGRqRkJvNmFYeVk0MHZ3?oc=5",
-          "source": "www.ebn.co.kr",
-          "published_at": "2026-12-17T07:06:12+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "(마감시황) 코스피, 반도체주 강세에 2%대 상승…삼전닉스 동반 강세",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9uSGNtV2tlZThIa1QyY3pVQWpIZ1EtV3Z4b3duQUhFZVdxekdQaVI3R2R4NF9aeVM3cXBKUTlkbDBFUUJHV0ExTEVEWlRCY19nZHNMdjhPQkNuWmw4WkE?oc=5",
-          "source": "뉴스투데이",
-          "published_at": "2026-12-17T07:05:00+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "코스피, 2% 상승 마감..호재에 반응했다",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ULUZ0TXR5UmdMVXdUcGRTa2tRM2VfX0x2UlNKbDhWRWJMbE8tT3BlTVBzMjZ1UUtCejAySG1XVzBBSl9fY240MkNwTkhnYzZfSTZuekN0RGpCN0hZMHZV?oc=5",
-          "source": "스마트투데이",
-          "published_at": "2026-12-17T07:04:00+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "[마감시황] 코스피, 美 반도체주 훈풍에 2.26% 상승…5150선 회복",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51Si1LeG5JQkNSN0pxcEROdm5pV3U5VFppVVdUU2hUX3puRzJrdmJDdTRRV2hPeG5FYzYxRGtvZl9pMHJLeFBpcVZQM2cxX1dpM3VmYmJFcWFyZw?oc=5",
-          "source": "브릿지경제",
-          "published_at": "2026-12-17T07:02:00+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "기관 매수세에 코스피 5150대로 美기술주 훈풍…삼성전자 3%↑",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qLUVsRmVPdzRzNFFYMkhseGxzUlpEdWR4VlNyUUx2cVI1NEx6cmREbkVRdnZSME40TWZwWVNjSnh1UTJtd1dxSVlmc0o3UDNwVFN6cmZvak8xb2c1SEVPdDNxOEpUUU1hZUZYRENB?oc=5",
-          "source": "중소기업신문",
-          "published_at": "2026-12-17T07:01:21+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "코스피, 상승 마감",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mSEkzb3N6X3Q5Mk50WUxlWW9sSHpFenhWSnpJa0xmdFl4NXROUWhrWnJrSnhVRnY0Y3lPeE1Qc18zYlR1TXBBd3dGLXBzMXZKcDNTbVhoYm9Pa1V3?oc=5",
-          "source": "뉴스핌",
-          "published_at": "2026-12-17T07:00:00+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "코스피, 2%대 상승 5,100대 회복",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vZlZya1FpaUtodndiRV82NXBsYjNKNkNmOEU2TFhJLUFUaV94eFlGa2l6ZUZURTRDdmRKSVhueXlacWpXc0Nsc3ptanBUUnRvSVRsWEN3ZmhoVXhS?oc=5",
-          "source": "뉴스핌",
-          "published_at": "2026-12-17T07:00:00+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "코스피, 2.26% 오른 5153 마감...반도체 호재 속 기관 순매수",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB2RklaQmhISkJIakZvTFlMSGcyTmtET0d3SGdfMTUxLWdrTmpFZzdQblY3V2ZlVTJDbEg0Mk5Cb2dpTnNoWmRaWTlDWnE4b3ZOU3JaRFRxNksxMHNyUWgyeGw3ZGhFY3I4QXJWWWFHOVZvQQ?oc=5",
-          "source": "오피니언뉴스",
-          "published_at": "2026-12-17T06:58:02+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "코스피, 2%대 상승 5,100대 회복…코스닥 1.5%↑(종합)",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE85OFN0Sm9NcTZfNWMyRWFZNFlPQjhmMWhhQ1NsX3Zpd0JZUHc4djhWLU1fajhoZEdUZFNHN2k5T1F1ZWhQbWdOM2VYQVZuVW96Y2c?oc=5",
-          "source": "매일경제 마켓",
-          "published_at": "2026-12-17T06:57:18+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "코스피, 반도체주 급등 힘입어 2% 상승 마감‥5,100선 회복",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3MmVZTGhxa2dURVRHUmJHR2hOZlR5Wjc1NTFYN3o1MVplVnJ1MTNjTFdWZF9ZMmZqcnREanBmRmNzeUFMMnRoYWtYNEROQU1rV2FISHlxYXhKU045bkZUVzdGZDVhRVNBeVFDWl9vUHV6ZDFZc0HSAXZBVV95cUxPQWNGUG1aMEVvdUF3V3JTcUd0NFUteFhZYkgzVFpGWURsd1ZabHk4dUFXMm5LMFNwOUhjT01zaElxTmxSQlR1eFNXSnAtaC1VcmRUZ3Y3aERtbkJ1aWIxT0tfUlNtUms0REhKbWRNaHdGd2tMNkVR?oc=5",
-          "source": "MBC 뉴스",
-          "published_at": "2026-12-17T06:57:15+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "레버리지 ETF에 수백억 '베팅' 저축은행, 투자한도 규제 강화된다",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1XZUlRdFlrQ1p6eUFfZFRuazNEWllZdm5qVTM2WUd1Mk4tR0dmY3AzZUNkZW9xbmlKMThvVDk1QnN1Z0NQYmMwRlNqcjgxOXF6aENpaE9IZWQwRHhCOWxod2ltNE9MQkg2c29N0gFwQVVfeXFMTXJlZk95VnhKNThPcE5fYmJQZ25mRHNBbVA3SzV0YnBhaEdNemhQajhCTlFPX05hcHZjTUlxelBnNjB0cFRmR2ZhUEFOUEIyOS10d2QxSS02bmxtay1PcTFFN0tBbGVuNFJjRUQzcWp3Xw?oc=5",
-          "source": "머니투데이",
-          "published_at": "2026-12-17T06:56:22+00:00",
-          "category": "KR"
-        },
-        {
-          "title": "애플·마이크론 계약에, 코스피 5100선 회복 마감",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9YNm9wRExaY3lBeEY4aUpOeTJDQmUwYWRSd0d2VUh0dVB3OVBMUk9Wa1FBMmlaYzBjQUNEd3lLODRIbzgtcml3OWo2RE1TQQ?oc=5",
-          "source": "전자신문",
-          "published_at": "2026-12-17T06:56:06+00:00",
-          "category": "KR"
         }
       ],
-      "news_updated_at": "2026-12-17T21:59:23.701384+00:00",
+      "news_updated_at": "2026-12-18T01:28:19.468553+00:00",
       "quotes": [
         {
           "name": "코스피",
           "symbol": "^KS11",
-          "price": 5153.66,
+          "price": 5210.07,
           "currency": "KRW",
-          "change_pct": 2.2614498097862867,
-          "as_of": "2026-12-17T11:05:40+00:00",
-          "fetched_at": "2026-12-17T21:59:23.813938+00:00",
+          "change_pct": 3.3807647012944475,
+          "as_of": "2026-12-18T01:08:10+00:00",
+          "fetched_at": "2026-12-18T01:28:19.547203+00:00",
           "source": "Yahoo Finance",
           "stale": false
         },
         {
           "name": "코스닥",
           "symbol": "^KQ11",
-          "price": 743.46,
+          "price": 752.79,
           "currency": "KRW",
-          "change_pct": 1.4934718747687814,
-          "as_of": "2026-12-17T11:05:40+00:00",
-          "fetched_at": "2026-12-17T21:59:23.925170+00:00",
+          "change_pct": 2.7671572009350776,
+          "as_of": "2026-12-18T01:08:10+00:00",
+          "fetched_at": "2026-12-18T01:28:19.608944+00:00",
           "source": "Yahoo Finance",
           "stale": false
         },
         {
           "name": "원/달러",
           "symbol": "KRW=X",
-          "price": 1339.83,
+          "price": 1341.28,
           "currency": "KRW",
-          "change_pct": -0.07905306452113958,
-          "as_of": "2026-12-17T21:58:05+00:00",
-          "fetched_at": "2026-12-17T21:59:24.077822+00:00",
+          "change_pct": -0.8808713864903894,
+          "as_of": "2026-12-18T01:28:17+00:00",
+          "fetched_at": "2026-12-18T01:28:19.669387+00:00",
           "source": "Yahoo Finance",
           "stale": false
         }
@@ -746,10 +746,507 @@
     "crypto": {
       "news": [
         {
+          "title": "미국 ‘정책 주기’가 비트코인 시장 새 기준될까",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PSGxOYnBCd1JHQUx5TVQydExOQkp0VUVVMXFkZHhKVU94aUdKZTA5VzB0cmFuR180WGVQZzZYRmhtTXZNc0pIMkRabE5zd3JZbmM0SkJBbmFOVmthaS1BX21wOW9NQXByVF9xdA?oc=5",
+          "source": "경향게임스",
+          "published_at": "2026-12-18T01:23:03+00:00",
+          "category": "BTC"
+        },
+        {
+          "title": "XRP 36억 개 순증…새해 첫날 10억 개 또 푼다",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5NVUFsbHdmLU5SUml0ZkJSa2RFSzh3TEhFMWh6bWJQVEwtV1pzTGU3M0cyLWlZOEE1cDhJbUFCRC02T3BRbjVEYk13?oc=5",
+          "source": "코인리더스",
+          "published_at": "2026-12-18T01:19:06+00:00",
+          "category": "ALT"
+        },
+        {
+          "title": "코인베이스 호주, 일반 투자자용 무기한·만기 선물 출시…가상자산·주식·원자재 총망라",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Dd3ZrRE1aQWRxc2h5d0VGaGNFSFMxRVpfVk5ZMm5XNW1wSkFBZngtQWxzNVFmdXdCUWQ2RDhhLTNZaW1pcEt5NG5MVVpqemJ5WDZNME1uZ2d0NEZZWTRYX3ZPdXRGNDMyalZ4ZlhhQ0o?oc=5",
+          "source": "블록체인투데이",
+          "published_at": "2026-12-18T01:18:50+00:00",
+          "category": "ALT"
+        },
+        {
+          "title": "리플이 멈춘 XRP 대출…찬성 10곳, 가동은 내년으로",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBza29nYzl4S3Y1aUsyemU2UHdYRUZlRHE0UXlOVk5FOVVxdjN1Tk1zaGZuVHZKYVBSNXBmWHFWSEJPZU1RaVR2NzJ3?oc=5",
+          "source": "코인리더스",
+          "published_at": "2026-12-18T01:16:59+00:00",
+          "category": "ALT"
+        },
+        {
+          "title": "\"달러 강세에 암호화폐 시총 43% 증발…법정화폐 선호는 바닥 신호\"",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE53Wkc5c1lJZ243YjR1bkVkTVdkWnplTWcxRWRJcEd5dUVSelFNUUlPYlNTZk5tQzY2Q2tnNmFfRkVySkxEQkRWNllXOG1RQ2lVX1ZJMHBadExGVjFGSkRnZFJvLTVoVzdaeFlzQVhUa2ljZDg?oc=5",
+          "source": "디지털투데이",
+          "published_at": "2026-12-18T01:10:33+00:00",
+          "category": "ALT"
+        },
+        {
+          "title": "해외 거래소 코인 BNB 업비트 상장… 업계는 ‘규제 역차별’ 불만",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNkhlcEsyMHppMTZsNFQ0ekJTdVlqeERHNHRNQ3JIdGswWGIyWjdsQ0ZHanJXUmd2MEdXa3RINE5rU0JFbk0wQ3lUNER0ZEhCckw1MjBQUFg5WllUTV9YYVJFQ3ZvTS1LNm9adE9VNEx1dy0xNWNXOVd3aVJhV3YzYtIBlAFBVV95cUxOc0xVWlctc2lrZEtPUFBHSU5fQmU4S1ZmUko5R215UWpLX3hsbGJYMXlSRFQtN2J4VnNrbVc1Uy0zMmx1MDlFaXBqVUtIVXpDTDlTTmRKaWRYRW1KQzZQdlV0bVM2V0lMbmR3Zjc5R2NJNU5CMEJuTWJMVzEyWGM1U0dBcVU2cm5fcVBfZzFfaG9pZXk1?oc=5",
+          "source": "Chosunbiz",
+          "published_at": "2026-12-18T01:06:00+00:00",
+          "category": "ALT"
+        },
+        {
+          "title": "올해 세계 가상자산 도난 규모 역대 최대, 86%가 北 연루",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yQkNuekc2OG1HRkJjemdKdFBVYjduT3l3SmlzQnV6djhNemN1ajRmbTRlbWxiNlhJLWZPYnkwTktNNExraXFSS2hGZE1aeXVmc2lTTm83VnJvdw?oc=5",
+          "source": "파이낸셜뉴스",
+          "published_at": "2026-12-18T01:04:13+00:00",
+          "category": "ALT"
+        },
+        {
+          "title": "비트코인, 美 증시 급등에도 4.5만달러대…반등세 주춤[코인브리핑]",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5GWHlwUWstanNIY1NTcnh2anNXZG5jTHhsMlJ6Znhyb3FEMUl3WG1zUDZ1VnY5S3B3UFpWWEpOdDN2RXBIVXd0OHdaU3FOR0pVbHpHbHJVc0cxN296V1ZxbURPZ0tnUQ?oc=5",
+          "source": "뉴스1",
+          "published_at": "2026-12-18T00:59:00+00:00",
+          "category": "BTC"
+        },
+        {
+          "title": "리플, XRP 36억개 풀었다…2027년 첫 달부터 10억개 추가 해제",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9JenBtaU1TUkI5eVN2a2M0Yk5IMzZKdGVrYmZoeEROeUZKeGxEbXQ2NU1GcFJHWllYNHl1czdqWEdZOGhGQW51WVlndjdkTDF2N1pHZGZUUGVpbGFMbWdUNVZBMjZmanZBSnBLR1R5bWRDckk?oc=5",
+          "source": "디지털투데이",
+          "published_at": "2026-12-18T00:52:56+00:00",
+          "category": "ALT"
+        },
+        {
+          "title": "암호화폐가 잃어버린 5년: 투자자들은 왜 아직 돌아오지 않는가?",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56WlpnNlo3M1ZjenFZLW5MUHBBV280dHVuMHhwUXRvdlJGUGRhY0hNbHYzZmEtdXZKSnM5aW1OTjkyUVNKRXNsYUUtOU10SjkxbzNSVWVha2N3My1rWmxYMTVrRW9XV2tDSVd1b1NjWTRWOXJmMTJ6eHB0ZDhXekU?oc=5",
+          "source": "PANews",
+          "published_at": "2026-12-18T00:49:49+00:00",
+          "category": "ALT"
+        },
+        {
+          "title": "올해 가상자산 해킹 피해 100억 달러 '역대 최대'…86% 북한 연계 의혹",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5rUDlZWlV2c3FYOGFrWlpXVWxjWWxZbnlpVXNVR2gzZ1YtMHhOWGJJQVJ0aGdWZzFKVWxOREE2RFdQYnJWUTdmM0MySFJVLXd5MHN6RmVDWXF3cmh3OVR1dkpBQms?oc=5",
+          "source": "https://www.ppss.kr/",
+          "published_at": "2026-12-18T00:49:02+00:00",
+          "category": "ALT"
+        },
+        {
+          "title": "비트코인 대출도 증권?…美 SEC 실무진이 제시한 기준",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE14R3VYa2xBVFEzdXNjVmtQYnMwNldPaHZ5QnhRQ3V1T1N2YWoxc3lsVTJuUndPSmRuWGo1TVI1YV9iMUt5WnY3WVZnMVNxd2dVSWlQRUNLb0ZPekdlUkNfb3ZmZ2lJczB4d3ozbURzX3kzVWs?oc=5",
+          "source": "디지털투데이",
+          "published_at": "2026-12-18T00:45:43+00:00",
+          "category": "BTC"
+        },
+        {
+          "title": "솔라나 공동창업자 \"2027년 1분기 양자내성 블록 최종성 도입\"",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBwVzAxVXhVaDg2MWZRUWI5U0w3Y1YzNndzRVpnQWE1dmFCcEoxMjBaNG5mTEUxZmo0X1U3UFFYTGIxUkJIVm5QTEVKcVlNM05kZXdGd0ZmcFhaX054V0NKaTN4ZHpYbXdFa1RCcm5TV3Vmd1U?oc=5",
+          "source": "디지털투데이",
+          "published_at": "2026-12-18T00:45:37+00:00",
+          "category": "ALT"
+        },
+        {
+          "title": "미국 이어 유럽도 금리 인상…비트코인 향방은",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8tbU9lU0daOGt3eXNpYWpSc2d2Y3JFSFNmNTVmeUprdlkyRG5XWHlWVFJ4WWxidzhFVHJMYVpPSFhZMXAzZmhKNmNJVUFTcEM3YVBIM3M4M1FkSzZFa0NvLWlWMzVNTkhSSXN3Tm84RFhrX1U?oc=5",
+          "source": "디지털투데이",
+          "published_at": "2026-12-18T00:45:23+00:00",
+          "category": "BTC"
+        },
+        {
+          "title": "크립토퀀트 CEO \"양자 공격으로 잃을 비트코인, 최대 200만개로 추산\"",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4tdEFvbExRNURRNDJhQmNhZEU2eGdaWEtDYzA3bVFUcU9objdkT0Z4eGxKUk1OQjl1dDNwOXFhVDFVRUNxUzVKUGZnSzFwZ2U0TVVEZmhfd2p4TndQbU8tTjl1Y0RGYlphMEVxWDhtMUpXeGc?oc=5",
+          "source": "디지털투데이",
+          "published_at": "2026-12-18T00:44:59+00:00",
+          "category": "BTC"
+        },
+        {
+          "title": "북한 연계 해커, 가상자산 80억달러 탈취 추정… AI 시대 보안 대응 과제는?",
+          "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQTV9SME92RHBPaDVmcUtUUVVzQnpId19wbE5yUGgyUlFUWXJSM2VZek4zNjB2MzNKRDZBVlhSWnpPUHB0ZWlFeVZ5OWJCTm5QMHc1ZlpMaXFvUWdOMlZ3NGlNeGZnYlJ1aDlRcG9rdktNbVc5aWhYa204d21DLWo2aVdVUDA5aUh6Y0NscGNBcjg5UHI0bFZqYWhyeTFHWHlpejJ1aWtNRk1PWW9DZ1ZBREhuZzJlOTNCeGlucFRhVzdPWXlPSmJPa0llRXFnMWM3OUV2bGlqNVhPaTZmZDdxLUJCVTZ2RXl6S3ZGUDA0VENFZXpHNGxWYnVxSU8xLWFhSTZhVlgwdFQ2VmRDZDVyQmpkck41UjdZSWM0dDB5UDBOclVmNUI3amJvWVppczdKYUlz?oc=5",
+          "source": "테크42",
+          "published_at": "2026-12-18T00:27:54+00:00",
+          "category": "ALT"
+        },
+        {
+          "title": "체이널리시스 \"2026년 북한 연계 디지털자산 탈취액 80억달러\"",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE94WG5GU2RJRUszYXpYTjNwSEJBa24xcjF0TWhkclJmcHVNSU9ROUFtVm9BZkJtQjBsSUdKZ2QwdG95elFhWnhJaWxkd0t5eVV6MG1jRGRNdlNIa1V3U3ZoNG16VGpfSXY1R210UUlraVVBdw?oc=5",
+          "source": "디지털애셋",
+          "published_at": "2026-12-18T00:20:00+00:00",
+          "category": "ALT"
+        },
+        {
+          "title": "비트코인부터 이더리움까지…블록체인 '양자내성' 전환 경쟁",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB0VmpLaTBjb3J1eDRpd2UyQ1NkMHZNNmxxRXIwV0ZEdXdNSjBtbnVTeVd5dW9LbzFzUk51c1ZEZ3FyOW41YjFEWnFmSTZtc2pVRDVjczBLTWx4aEpWZGR4ZkF0VUE5MDlwSlVmZlpDMEttRkk?oc=5",
+          "source": "디지털투데이",
+          "published_at": "2026-12-18T00:17:31+00:00",
+          "category": "BTC"
+        },
+        {
+          "title": "美 비트코인·이더리움 ETF 12조원 순유출…2027년 회복도 불확실",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE91R0NOX2VmdVZxNS1paXE5UGVHWGxTMWZVREZCUHNwakRSSF9PaFhiRXlVbXB2bjVhVlp2bzVHRXVUNU9UM2RIMlZTTHJkV0ZuMDZvNE1odzdVSWJfeWY5b3lwOS14NlZxNmF3cl9DUEFqZ0E?oc=5",
+          "source": "디지털투데이",
+          "published_at": "2026-12-18T00:17:18+00:00",
+          "category": "BTC"
+        },
+        {
+          "title": "캐시앱 운영사 블록, 비트코인 자금세탁 통제 실패 인정…9억6,400만 달러 제재",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MSms1MmVWWVN3Z0NFcXlvdlF1dmpwaHlCTFRySlJJZ2hLck5NX3V0bmYzRkNzTVZ5OFdvYTI2TldPckNHNHhQNGxLYzc3dXpyX0lBY2ViZFJFWjFLWUJFTVowNmR4Smc?oc=5",
+          "source": "제민일보",
+          "published_at": "2026-12-18T00:14:14+00:00",
+          "category": "BTC"
+        },
+        {
+          "title": "[크립토 브리핑] 비트코인 반등에도 공포는 여전...약세론·저가 매수론 '팽팽'",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBCbUxBaGItcGJFbld4TFkwSGFlMk1SOUFKQ2Rvakp6a2xCdnVsb1V4ZGhWNml2VHp2aEZlaTl5SVNmTW00alllYUJYdVpQa0thRHhiVXBfVXNkYmZ6Ql83R2pZTEM5Z9IBakFVX3lxTE9tcUVaOGFGU2I5NERtWjRxaWhybmI5Q2duZkxoU0tfRnRhc2xiMFBRTzZsaS1ocTlFZ1A5MHNtZnNpMDJHN3ZObWIzd3gxY1RDMjhDRDNVazZNcGxMcTNVZGFhZXYtWGxKT0E?oc=5",
+          "source": "테크M",
+          "published_at": "2026-12-18T00:08:41+00:00",
+          "category": "BTC"
+        },
+        {
+          "title": "이더리움재단 연구원 \"더 치명적인 암호 공격법 발견\"",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE80cDNnTkVSVWdiWkRGMElHRVc2UUVKbFBLOG93Y2h2OGp4a2NyXzZ2QjNXa3pyaWhxeU04Y3U4WTZ0bmkyNzNjMnM1YjVKT0tNOGJBVEx5YXN2cV9VRkdua2ZjVVdmQlF5SVRfY2FmSngydw?oc=5",
+          "source": "디지털애셋",
+          "published_at": "2026-12-18T00:00:00+00:00",
+          "category": "ETH"
+        },
+        {
+          "title": "암호화폐 거래 넘어 송금·결제로…스테이블코인 역할 넓어진다",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE52ak1DVE9JSUNmVFhSaGFjSlo2UjJUSElmaEdOd1V5Z2dSTmVVZUQyLU9JVWRHNklmV2RoYmJsYjVYalVDaTNIN0p5TjgwazNZelJiUm43QzF2MEIwRlh2RVpnU1FiNDdhTzZTbThfUkZOSTQ?oc=5",
+          "source": "디지털투데이",
+          "published_at": "2026-12-17T23:56:51+00:00",
+          "category": "ALT"
+        },
+        {
+          "title": "반도체 물결 탄 비트코인…4만6000달러 돌파가 다음 승부처",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBESnZGY0pReURLYl9TbWpjNmNEVXFubXNaamRSR2RtQzZHSTRURTZGaUtMRWV5djhKS29XSHExTGo2ZFZYc3hyUGFraHJpX3RuempjZnVqb25TVzNlRGdMaUlfWE92LU9lbmx6TjV5a1daQWs?oc=5",
+          "source": "디지털투데이",
+          "published_at": "2026-12-17T23:55:57+00:00",
+          "category": "BTC"
+        },
+        {
+          "title": "비트코인 8% 뛰었는데 공포지수는 5…시장은 왜 여전히 얼어붙었나",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5RSHo5RWU5YWZBdnlTM2t2eXhoREhaaDlfY1p6S215QnRmNnY5Y1dvZVJCX016ajVWU1V3bW0tY3VKQmd0Q3M1bngzaVJsVnNaYVlwSHE1ellaYTdOUWlNSHdCMlZWdDlRY2lwQ1R3bTRYYlk?oc=5",
+          "source": "디지털투데이",
+          "published_at": "2026-12-17T23:53:49+00:00",
+          "category": "BTC"
+        },
+        {
+          "title": "비트코인 6146만 원대 하락, 미국 현물 ETF서 5거래일 동안 10억 달러 순유출",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5OV2VrUU1rVFNfd1RhOE5mUHZXYV83cTI0dGIxVm9FZzRCX0pYZFRTb09nS3VfR3pSeENobXFuLThJU1o2UE5wSjUyVUpabkRzWFZLQnVBUk9kR2tVU3JnZ3l5Qks2ZUFYeTV0ZHhLNkxialU?oc=5",
+          "source": "비즈니스포스트",
+          "published_at": "2026-12-17T23:51:05+00:00",
+          "category": "BTC"
+        },
+        {
+          "title": "코인 100억 달러 털렸다…바이낸스 빼도 피해 늘었다",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5FN0V4S1AyeU93LWVVeC12RkJxbmgyd0ZxQ2owVVdoU3hPV3ZVRWR0ME9IcXU4Wm9pMjR6Tmh3OHNaYW9Qa3RNc2F3?oc=5",
+          "source": "코인리더스",
+          "published_at": "2026-12-17T23:48:54+00:00",
+          "category": "ALT"
+        },
+        {
+          "title": "키르기스스탄 플랫폼 거래 제한…EU ‘국가 지정’ 첫 적용",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9JYkdOZ2NWZHRqMjloNmNaVklLWU5CN2xycU9fa2FsZVVqS0xUOGlfbzdrZ0J4VS1xWkNVTTVBM2duMlFwS2I4dHNB?oc=5",
+          "source": "코인리더스",
+          "published_at": "2026-12-17T23:48:09+00:00",
+          "category": "ALT"
+        },
+        {
+          "title": "비트코인 개발자 10인, 암호 해독 우려에 521비트 전환 제안",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9mRFVFeXpaZE1GblBrYVhBQVhPZ08yUFJPWjY0VnM5anhGbXlJYXFGUE9JZG1Cb2xuYVlWRU41SUJTYmNZQzJWX0NQVnBEb0dfVzhXWV9WN00xSTB5b21SSWV6aVVqTFRZcHdremxQMDMxUQ?oc=5",
+          "source": "디지털애셋",
+          "published_at": "2026-12-17T23:47:05+00:00",
+          "category": "BTC"
+        },
+        {
+          "title": "비트코인, 美 반도체주 강세에도 약세…6100만원선 등락",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE44eGRQVkdCRVpiN0xsUnN3SjM1bzM1R1ltcDg4OHR4a3JyTGhPbUVGSFUycHVTbWR2cG9qdGxSem9ubGtmc0pxQVJnTnp5SHBweWVMYzVXSThMay1yVnpNatIBeEFVX3lxTFBYUE11eTRMbHNFOGs2S3pEWjEzWkFSTGlWaGVzcWV2Z3FCejE1Um1ZSnJwenZFUHVKRmVYNFFlZUlkWkFheFdNSjVzWHdPbUFDNzFrLW5VMGR4R2NMNV9MMHdWQlJLbGYtZDBickZPc1R5UlJtQ1FhaA?oc=5",
+          "source": "뉴시스",
+          "published_at": "2026-12-17T23:46:24+00:00",
+          "category": "BTC"
+        },
+        {
+          "title": "창펑자오, 20억 달러 USD1 전량 매각해 비트코인 등 매입…유동성 압박 고조",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9PZWZBVW1abW0zTlN6cXN6NHR6QWIwdTR4MS1nWTh5VUFQaXFiWU5OUlJpOTZFTXlzTUdsLVF6blJOYnZtUWVUUERxWjdjYno3MmNEbWk5X2ltWFA3eGJEbDZpcXBFWDNEZjJIaXpidnE?oc=5",
+          "source": "블록체인투데이",
+          "published_at": "2026-12-17T23:45:28+00:00",
+          "category": "BTC"
+        },
+        {
+          "title": "미 SEC, '비증권 코인' 고객보호 규칙 연방관보 게재…비트코인(BTC)·이더리움(ETH) 수탁 판 바뀐다",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44N2RBaVF2YkozNVR3Q1p4RkhhYS1uRmF1dV9NNFlscXdwS0NvVW5fQVRIMDJlSzJwVHVGRVdQSHBadmJoTXhKd0FXVUdlenZYUFdaMlpya2dsaEFvNkdLUG9IUWNXTWc?oc=5",
+          "source": "제민일보",
+          "published_at": "2026-12-17T23:44:44+00:00",
+          "category": "BTC"
+        },
+        {
+          "title": "美기술주 훈풍에 반등…비트코인 4.5만달러대[코인 모닝콜]",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVXgxamNDaWh6Z2hUaU9ObUZZSTZjMXFtdkZpQnRKNUk0UGZCWU9vUGl0aGVZR18yRlVsOWhYVlY1LUpCZ3hZSEVCMjZtZHBFczJiZkRxZmd6dHhOZHpwTldCSmh0NkhWcmJyNmZ6dklXdFAtcWpKSG1fRWdMdUlLNw?oc=5",
+          "source": "이데일리",
+          "published_at": "2026-12-17T23:38:04+00:00",
+          "category": "BTC"
+        },
+        {
+          "title": "비트코인 약세 신호의 착시?…달러와 테더가 만든 가격 차이",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5PTkdXWWdOLVJaMXd4Wmcwcmk3VVc5ZHdCOUoySW1xSDBMQ0VrOTBnUjFkd0V2bE1HeU5HamQ0VDZhLW1PUi1zSGlDb3YzLS1VQnRaVjl1YmZoVDBnZmZFNEFERU5wdUs2Q2gySjBxek9JZ2M?oc=5",
+          "source": "디지털투데이",
+          "published_at": "2026-12-17T23:37:35+00:00",
+          "category": "BTC"
+        },
+        {
+          "title": "[코인시황] 비트코인, 美 기술주와 동반 반등…글로벌 긴축 속 4.5만달러대",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE82aENxbThON0g1YUg2TnhlR3FXUm5vVmdsLUdnUWhiamljb28wNU9sOWRfRFZiN3BkUVUwTmM5OTZ5Y3NyVHFOcGlLRU9oVHQ4UkVWVTg1VWM?oc=5",
+          "source": "블록미디어",
+          "published_at": "2026-12-17T23:31:56+00:00",
+          "category": "BTC"
+        },
+        {
+          "title": "[코인뉴스] 비트코인 4.10% 상승…4만6000달러 돌파",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5idHVyTHM1NVRlazJiX1VrQmdfcDVZczRMVDJUd09aekw1bjRvSndDNll2RnJHTkpYTWJiTGtkeHhSOHlybXZRQU9yQ1ljeVRBcnV2Q1FiQS1DRXVrNnRLNndaRnYtSDdy?oc=5",
+          "source": "자본시장뉴스",
+          "published_at": "2026-12-17T23:30:00+00:00",
+          "category": "BTC"
+        },
+        {
+          "title": "비트코인 개발진, 양자 공격 대비 '웨이스톤' 공개",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1yZ3d0WklwR2tldzJTR2ljQmJPRXR4dFpvcWZGWEViQnFVcldzWHRqUmUwLU1SZ293T05lSmJfMFZWZEg4OERjdHB6Vm5tcTJS?oc=5",
+          "source": "블루밍비트",
+          "published_at": "2026-12-17T23:27:00+00:00",
+          "category": "BTC"
+        },
+        {
+          "title": "비트코인 68% 급락에도 상승 전망…온램프의 2027년 시나리오",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1pMFRBbUcyWG9ZSDNJN21SYzQxeTVYZXZ4WDZSWF9pb0JuV2xxOWxJV1N5aEo1MER4VW5rWU1JcS1hU2pQcE53MlVUTHdiTU5KVmh0ZHJWdzR1SXYyc2dIaGEweVlPN0VuUlJtRlhBX05JWFk?oc=5",
+          "source": "디지털투데이",
+          "published_at": "2026-12-17T23:26:47+00:00",
+          "category": "BTC"
+        },
+        {
+          "title": "이더리움 재단, 새로운 위협 확인 \"훨씬 치명적\"…비트코인·이더리움 동시 '비상'",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0xQWJsRHRoOGRLLVhyNWlXNnpPVnFNZ0hhLTBKZENKNHNFQXpSRkwtQlBIZXJOVUZ4VW5RSTFCQ1NYYlFBMkV5OENaMXlJZ3MwN1k2VGptaWlKVzYtNWkxU1F2T0d0Vk9PcWhGU05jcGFaZnc?oc=5",
+          "source": "디지털투데이",
+          "published_at": "2026-12-17T23:26:22+00:00",
+          "category": "BTC"
+        },
+        {
+          "title": "올해 해킹으로 도난 당한 가상자산 13조원 '사상 최대'",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1mTlQxaG9VdmtsNFNZT1pVdGVUQ01jcU80YVVmMVlrejRzeDM0YlNpMWhLYXBOZnE4X3BNZVNmNTRxVU1oSXNoeDRWZVl0OVBRTmIw0gFYQVVfeXFMTkNRclQtRE4xUzN2N3F4NmJ6SGdSNGliMHhhOUJYa0RESHAtekNOT2w5czM0ZERXVDA5TjdWektvRlUzT0h5anhSNWhBWVl6QXUtWjJOQjBjcw?oc=5",
+          "source": "SBS Biz",
+          "published_at": "2026-12-17T23:24:00+00:00",
+          "category": "ALT"
+        },
+        {
+          "title": "한국첨단소재, 양자내성 보안 넘어 가상자산 지갑 권한 감시까지",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fMm1ITkwyekd0eG41enZrTzNfalZaOU5WMFVxcVRhNm84U3VrYjZKUm96OTcxaHhyX0M4WVM4clkyM016ZERSaUEtak53Si1wRGNtTy05bmZTdw?oc=5",
+          "source": "파이낸셜뉴스",
+          "published_at": "2026-12-17T23:21:51+00:00",
+          "category": "ALT"
+        },
+        {
+          "title": "연준 긴축이 오히려 기회?…비트코인 반등 시나리오 주목",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB0c3BxQ3ZubENHeTE1VEFHdTQwb3Z5c3NCZmRWZWdCSTVKVEMtcGtfRGdITWcta3FMeWVNWlVEdTJMd1M0NEJoYmFZalBwYW5mUWUxUW1tUWIxaWdaME5TRjZxVmdCbElTY01BcmxFZmo0NXM?oc=5",
+          "source": "디지털투데이",
+          "published_at": "2026-12-17T23:18:46+00:00",
+          "category": "BTC"
+        },
+        {
+          "title": "트럼프 일가 핵심 가상자산 가치 올해 88% 증발…수익원 흔들리고 대출 부담 급증",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9RNWstblhkUjZZdk5STmRESEdoaEZoNG5pMHR5TmlVM3ptMnhCR01udFlOLURJTmdGeUFyMnZRZ09zZ2FHT3NiLXhJWVNfSzVoVk5BS09nLWUxMTNjQWZrQjlQQVk0TzJFdWxMQzJtMEI?oc=5",
+          "source": "블록체인투데이",
+          "published_at": "2026-12-17T23:15:00+00:00",
+          "category": "ALT"
+        },
+        {
+          "title": "업계 낙선 운동에도...'코인 회의론자' 브라운, 美 상원 농업위원장 선출",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1sYVMwNnU5RnQ2aWd3cVk2ZUlWWGRzU0lJT1h1UVk2Y2tzWmV0Mkg3Nk55bGF5WWtBclZzQWpwTkhSV0xvREV1bDBoZWFoMHpmSU5PWU4wenNIZk5nczlrVm80S1JzYjJaX2puSmRuV0FFZw?oc=5",
+          "source": "디지털애셋",
+          "published_at": "2026-12-17T23:06:04+00:00",
+          "category": "ALT"
+        },
+        {
+          "title": "[아주경제 코이너스 브리핑] 美 기술주 랠리에 비트코인 4만5000달러 회복",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Fcl9qZElJQzcwNGowdkduck0xbTJDbkk0MVNoeE9CVi1tcGkxczlOZzRPR2RSdWZUaVdfamtwZndVQ285RU9LaWNNRExNOHhpTlJOay1pc0hLUdIBWEFVX3lxTE51clJmMmpiX0dXRGtiWHN1MEdPUGNTWG5hSHZVNFl4cUNSYm5od0hFMG1DcmtITTBnU1R5RWk1T1hSSU1sdGp6MGFuWkxHUi11YVBERC1sTHQ?oc=5",
+          "source": "아주경제",
+          "published_at": "2026-12-17T23:04:53+00:00",
+          "category": "BTC"
+        },
+        {
+          "title": "[코인 예측] 비트코인(BTC) 5만 달러 도달 확률 45%…하루 새 12%p 상승",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBWVnNkTV80ZXZGSk1RYk5qLVVveXRtVVZDbmxPUk0tM24yaGlEMzlUYURuRTF2X0paVWpyTDdlMVB0dTFlbHFDV0ln?oc=5",
+          "source": "코인리더스",
+          "published_at": "2026-12-17T23:03:08+00:00",
+          "category": "BTC"
+        },
+        {
+          "title": "에이브 비트코인 대출 기본금리 1%안에 라마리스크 지지…휴면 시장은 별도",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5sMm5Fd05hLTF4Mi04eHNucm12SUQ2NUMySlRvYlV6WThHNEpVZ2JWazFQZDFvbnZVZ0pJYUd1Nk44dFNjUDkxOEF3cGZQdzJXMzhzOGxrdjBtREtJektENmlBZ3RDWE0?oc=5",
+          "source": "제민일보",
+          "published_at": "2026-12-17T23:02:36+00:00",
+          "category": "BTC"
+        },
+        {
+          "title": "낫코인(NOT) 59.48% 급등…업비트 거래대금 548억원 몰렸다",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0tc0J0eVZXTnktMjZBdUJVMmVOWlZWR1pPeFkyejhkalg3UWhGVjFMM0stNHJmbWRxb3FPb25GRHZqLUdJMFdicHJ3?oc=5",
+          "source": "코인리더스",
+          "published_at": "2026-12-17T23:01:49+00:00",
+          "category": "ALT"
+        },
+        {
+          "title": "'병주고 약주나' 비트코인 4.5만달러↑…이더·도지 알트코인 급반등",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1JemtESkVmOHB3c3V0cmhoYlk3aWJFYkZoS0xvMFVUaGZDSVJRTnpXRkUwbmhVem5wcFN2WnpEaXRDNFZCRlFkOTZaSERZdTl3cmt2YVk0Tmw0QWpCWmgxdHJ6M1NIUVBfRkN4YWxpQU9GdU0?oc=5",
+          "source": "디지털투데이",
+          "published_at": "2026-12-17T22:59:49+00:00",
+          "category": "BTC"
+        },
+        {
+          "title": "XRP로 부자 돼 직장 그만둘 수 있을까…리플 전 CTO의 뜻밖의 반응",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBXVnV4eXlQTHp3RTJvNmV4UDhyLVM4eDl6bV9jX0Q4bkVvVm9DQXNycTcwSWFyRGNyY1FGeUZSUC1WWS1qUWdRZGh3?oc=5",
+          "source": "코인리더스",
+          "published_at": "2026-12-17T22:58:00+00:00",
+          "category": "ALT"
+        },
+        {
+          "title": "비트코인 4만5000달러 회복… 이더리움은 8%대 급등",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY0JzaGtVYlJGMTJqay00cnE2bnUtY3VrallmRGRnQlRpM2FicGlSU01ORHpRV2YzQ2VXc2NDRmVpcGl4dHFieVNXU2ttRWpBVnBNZlVJT2oxYTlVeXVYZlZWeGNlbFVyMGo5dndiVXNfY1JMeDMwS1pORVY3NjdfVNIBlAFBVV95cUxNV21YUG1ZeHU0LXpyVTlyYk4tTmg2a3pqQnZMcjJPbTZDMnc3ZGRBRGF1Wkc3VnhjY0o5emRKZDNLNmd4NlNMeDNWSldHNTVJSHhQVDloclQ2VXZRTDRUdGNBdjZGQXRJak14QldrSXZHQlFlZFI0WXY1aTBmUTJGZ09jZEkxYlI4Y0NKem1ueld2UFB6?oc=5",
+          "source": "Chosunbiz",
+          "published_at": "2026-12-17T22:56:00+00:00",
+          "category": "BTC"
+        },
+        {
+          "title": "리플 고래도 기관도 매수세 위축…이제 누가 XRP 가격 끌어올릴까",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1LejV3dWNHUElybGNuWnJzQnVRWGZFME9Db3ZrX1NhRUlhQndjY3pmUUljQnRNVzVzNGhFc2dPMFVaTTl5Sm1PNjh3?oc=5",
+          "source": "코인리더스",
+          "published_at": "2026-12-17T22:56:00+00:00",
+          "category": "ALT"
+        },
+        {
+          "title": "[07:43 가상자산] 비트코인, 美 기술주 강세·달러 약세에 2%대 반등",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QNklsWGJIaWVCc0VnODNRYXZycFQ1QXNPT2pSYzhZVlJxVWJtclhzX24wNkt0ZHZwa3g2ZVZrZHNlSHA3eHV2LTZZRWd5U18zQzUxUzJJaVVrWVdkWTJiTmt3eWZRdVBHTF85MkNzTVQ?oc=5",
+          "source": "신아일보",
+          "published_at": "2026-12-17T22:52:12+00:00",
+          "category": "BTC"
+        },
+        {
+          "title": "리플(XRP)의 '잔인한 반등'…0.80달러 상승이 더 큰 폭락의 전조라고?",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5DV3JRSkR5cmdpY3kzeUM4OWh2dElpZm14Nnl0cHE5NTR2YkhFWEpLdUtLSklLNlVmeU5IVUNoUno4QmJJeV9OTU1R?oc=5",
+          "source": "코인리더스",
+          "published_at": "2026-12-17T22:52:00+00:00",
+          "category": "ALT"
+        },
+        {
+          "title": "에이브(AAVE) 이더리움 WETH 부족분 보전안…다오 최대 3만 9,639 ETH",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9aUm9OTWF6Y1VmMmN6Z3RCeEdvLVdXVF8yRzdtTVBSbHktVXZkZWkwbExDSm9aNGZVOW9HYm85dVo2MWJXNGxkbjZCdGJ0SGg2MXEtaDJiOHlkdW1PN3NnaEwwbmFxY0E?oc=5",
+          "source": "제민일보",
+          "published_at": "2026-12-17T22:49:57+00:00",
+          "category": "ETH"
+        },
+        {
+          "title": "디파이 시장에 희소식! SEC “특정 암호화폐 대출 풀은 증권 거래 아니다”",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9ZZVV3UkJPQWN1RE1Pcnk4RjVya3FITkV0RXZXU0w2MV9WWmR2aXFIWFk4cDF2NU84UV9xMXdsZUZ3bDhSVGRTZ2pB?oc=5",
+          "source": "코인리더스",
+          "published_at": "2026-12-17T22:45:00+00:00",
+          "category": "ALT"
+        },
+        {
+          "title": "S&P \"이더리움, 4대 블록체인 중 디파이 위험 가장 낮아”…최고등급 '1' 부여",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRWttUHNKcFdMdzNZQzFJNGprYW84OUF1UXBjNmJ5OGNNUXpseEFVRk84T3dXdkxZdFBLQmxtdVhtR3FtT1Y1dUxZLVhHWUh0ZVpwRjlvc1N3VWhRaDRISl9zcE1ZdmNVRjBZUFlLcEpZMzJqa1QzenRzNXNyampxVA?oc=5",
+          "source": "이데일리",
+          "published_at": "2026-12-17T22:43:52+00:00",
+          "category": "ETH"
+        },
+        {
+          "title": "양자컴퓨터 공포에 비트코인보다 강한 이더리움…암호화폐 시장의 판도 바뀌나",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9kMUhJaVhDYjctdnRuNU51WGZKOFRycnhjaXRiVFBuclFlem1xcUd0QlZ0TFdVYmhuampkWVFyOUxJWmhvajJPak5B?oc=5",
+          "source": "코인리더스",
+          "published_at": "2026-12-17T22:41:00+00:00",
+          "category": "BTC"
+        },
+        {
+          "title": "비트코인의 '극단적 공포 속 반격'…6만 1,000달러 부활이냐, 신저점 추락이냐",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE00SjNkSGtRM0NFaUpteGdXNjhYSDFscnF4eWVINUhsMzctSGh5VVBhS29WRUhrUHY5ejFGVEV2VW1CVlZOblZoYnpn?oc=5",
+          "source": "코인리더스",
+          "published_at": "2026-12-17T22:38:00+00:00",
+          "category": "BTC"
+        },
+        {
+          "title": "[디지털자산 2.0]\"韓 거래소 대주주 지분 제한...시장왜곡·꼼수 초래할 수도\"",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB6Njh0blYxUVg0eDhjd0J0MGRVZ3dvX2NZd2UwMDdhOERUN09DY2RVNHRyLVJTbGlFM3RXb1owYWJfLWhWclZQQTN6X0pxTUFLWWdkdWIzOXJNQVdlV3lVeg?oc=5",
+          "source": "아시아경제",
+          "published_at": "2026-12-17T22:30:00+00:00",
+          "category": "ALT"
+        },
+        {
+          "title": "스트래티지에 닥친 105억 달러 현금 부담…세일러, 결국 비트코인 팔게 될까",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1DOWZHWkVkQ0tMdFR1aHBtNzlWcUJ6X194bG94Wnd4QW4zVjc4dDQ1QkNjSjlVNlJDQ2ViQmpIeGlZMTM4eW1DekxB?oc=5",
+          "source": "코인리더스",
+          "published_at": "2026-12-17T22:27:00+00:00",
+          "category": "BTC"
+        },
+        {
+          "title": "비트코인 폭락 때마다 사들인 자오창펑…정작 가장 많이 보유한 암호화폐는?",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBKU1VOaEhrRHZTbko1MllDYXhZNTVXOXlFX3laaGd3bzlxRGs1LUw2U1JqYWdsc255SVdyazFiQnFjanQyRWMzUEpB?oc=5",
+          "source": "코인리더스",
+          "published_at": "2026-12-17T22:24:00+00:00",
+          "category": "BTC"
+        },
+        {
+          "title": "EU, 제22차 대러 제재 발효…쿠코인 거래 금지·내년 1월 7일 키르기스스탄 가상자산 전면 차단",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1RdGNtSzRiQ2hHb3FyVk5BZzFWdHhMMkt0SllxYTkwemtPZEQ5WDVsRU1yN1lMUFgydk1mQU45YUZKSXMyeUx5NjhrMkxlb0o0TmxTczkwbGZYa2k1dkpMZjFpOGxHUnZwVV9STWZmT0dIQdIBckFVX3lxTE1RdGNtSzRiQ2hHb3FyVk5BZzFWdHhMMkt0SllxYTkwemtPZEQ5WDVsRU1yN1lMUFgydk1mQU45YUZKSXMyeUx5NjhrMkxlb0o0TmxTczkwbGZYa2k1dkpMZjFpOGxHUnZwVV9STWZmT0dIQQ?oc=5",
+          "source": "메가경제",
+          "published_at": "2026-12-17T22:22:46+00:00",
+          "category": "ALT"
+        },
+        {
           "title": "바이낸스, 수십억 암호화폐 양자 위협 보호 방안",
           "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYlQwTU56cEJxaVZlWi1rZHh4TXk0aHNIUms3bEczS3ZVVlNsM256dzV2a244N1JHejN1R3pVOFlIWWNRQWRELXVYaUI2bXQ5LVNSbXR0RWV0VUp1V1RvMXY0UUk3OTdCWk1ZZ1RVOGNfMTlFc21ET2NZSXRZMXVxNlN0VDRPN1ZBV2hna0QxUUFtMXgxaF9kYktYMDI?oc=5",
           "source": "Bitcoin News",
-          "published_at": "2026-12-17T21:48:54+00:00",
+          "published_at": "2026-12-17T22:07:00+00:00",
+          "category": "ALT"
+        },
+        {
+          "title": "클린스파크, 비트코인 7,442개 3억 7,200만 달러에 매각",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYk9henlYTTlPbnFaOUM2NV9yY015bl9FQm56UHpoMEhNOE1GUnFHaHEyT09ObEZiYkNPeVBNeFFHZ1VlMjBSOV9rdmdFSkdFNko3ai1xUkRaSXg1alJ6dW44LWwyTlVjcGhXeGJadUh2VXZhMGd3ZHVkVFlWTmN3X3VaZXVtcWdJbXpEYW12X3ozWlJMWExERll1dGxFZw?oc=5",
+          "source": "Bitcoin News",
+          "published_at": "2026-12-17T22:03:13+00:00",
+          "category": "BTC"
+        },
+        {
+          "title": "美 위험자산 '활짝'...비트코인 · ETHER · 미국증시 '동반 급등'",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9HSmF5Y3R2eEJGUFo5RHZJaGpsLXZWM2RVWnFsLWZUVVJCZWxQNHk4a2tCNXQwWUpFNjdDRTFQZGltaWlMaVlGRjRNQ3JzV3hjcTU0TEZpRC1DdVlvNzMxc1UxUEZDLUYwSlJkT1dRRnbSAXNBVV95cUxPeC1EdEdId2N0b2tpZm45dWhVM0NUX2stVTNNT1FVZnhQQXBpOFJMYkg5OEgtc3JiYTRTSXlZSmVTQk1KcWFjNmdWb2xZR3ZaZTlRUTcyTHJxMHZQNnVuR2N1WjhrSTM2X1FhUTRnOER0OEhN?oc=5",
+          "source": "초이스경제",
+          "published_at": "2026-12-17T22:02:27+00:00",
+          "category": "BTC"
+        },
+        {
+          "title": "미국증시 나스닥 4.1% 급등…비트코인·리플 시세 반등에도 거래 위축",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE92UW9lZGhPclVQVFRFemlWU01UaFlXSlc2dkpCbW1lZ1pHT2ZHWEFoUWhTeHhGUjVOYTlEdlEyTjhLRkR2SXg1ZkdpamJHakE2T3pycXAzZHhFdzVDVkFfblBTNUYySXRRYTcxcVI2dHBMZw?oc=5",
+          "source": "톱스타뉴스",
+          "published_at": "2026-12-17T22:01:49+00:00",
+          "category": "BTC"
+        },
+        {
+          "title": "솔라나(SOL), 230개 블록체인 중 개발자 성장 1위…예측시장·트레이딩 앱 수요 폭증",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBjcFc5OXgzMXJPYVNMS2x2T0FKNkE5LWtHUDhiZV9sX2RiRndHdGFvenZhUnk3MHo4UFFmNF9JeG5zc1E1bVl6RDRFUDBib2xLTWZSaTRmY0o2YTZ4dnpjejNqLXZ2dw?oc=5",
+          "source": "제민일보",
+          "published_at": "2026-12-17T21:51:58+00:00",
+          "category": "ALT"
+        },
+        {
+          "title": "코인 한파 속 ‘거래 편의’ 승부수…빗썸, 미체결 관리까지 자동화",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5JV0VjRGNXb1oyQzRZVW5iaEtldGxNbkJaakgtRUZkSFozT2lZeURySmhmZE9NS0xMNS1GN1pUYkFZcy13Vkd6dFAyMlMxX2pkS0RURUFFLVdJcGNZa1U3dFI1NNIBbEFVX3lxTE5hQlZ2cmJSUVNTZ1IxWkJ1bjNfeTFjMnJ5R0pSVnlxSVd5RmxTV0V1ZVltY2l2WVZHZGVkUm1OVTlrTG1fc0p5bTc1MjRtZno2QS1fbzk5dTZBcG5xS0luTkNCdVhNSllmME1LOQ?oc=5",
+          "source": "소셜밸류",
+          "published_at": "2026-12-17T21:47:39+00:00",
+          "category": "ALT"
+        },
+        {
+          "title": "캐시앱 개발사 블록, 은행비밀법 위반 합의금 10억달러 지급키로",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOX2JHR1FuLV94N3dBTVNGbnp0Y2F6NW42V19SdFB6QW1HVk0xUnZBaTZOV0dZMWtycHFnOWdJZHJuM0hnVXJKT1BmZmRLRkhGdzQxTG5MQWFJRWhDaWJTeGpmaEJRM2F5SWRSRUdaLXNTN3otdC1RZHI0bEJPZlRCWElBcXZRWWxGT2d2eTFNUkFlNGxfbEliajdQNFRwQlB1aTRJT3lZNGtRWEF6Slk2dkh1SGVvakc1cHNTTllDS2hwc1E4?oc=5",
+          "source": "CoinDesk",
+          "published_at": "2026-12-17T21:47:02+00:00",
+          "category": "ALT"
+        },
+        {
+          "title": "비트코인(BTC) 현물 ETF 첫 연간 순유출…93억 달러 이탈에 알트코인은 역주행",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBjSEx0S240STZvZVMzY2Y3SUFJeTBrRFU4TmMtV1VXZVRLQXMxZy11LWVNRjFrVWhaR2dvRFhEUUJ5dXh6WGw1WEJfelBVM3VWaGxqYXlHVzRjRkw5OTRsRDMyMEtsZw?oc=5",
+          "source": "제민일보",
+          "published_at": "2026-12-17T21:45:57+00:00",
+          "category": "BTC"
+        },
+        {
+          "title": "암호화폐 지식 격차: 설문조사가 신규 투자자에 대해 밝히는 것",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBIdlhtN3JPbE93N1V3VU9FZ3RIZnRpOGRCNzhvdEEwSUtsbHBaMUFQQkpneFRFRmk3OEswRHplTXFuQWwtZVhQalp4c3dYWUxESm9GZ0RrNlUtS2JXRE1wdXljYUMzVmRIZFVlZEN4Nm1yYlozSTdqN21QSEZVZw?oc=5",
+          "source": "FinanceFeeds",
+          "published_at": "2026-12-17T21:40:59+00:00",
           "category": "ALT"
         },
         {
@@ -774,6 +1271,20 @@
           "category": "BTC"
         },
         {
+          "title": "\"올 게 왔다\" 암호 전문가들 비상…AI 위협에 30년 된 보안 흔들",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE13b3lZdVNqa0FTVDlsRWlLdWFmMTR6U0xJUUFPc2JVRUJQNlZ4NTdrNE9HZFpDaWJPZVhjbnNtTVNJZVhoU0xPRGxhRDhrV3lFaTV2UTJzTkU3OWlWMGNWLXNrNkd1ZHJ0WVlVWGwySjc0ZmhkUXo2cdIBeEFVX3lxTE13b3lZdVNqa0FTVDlsRWlLdWFmMTR6U0xJUUFPc2JVRUJQNlZ4NTdrNE9HZFpDaWJPZVhjbnNtTVNJZVhoU0xPRGxhRDhrV3lFaTV2UTJzTkU3OWlWMGNWLXNrNkd1ZHJ0WVlVWGwySjc0ZmhkUXo2cQ?oc=5",
+          "source": "뉴시스",
+          "published_at": "2026-12-17T21:10:00+00:00",
+          "category": "ALT"
+        },
+        {
+          "title": "[뉴욕 코인시황/마감] 반도체주 랠리에 비트코인 4만6000달러 회복",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE56YXdTd3JXWjR1NVpFNF9kWnZzYU11R2FLQ3dmaTJubndNMVB6aGV3aG8wdHB4QlcwbmhZdlV6dXQxLVVtYnM1RVA1R1p3MnRHMXZFTzAtTEY?oc=5",
+          "source": "블록미디어",
+          "published_at": "2026-12-17T21:07:01+00:00",
+          "category": "BTC"
+        },
+        {
           "title": "[뉴욕 코인시황/마감] 비트코인 4.6만달러 회복…숏 청산 3.79억달러",
           "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE56YXdTd3JXWjR1NVpFNF9kWnZzYU11R2FLQ3dmaTJubndNMVB6aGV3aG8wdHB4QlcwbmhZdlV6dXQxLVVtYnM1RVA1R1p3MnRHMXZFTzAtTEY?oc=5",
           "source": "블록미디어",
@@ -795,6 +1306,62 @@
           "category": "BTC"
         },
         {
+          "title": "이더리움, S&P 블록체인 위험평가 1위…2개 네트워크 뒤처지다",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ocXFBMnVPeFRaNGNuQWRpNl9rQWNGWDlIcmpNTlFHdWluTVBMYjJCc0drV29YYzFpa3V2bGxLUzJOSnN1RWRkMmwtQzRJaWVKOWJ6RC1VZldSN2RZaVItOGhjbE1lRFJqMHBNWUVkakFTSmY2bFhmZ3hlWEo?oc=5",
+          "source": "BeInCrypto",
+          "published_at": "2026-12-17T21:03:55+00:00",
+          "category": "ETH"
+        },
+        {
+          "title": "창펑자오(CZ), 비트코인 저점 매수 후 BNB 신호",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8tUUpQYmRoRmh1VzVLdXFDTmxTbDNUMlEwSk9XeHpvZnNZeC1RTi1RbGdpSkFQTF80ZjFkM1RGVTdWU3ZMa09RWk5OS1ZxLTl0cVNIZ0FHZkRtdzMzMy1wMlQ3V3BCQlZkRGlKZVhFdmFrWGhaVDJB?oc=5",
+          "source": "BeInCrypto",
+          "published_at": "2026-12-17T21:03:55+00:00",
+          "category": "BTC"
+        },
+        {
+          "title": "비트코인 신규 수요 진짜일까…데이터 내 숨은 경고",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE85ckhYallnUFh2Ti02SmtIMU1ia1VfMDRPLU9oMVlmRnZxa0s2WHhpNGRMaThYcW93Wm5hbWpDc19kZVJlaHV3TGQ0M0liQmRaU0Y3NVFiX0JVd0JDXzNOWFRULUYtakRUZkd1MlFIZ2w?oc=5",
+          "source": "BeInCrypto",
+          "published_at": "2026-12-17T21:03:55+00:00",
+          "category": "BTC"
+        },
+        {
+          "title": "퀀텀 우려로 12월 비트코인 변동…2027 전망은",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5hZlhCekxBMVdCa2E0cXRXMXpTcUx2azRtWGd4MEl5d0lYWWpPWDlrN1FFRWhfbHdNTzEzQUVEYlcybGFERHZJbGxlaUFmenJBZWFtM0hzcTJ6N1NnMTl3ZnVuRDlHZGpPaG5DNWRPWXExRmlSck4tUw?oc=5",
+          "source": "BeInCrypto",
+          "published_at": "2026-12-17T21:03:55+00:00",
+          "category": "BTC"
+        },
+        {
+          "title": "비트코인 300억 달러 이동…암호화폐 양자 대비 가속",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCbG9KcWd5VEtSeG1OdkpTTTBrRllKRm52X2YxbmxpUm5sUlNVVXI0ZFpZUlVySmRueE43c3lJSUdhM2M0Z1ZmQzNrTGZ5bVFfbUNsb0V5RXVvcURIV2tyS1RPTGYtNE83X1Njc1YtaUs?oc=5",
+          "source": "BeInCrypto",
+          "published_at": "2026-12-17T21:03:55+00:00",
+          "category": "BTC"
+        },
+        {
+          "title": "마이크로스트래티지 비트코인 계획…10억 달러 시계 돌다",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5rU3RORDN5WUJuMnJ3aE5HQXVHQUVFQVN0TEdJaWQ4RlJGWk9hR1BiRUFWbjZxLVdyZ3RjNkRnYm1FbjQ3TGUxNFF6MzY0N2J0VF9kTXptOXBTZGtrMHZIcDlma3Etc0pYeFVlVzR0YS16Q2hfWDBiNVl3?oc=5",
+          "source": "BeInCrypto",
+          "published_at": "2026-12-17T21:03:55+00:00",
+          "category": "BTC"
+        },
+        {
+          "title": "이번 비트코인 투매…2018년엔 없던 인플레이션 문제, 카웬 주장",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBqdWthekR0ODhZQmp6RVR6bXhBYXozVUtyT0V6WVdDNGhSSXg1emloU2xGOUFiMjB3NU1LTzZrekExTEVKelpfWUtjR2dRWW5ldTUzaTRGTGF1UkU0NF8zSHd3aU1aZ0RnTWZiSDJIa2hEUmJMbG5sRUNwMA?oc=5",
+          "source": "BeInCrypto",
+          "published_at": "2026-12-17T21:03:55+00:00",
+          "category": "BTC"
+        },
+        {
+          "title": "브라질 최대 암호화폐 거래소, 4900만 달러 해킹 후 출금 재개",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbjhlWGdmQWZTU1Z3ak5OS0pycGhITkNOREVZNjloZy1jQlNtY3FVeXM3aHltaWRUMGotaWJ2NUw4UEJBRUU3OUxsclBhcDVjZFFHNWl5cENVTGZLenN2b18wTzRON2dCRC1vOWNCdXB5U3E0YVl0NXFackV5NXlXSHdLVUJyZ2pkQkJmWGxR?oc=5",
+          "source": "BeInCrypto",
+          "published_at": "2026-12-17T21:03:55+00:00",
+          "category": "ALT"
+        },
+        {
           "title": "[줌인IT] 디지털자산 골든타임, 또 한 해 날렸다",
           "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9rYTFlT2tpVGJJZ3R5WjZtZm9oMzYtbnR4Vjh4Wk1GWUZfdFoybE9vYjBDSGhGWTVsa0FJOEY4VUFrbk1Tem1WTlBhM2RjTV96eGpWcEwtRjFWaW4ybmZPVjBTQ3JuS1hZRGl0RnI0ZjDSAXRBVV95cUxNNVFzX0xYS2pqZGlRNDdWUElEYW1mVlVjd0oyUnlOcEV0ZjRoWkhTR2NKbG1pM2s2LUk4U0RpVG9weERzMkVGQThESzBGTWN4UDE5OVU0T2hoY3lmSFBUNy1hN3owZ0c1NDlXZVdINFlPSzhaeg?oc=5",
           "source": "IT조선",
@@ -807,6 +1374,13 @@
           "source": "블루밍비트",
           "published_at": "2026-12-17T20:45:37+00:00",
           "category": "BTC"
+        },
+        {
+          "title": "UBS, 신규 펀드로 스테이블코인 준비금 경쟁 가세…2027년 펀드 지분 토큰화 계획",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSllTNnBSTktya1A5aUNxUFJSVXFMN3RLVy1zaHhhbGFiTUxEN3htQnJNeURSSlB6WFFFeUhZdHd1OUd6aldLeXBWaEd0ak9EOWktY21pcGRyazBMZThrNGRtdENTUEZ5MnZyZzM0YmVOMXh5dnVtZDh3VFIzX3RnSGRFYktFc29iWXh3Ry1XclV5M1Z1cmpaazF3M2pTOWhjRFdpVEpmdThzWnVCTWVGYWlBSVp3NUEwSDZhaktweUZ4d0ZvcWc?oc=5",
+          "source": "CoinDesk",
+          "published_at": "2026-12-17T20:44:33+00:00",
+          "category": "ALT"
         },
         {
           "title": "이더리움, S&P Global 블록체인 위험 평가서 솔라나 제치고 1위",
@@ -837,13 +1411,6 @@
           "category": "ALT"
         },
         {
-          "title": "클린스파크, 비트코인 7,442개 3억 7,200만 달러에 매각",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYk9henlYTTlPbnFaOUM2NV9yY015bl9FQm56UHpoMEhNOE1GUnFHaHEyT09ObEZiYkNPeVBNeFFHZ1VlMjBSOV9rdmdFSkdFNko3ai1xUkRaSXg1alJ6dW44LWwyTlVjcGhXeGJadUh2VXZhMGd3ZHVkVFlWTmN3X3VaZXVtcWdJbXpEYW12X3ozWlJMWExERll1dGxFZw?oc=5",
-          "source": "Bitcoin News",
-          "published_at": "2026-12-17T20:16:07+00:00",
-          "category": "BTC"
-        },
-        {
           "title": "이더리움 공급량 3분의1, 잠재적 양자 위협에 노출…거래소 보유분 1300만개",
           "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBGU0MteDU2SmM0T3I5dURVRVg5R3R6QTVmM1J5azJGdUZJbXNrOFFaVVlybUVDRWxaYlMtMFp0TDJGTmlsTmRRNG1Tb0FNS1pB?oc=5",
           "source": "블루밍비트",
@@ -855,6 +1422,13 @@
           "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE12bWN2VldESTNTQ0NsTzlzbXBVWnh2MUlEd25ING1NX21hUHhJVjVQS0JLOEFMeUcwUHZWVHZ0eTRleGxZNHl4c0IyN2FhRC1XSUprUWZFTzjSAV5BVV95cUxPVEVTSEFMcTFFRVBGUnBBT1kxRmotZ1RsZHJCdFkzbjZ4RDFGMmR5Xy05ckZEMUJHSGxpaXVMZVJUVFV4dWtHdE9ONlhSd0x3UV81S096ZXdQV05NM05n?oc=5",
           "source": "토큰포스트",
           "published_at": "2026-12-17T20:01:37+00:00",
+          "category": "BTC"
+        },
+        {
+          "title": "AI 연구, 비트코인 암호화 도전…위협 없다는 관측",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBaTFNBNVlHdG94a3V6UnVyWmhTUzdyeS1WR3dfLXVOTWRtUjEzbXBfTHRZZEdPdmxSa1V6RnRYSlRqT3cyeV80MFVLbVZfeVJkczhfeHJRX3RTam9haVhSZlgwc3laNWhRelN1bTA2QzdkQTFURXh6Y1RR?oc=5",
+          "source": "BeInCrypto",
+          "published_at": "2026-12-17T20:00:00+00:00",
           "category": "BTC"
         },
         {
@@ -870,625 +1444,51 @@
           "source": "핀포인트뉴스",
           "published_at": "2026-12-17T19:54:49+00:00",
           "category": "ALT"
-        },
-        {
-          "title": "이더리움재단, 비트코인 수학 공격 보류",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBuRzlEUk1mZlplcjZjS2oxQVA2N2pQT2lpR3gwbnc5Y1g5VmYxVTZaRG5CbjlscjBpdVNoeWFWT0lVZDdST08tcVBoUWxZMjJYTWlXcjREdlBERzA5R1Q4NkdkUnh2Wk56bVRkUW92cUZUM1NJZm9NdG9BaENzdEU?oc=5",
-          "source": "BeInCrypto",
-          "published_at": "2026-12-17T19:54:05+00:00",
-          "category": "BTC"
-        },
-        {
-          "title": "비트코인(BTC), 4만6000달러 일시 반납",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zQk9xTW5KT0tVZU1uUFNMVFNIeHpRaHVsQ0VyVWhRQi1KYW9oY3ZrVGNPYTM2V2w4LU5COVNDMTNSdXRjNlp1WGZPOXpfMlNG?oc=5",
-          "source": "블루밍비트",
-          "published_at": "2026-12-17T19:31:36+00:00",
-          "category": "BTC"
-        },
-        {
-          "title": "시프 “BTC 1만9000달러 경고…스트래티지도 타격”",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1TTk9YX1cyQl94YWRjYUVNQk5MT2J6ZWszSnFwT2VBYVFodXBWOFJqcVNrUTV2MXJoZEVpTHFJY012RUpDSGxwa0dhTHNpcHlFTVNnQVhtUUQ?oc=5",
-          "source": "블록미디어",
-          "published_at": "2026-12-17T19:30:51+00:00",
-          "category": "BTC"
-        },
-        {
-          "title": "이더리움 스테이킹 이용자 이탈 확산",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1temctc3dsZXVmd09sX25wUWlub2JRcGVNaHFZb0IyTkRrS08yOUxxZzZSWTNzb29EZlp0Q3lLMWY4MVZpR2hnN0hkY2ZoU2FuUGk2WEtUSzdSUTRFalpTQ1c1N216aF9KSzBxcg?oc=5",
-          "source": "경향게임스",
-          "published_at": "2026-12-17T19:27:13+00:00",
-          "category": "ETH"
-        },
-        {
-          "title": "비트코인 6200만원 회복, 이더리움은 8% 급등… 알트코인까지 들썩",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE91M0U0T0RhcFl2cEpwOWo2VjVmMG9qZlR5bG9JU1ZZaWxqRWNQR0EtU3dzbFo4M0R1bEJPeHB1Ni1YVm93ZG1Gb1NPN3NhRzdPWXdYRkFGbWxnSUZSSURKdVpueXpZcDdITGpYMFF0VE9RTG_SAXdBVV95cUxQcHRVZnRySGN1Y1R1bklfOFBGb3F5bEZGT0JyOFpLaGtLQ3hrbTNDN0t3T2FhM0trVnhqV1A5ZVlCaWlIemVrb1pYajMtMXc0NHBZNXNSTEFoTW1ScHZsVVdaTWQ2Y2F4TTRBOTRNRlktenZCTlVkcw?oc=5",
-          "source": "핀포인트뉴스",
-          "published_at": "2026-12-17T19:26:17+00:00",
-          "category": "BTC"
-        },
-        {
-          "title": "미국 비트코인 현물 ETF, 5거래일 연속 순유출…누적 10억달러 넘어",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1oMFJqcGxjRERZVDc1WlZrMklnWlV1dGZsNjh0S2JFcVRxQnBNVElnTHFXNklGVDE4VVA1VWNWY2ZzVDk1em0xZm9TX3JydGhH?oc=5",
-          "source": "블루밍비트",
-          "published_at": "2026-12-17T19:14:02+00:00",
-          "category": "BTC"
-        },
-        {
-          "title": "S&P, 이더리움 블록체인 위험도 최저 평가…솔라나·아비트럼 2점",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBHcFV6OFZ3bmZVT284V2g2bFhUNDZNYWJLejdPUHNVdS1jWTJBS2dhZ2pmTENKOEZBQklFOXRYRUxLdEFGNU4xZHNHbGRZWmpI?oc=5",
-          "source": "블루밍비트",
-          "published_at": "2026-12-17T19:12:59+00:00",
-          "category": "ETH"
-        },
-        {
-          "title": "비트코인 8% 반등에도 공포지수 ‘5’…관건은 5만900달러",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1CaDFCQVBrLVNtQm84cll0RnRpdklCaFNOeXRPTkZRTllSUERFbUxWZE9kck9xQ0VfSVA0RWxiYkVnTDl5MTlKQ3AyVld1V3pJTjJVZnJvaW8?oc=5",
-          "source": "블록미디어",
-          "published_at": "2026-12-17T18:53:32+00:00",
-          "category": "BTC"
-        },
-        {
-          "title": "이더리움 저스틴 드레이크, ‘훨씬 더 파괴적’ 암호화 공격 경고",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPV185WjUza0FzZ0NpV045WnRtYTlVVkotUjhjTFpXdnNRMHAydGUzblRUdWFHaXJKMTAzazBFS1hoSm9FZG5YQTlWRGZ4UGJxZ2pCcnJHSDkwTFJHdUI5QU1jWHNNZF9VWUhFRjBpWU05MGphMlRfNmEwUFZKRE5Fd0dmVTFHWEw5ekZ3UmZ4ME9RTEhDZU81UFc3OGZaMUFnM2JyelZEcmpCM3pmRXNmM1c0NHBPdVk?oc=5",
-          "source": "Bitcoin News",
-          "published_at": "2026-12-17T18:51:20+00:00",
-          "category": "ETH"
-        },
-        {
-          "title": "비트코인 가격 4만 6천 달러 반등…애널리스트들 추가 매도 경고",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNX0tJeThRd1JKZnhtZkVURlRLMmVFUzBxRVJ4SzcyUjNCQjRhNG1yZjUyRkpIaTgtZDJFaEpFSUlHWUY0N1lQdVh3b3cwS0hyR3E5dlo2c04zTldyZ1lXWVpvZXdCUWY5bFV6SEJ2S21icHdYN2JMVVM3c2ZRMXI5S3Q0akc4SUNaLUhMQW5Nb2ZIekJpZnF3VUVDb0JST0hXZkdZMjlYczJfMmVzcXBlVVlra3BtenVMbUdZMjFucHlYOWlB?oc=5",
-          "source": "Bitcoin News",
-          "published_at": "2026-12-17T18:51:18+00:00",
-          "category": "BTC"
-        },
-        {
-          "title": "비트코인 ETF 자금 유출 10억 6천만 달러…보유량 19개월 최저",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZjVpcFAtR1FVdUx6aGhUMWtrY3ZlOHNLSG4xb3lIcldJemVEY2JWWFNJb19yVkpoWloxSlRIamR0dWhLd1VCQk52RDRrel9oV0hOUENsVkNpVlYxRmUzdGMwMnA0ZE9zb3lXeUN6eGtRdXlKdGdWRUF4Q19WcmljYS1vdDJHVHp2SFZHQzVCOXhLdGIwSUc4NXMxMG9tUXZSRzU5LU1peFhNOHdEaEF4TnpFNGVQMHB0SXc?oc=5",
-          "source": "Bitcoin News",
-          "published_at": "2026-12-17T18:51:18+00:00",
-          "category": "BTC"
-        },
-        {
-          "title": "Santiment: 연준 금리 인하 전 비트코인 바닥 가능성",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYXJLWnVHRkhLT25xRmExdW55VXVsOWJ2VnZLd1VncUIwazBBS1VHQzAwTGNHS2VvR2l6bzNjSF9JMmtFVWd6WUlQblRkTk5EbGw5UHZ4UGIzSmNsbXJVWkZPUEUyeGRqOGgxQmFvRU13MUZpYl9uUVpfVUhoTUJndUVEb3ZkQzBXcTFBbkhXekl1S0FHRzFuNkFjVTc2LUpJ?oc=5",
-          "source": "Bitcoin News",
-          "published_at": "2026-12-17T18:47:06+00:00",
-          "category": "BTC"
-        },
-        {
-          "title": "CleanSpark(CLSK), 데이터센터 사업 추진 위해 비트코인 3억 7,200만 달러어치 매도",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeFlMWF8xNndKRGd4LTBUeEdQc3lwbGNKQzhVNFRzN3M3WnhiMGtjMHd1RWk4VjVQY2xVZzduRkpwZU1qUzFaaV9hVGVDYXV2cEZseXdjSjNPdG9iTkFkcG9sQXVvMUk0dDVCMlNIWmNPOUJKbnlRd19NRGJIWDBwOG45Wm5HRGptdkNleGZlNU92VnFfNFdZaVNRemE5WlJ0?oc=5",
-          "source": "CoinMarketCap",
-          "published_at": "2026-12-17T18:30:00+00:00",
-          "category": "BTC"
-        },
-        {
-          "title": "코인베이스 베이스, 33인 그룹 구성…양자컴퓨터 위협 대비해 지갑 보안 강화",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTzk5cndxWTNlSGFJcEhfZ1JBekk1bS0xMGx6UXc5YS13eURQeURaV01qVHJDN2NiTjdpa2NmZXFndURqSmlIMGpqeFRxVGk0WlE1VzZPYy1qbGFhMGt6UXdKQnpoYkxkeFhHTnZuanlSZ0VwRmE4SlpvNXB0bDk0anBycDJOUTlac0ZPRjg1clFIVjNOTE9YdUhLU1NWQmkwcXp5M0RuQWFhN3BEME5xTTNvVnlrX0Jmb3JvcDluLThqVlU?oc=5",
-          "source": "CoinDesk",
-          "published_at": "2026-12-17T18:00:00+00:00",
-          "category": "ALT"
-        },
-        {
-          "title": "워런·브라운·워터스, 주요 암호화폐 감독 위원회 장악",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRFdlRGMxeGt0ZWV6Y2JYbHBWOVhzbkt4VHdCYllkcmsxdXRVTXRzT2l6cXBQcGU5ZWtsYi1ua0hVal9MTEJIanZpV3RpbGlkSngzdktIaFlVWmNPX2JMSU0tSERKSUgzVUg1d2VjMDQ5RnhPNjlwd2Q5ckhBSTdMTy1RcWFvQlNsejU3dHpYRUZBWlVKdS1TM25hdDgxd0lyVVRweVZfN1dWRzQzWUlsMTNaYWQ?oc=5",
-          "source": "Bitcoin News",
-          "published_at": "2026-12-17T17:46:45+00:00",
-          "category": "ALT"
-        },
-        {
-          "title": "신시아 루미스 \"민주당, 가상자산 고객 보호보다 정치 선택\"…클래리티법 반대 비판",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9fanFFTmNOeERJbWpiby1BaEI0UDJzWWlOTkJ3eVN4ZU1YZVVGUk4xUjBYZDcyNFZBYXNkMFZMYXhhRTFOdU40Xy1pMG80WGxL?oc=5",
-          "source": "블루밍비트",
-          "published_at": "2026-12-17T17:44:26+00:00",
-          "category": "ALT"
-        },
-        {
-          "title": "비트코인(BTC) 반등에도 채굴 경제는 '바닥'…해시프라이스 사상 최저",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QYWVRcEZ1dmotYWtyVWptZGRUQk05N0F2cElqUTFsVWNoNnpzbkJDc0JBb05xUUJkZmxydHU1b29JWXRVcDRfTVp4RzhEcklNd1dQdTdUSDJSTnpnakdGTlBsbGNpSU0?oc=5",
-          "source": "제민일보",
-          "published_at": "2026-12-17T17:39:00+00:00",
-          "category": "BTC"
-        },
-        {
-          "title": "클린스파크, 비트코인 7442개 매각…텍사스 585MW 전력 확보 진전",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE41S0pZZEpZby1HTlFVanltRGRZR0dfRmtVLS1Sa1hSSndoOGFFNy1TZXUzTjZmdFJMNFk0RENvYlFBYmF3bkVRVWZTOGp4TXdW?oc=5",
-          "source": "블루밍비트",
-          "published_at": "2026-12-17T17:35:41+00:00",
-          "category": "BTC"
-        },
-        {
-          "title": "비트코인 신규 수요 진짜일까…데이터 내 숨은 경고",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE85ckhYallnUFh2Ti02SmtIMU1ia1VfMDRPLU9oMVlmRnZxa0s2WHhpNGRMaThYcW93Wm5hbWpDc19kZVJlaHV3TGQ0M0liQmRaU0Y3NVFiX0JVd0JDXzNOWFRULUYtakRUZkd1MlFIZ2w?oc=5",
-          "source": "BeInCrypto",
-          "published_at": "2026-12-17T17:11:35+00:00",
-          "category": "BTC"
-        },
-        {
-          "title": "창펑자오(CZ), 비트코인 저점 매수 후 BNB 신호",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8tUUpQYmRoRmh1VzVLdXFDTmxTbDNUMlEwSk9XeHpvZnNZeC1RTi1RbGdpSkFQTF80ZjFkM1RGVTdWU3ZMa09RWk5OS1ZxLTl0cVNIZ0FHZkRtdzMzMy1wMlQ3V3BCQlZkRGlKZVhFdmFrWGhaVDJB?oc=5",
-          "source": "BeInCrypto",
-          "published_at": "2026-12-17T17:11:35+00:00",
-          "category": "BTC"
-        },
-        {
-          "title": "퀀텀 우려로 12월 비트코인 변동…2027 전망은",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5hZlhCekxBMVdCa2E0cXRXMXpTcUx2azRtWGd4MEl5d0lYWWpPWDlrN1FFRWhfbHdNTzEzQUVEYlcybGFERHZJbGxlaUFmenJBZWFtM0hzcTJ6N1NnMTl3ZnVuRDlHZGpPaG5DNWRPWXExRmlSck4tUw?oc=5",
-          "source": "BeInCrypto",
-          "published_at": "2026-12-17T17:11:35+00:00",
-          "category": "BTC"
-        },
-        {
-          "title": "비트코인 300억 달러 이동…암호화폐 양자 대비 가속",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCbG9KcWd5VEtSeG1OdkpTTTBrRllKRm52X2YxbmxpUm5sUlNVVXI0ZFpZUlVySmRueE43c3lJSUdhM2M0Z1ZmQzNrTGZ5bVFfbUNsb0V5RXVvcURIV2tyS1RPTGYtNE83X1Njc1YtaUs?oc=5",
-          "source": "BeInCrypto",
-          "published_at": "2026-12-17T17:11:35+00:00",
-          "category": "BTC"
-        },
-        {
-          "title": "비트코인 8% 상승…암호화폐 랠리 이유 3가지",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fMzZKZUVtWnp0dVFTbTVkQWFqdmNFTnZBMVM3MzdlR1F6QVhjVk1BeDVHVmxGT0g2M2VqckxxN2hPcFpqU0NTWEVra3JaM1lOSlQ4WHJlY1J4WklLTkVMcHhNUVpxUlE?oc=5",
-          "source": "BeInCrypto",
-          "published_at": "2026-12-17T17:11:35+00:00",
-          "category": "BTC"
-        },
-        {
-          "title": "마이크로스트래티지 비트코인 계획…10억 달러 시계 돌다",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5rU3RORDN5WUJuMnJ3aE5HQXVHQUVFQVN0TEdJaWQ4RlJGWk9hR1BiRUFWbjZxLVdyZ3RjNkRnYm1FbjQ3TGUxNFF6MzY0N2J0VF9kTXptOXBTZGtrMHZIcDlma3Etc0pYeFVlVzR0YS16Q2hfWDBiNVl3?oc=5",
-          "source": "BeInCrypto",
-          "published_at": "2026-12-17T17:11:35+00:00",
-          "category": "BTC"
-        },
-        {
-          "title": "이더리움(ETH) 11%대 급등…알트코인 숏 청산이 만든 반등",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Xck5LcDF4cHhNcVY5TWRfR0ZPUklxc3R5OUNwRFdnX2h5TFAwTlh3OFhjMEZ2MkhlUzdLaGlfNDVuRkxVeWFhV0FkeWpveFZhNjE3NFdPblZkYUl0Tm9LM2xwc2JRN00?oc=5",
-          "source": "제민일보",
-          "published_at": "2026-12-17T17:08:07+00:00",
-          "category": "ETH"
-        },
-        {
-          "title": "암호화폐 겨울 속, 거래소들이 일으킨 TCG 가챠 열풍",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vYzJuNHp1d1pzempPRjdLWFhVUWFBQWFPUkdpZG4tdlFoVzNPN3JLUUpJaDlVMndjR2V0UFdsU1JNT3R0Nkd1cXA2ejlReGM4WmtqRlNpQmtiOGFQMnNOYS1lOUVmN01uMERFdzlOLUlVNkQyQjBNbEkxYUpFU1k?oc=5",
-          "source": "PANews",
-          "published_at": "2026-12-17T16:50:50+00:00",
-          "category": "ALT"
-        },
-        {
-          "title": "2026년 가상자산 탈취 100억 달러 '사상 최대'…북한 연계 세력이 86%",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9VZlVHaWNpMTRER0hfQzJfUS1GemlvenF6cWltOC1xRmM1ZzB4OVJsVy1kNDJPSmI5QmZBZDBuMV9oUHpHdlZEVmMzd2FEeWVhMWVKMm1lSUZtalpYVjFGUEdEMFZYbzA?oc=5",
-          "source": "제민일보",
-          "published_at": "2026-12-17T16:23:50+00:00",
-          "category": "ALT"
-        },
-        {
-          "title": "\"비트코인 내년 2만 달러 밑돌 수도\"…금리 상승에 금융위기 경고",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB1WmRrNkR2SmxEaDl3bUFKT2pMZ3F3c2RyTG5mWUJUSDJKZzk2dXlvenZJSVlPdlg3OFl0MG94Rzczd2cxN096ZVpuaDZCaTJ6aFJ3RG9iYkktbDJQUXRSLdIBZkFVX3lxTE9Ec1BXZGtnTVFNczZNQllDQ2hyQjNDWU5GQWZmaWNxVURQTDhtLW9PVEFSbC1hNXdBODY5NE1hY1pSUkpIZDZLVVVjMGhUSmk0YnZLZFZDaVJnbGlKSDNabndaa2tyZw?oc=5",
-          "source": "토큰포스트",
-          "published_at": "2026-12-17T16:15:38+00:00",
-          "category": "BTC"
-        },
-        {
-          "title": "상위 50개 암호화폐에서 5개 거래 세션 간격에 걸쳐 데드크로스 관측 | 주요 뉴스 | 코인마켓캡",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5IMl9sYmpzanNRUEJIeFpsTjE1dGN3S2VTdE1vbnY3dE5UZWVoeW5MbnRBSDBUb0J3SWVYMXdJbmlscThXNk1ZdkJRT0IzNHd3MGxpcUhFQnFFVUlhRTNGX0dOSWVvRXVHRW5NWXExcl9hTHlX?oc=5",
-          "source": "CoinMarketCap",
-          "published_at": "2026-12-17T16:12:00+00:00",
-          "category": "ALT"
-        },
-        {
-          "title": "투자자문가를 위한 크립토…결제·신뢰·AI로 돌아본 올해의 디지털자산",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRlVEa1hOa3lDT3JuX3N0b01SMTlzQmZBWVg2emdQZWRoREp5NFpUdVRsRmNGWHR2Z3BzU2RqblFxcVV6ZkZWUWNIMnZPVHBJc3pRZUZaLU01Wk5RcG1sbWhxaUkwUWFmT3JlVkIwT0FxRDEtdWhwVHE3a3lwR1ZRVVduQm5jTnhHVU5tTTlNblUydmw4ZUFiTUxPV0xxRWpWeElnZVl5a29lTkFlelNPLWROMmxkQlpYOWt6ckpxZE9XZw?oc=5",
-          "source": "CoinDesk",
-          "published_at": "2026-12-17T16:11:38+00:00",
-          "category": "ALT"
-        },
-        {
-          "title": "EU, 새 대러 제재로 키르기스스탄 가상자산 업계 전면 차단",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQVFlaUxvM0NOSDJudzRjN3c0VXV0SEkyU2NGQkktdWdaQkRCM0hSMmt5U3QwVVB6OExhcllwdVZBanNQbzEwOTlxRVVNR1o1YnhSOG5kTmVXSGV4ZFFTWHBmakRmaGlKTnNQRVdjeG1HcFVDLUM0S1JfdFZWb2tzcjlSQzhhTVNnZWl6NWF3WDVHY2w2QWZDaGdncHgxWHF6NjhwVkM1Wnk1em5wbFZJc3RlOXhkZUhaaTFiV3JiUFpDNmlS?oc=5",
-          "source": "CoinDesk",
-          "published_at": "2026-12-17T16:09:17+00:00",
-          "category": "ALT"
-        },
-        {
-          "title": "이더리움, S&P 블록체인 위험평가 1위…2개 네트워크 뒤처지다",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ocXFBMnVPeFRaNGNuQWRpNl9rQWNGWDlIcmpNTlFHdWluTVBMYjJCc0drV29YYzFpa3V2bGxLUzJOSnN1RWRkMmwtQzRJaWVKOWJ6RC1VZldSN2RZaVItOGhjbE1lRFJqMHBNWUVkakFTSmY2bFhmZ3hlWEo?oc=5",
-          "source": "BeInCrypto",
-          "published_at": "2026-12-17T16:00:00+00:00",
-          "category": "ETH"
-        },
-        {
-          "title": "이번 비트코인 투매…2018년엔 없던 인플레이션 문제, 카웬 주장",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBqdWthekR0ODhZQmp6RVR6bXhBYXozVUtyT0V6WVdDNGhSSXg1emloU2xGOUFiMjB3NU1LTzZrekExTEVKelpfWUtjR2dRWW5ldTUzaTRGTGF1UkU0NF8zSHd3aU1aZ0RnTWZiSDJIa2hEUmJMbG5sRUNwMA?oc=5",
-          "source": "BeInCrypto",
-          "published_at": "2026-12-17T16:00:00+00:00",
-          "category": "BTC"
-        },
-        {
-          "title": "[미국 특징주] 비트코인 폭락에 올해 DJT 77%·ABTC 83%↓...투자자 29억달러 손실",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qWlVYYUhCY0xDT1l4ZjlsY2lXRkJ5OFhMZm04R3JXeE5TODZqdXNTRmNUcDcweFh6cDJMMlk4VTZOQ2Rydm1xZGhkN2VlSEZYYmFzTzNVX0JnNkdl?oc=5",
-          "source": "뉴스핌",
-          "published_at": "2026-12-17T15:35:00+00:00",
-          "category": "BTC"
-        },
-        {
-          "title": "이더리움, S&P 블록체인 위험 평가서 최상위…12개 항목 모두 1점",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0NGVsam9zRjM1SEV5ekNUVG1qeUczQnhSSHdWc1VvQkRIQl9adHJOTTFCNE9fRHdDX1hxbWplM2d6UjJ2andHay02bV81cGdD?oc=5",
-          "source": "블루밍비트",
-          "published_at": "2026-12-17T15:32:01+00:00",
-          "category": "ETH"
-        },
-        {
-          "title": "비트코인 반감기 다가오는데…채굴업계 수익성 '빨간불'",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE41Xy1mYWt6YlZNSmNBN2xIWEJNSGh1NGtJZ1h3R3J1YTd6Tm9JMHhPck85NmNnTWVocGkyWGhrY1dkeUVqZzJ4SmE1UW9rTFIxQkN0NkM2UXJJUTBpQVpETWtsdnJhZ1hzWWVCeXBabDlRUEU?oc=5",
-          "source": "디지털투데이",
-          "published_at": "2026-12-17T15:15:00+00:00",
-          "category": "BTC"
-        },
-        {
-          "title": "비트코인 전일비 3.39% 상승…김치 프리미엄 0.61% 기록",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5kTjRiZ1Zna3BLOHBMTXZCOXVYclpzMm5KbHFJZnBTZEU3S1hwcWFZd3hGUkk3ZEJzZk9WTEZoZTF0OXpZdXlzQkpvcWVhTVk2M3UtOXVEaXFLcUt3R0xORFNEbDQtV2dG?oc=5",
-          "source": "IT타임스",
-          "published_at": "2026-12-17T15:11:20+00:00",
-          "category": "BTC"
-        },
-        {
-          "title": "이더리움, S&P 위험 평가 12개 항목 전부 ‘낮음’…솔라나·베이스는 ‘높음’ 각 1개",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4MkV0aG5zXzNJU1dUVWY3MHAyOEt1Q2hzS0hJTTltanRhQzFUem1fQWR5Umw0MGtiU2p3bHI5eU1lRnI3dml2cndJczlLUzY1bnIxbF93?oc=5",
-          "source": "위키트리",
-          "published_at": "2026-12-17T15:06:00+00:00",
-          "category": "ETH"
-        },
-        {
-          "title": "이더리움, S&P 리스크 평가서 최고 등급…12개 항목 모두 '저위험'",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9WX1R2aHBfR1RDcHAyeVVpVWhjV3dnYXZKLUdjVHpiemtPemxRQjlFNW5ZM0hlNUphRTYxYWpFWkQ4SjVNY1AzMWdRNldrTFNf?oc=5",
-          "source": "블루밍비트",
-          "published_at": "2026-12-17T15:05:00+00:00",
-          "category": "ETH"
-        },
-        {
-          "title": "[자정 시세브리핑] 암호화폐 시장 상승세… 비트코인 46,062달러, 이더리움 1,486달러",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9MZUhEWi0xQ2V0XzBUT0x1N0JBWEZ2dTU4cU8tSWpCa3k3TVNZQTNOOVdmY1NvM3JGVXJCekdnV2ZUa1RzdGd0b0lSelg1ZHdZWmhNUWptaETSAV5BVV95cUxQOWZTWG9fRlBKVUMydFRhU2YwcXk3bHoyUjZRTUYzQ3VRUGVzeEhCd2hmOUg0akR6anlQODZjRFQ4SFM1S1c4RVFRWngxNi1hcFZQS3NjcDJUZHZOWmZn?oc=5",
-          "source": "토큰포스트",
-          "published_at": "2026-12-17T15:04:02+00:00",
-          "category": "BTC"
-        },
-        {
-          "title": "이더리움, 스테이킹 해제 대기 152만개…\"26일→7일 단축 가능\"",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9uZWNuUllkZ2prLXdLYjlQbzNLRU9zZ3hvb0ZvOFdwZXlzSFNzTGJPYmNCaXRWalEydXVFcWJjdWRhelF0MlJWTUhWNjBfRGtC?oc=5",
-          "source": "블루밍비트",
-          "published_at": "2026-12-17T15:03:15+00:00",
-          "category": "ETH"
-        },
-        {
-          "title": "\"비트코인, 없어질 수도 있다\"…가상자산 전문가의 경고",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9EdTVOTnNSTFEzVi01c0N2MlZuLVZ5QVJlSXZ1OHpTZmlVYnZPaXBraDhlYzFwenhVN2Vmb1EwQS1SU2Y5MGFfSUtDSUppdVdtOEM2OFpZUVVxV0NualkwRtIBeEFVX3lxTFBEdFg4VEFfWVE1djl3cXMtV0hFVjByX0kycmxEMlJIZUNWbE9LVGt5VVhPdF9DNE5VYm9CMlJkNWdUdnVoeUs0MTQzV3BzNnJzN0JTLVp1ZUN3MWNEMHlnd2xzdGgwLVJ5dHhrUGFSaTZyb09mc1pIeg?oc=5",
-          "source": "뉴시스",
-          "published_at": "2026-12-17T15:00:00+00:00",
-          "category": "BTC"
-        },
-        {
-          "title": "[시황] 비트코인 4만6000달러 상회…김치프리미엄 0.73%",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5US2lyX1NLRG5nZDFCVTlMbWlCYXRmUlZLd0xwRzlmS2lYNkZBOEtzd3F0d2R0NkVRX2dWa0FmbEtwRG1uNHRMOWlnT0dpdzdS?oc=5",
-          "source": "블루밍비트",
-          "published_at": "2026-12-17T14:58:17+00:00",
-          "category": "BTC"
-        },
-        {
-          "title": "비트코인(BTC) 4만5000달러선 공방…양자컴퓨터 보안 변수에 이더리움(ETH)·엑스알피(리플)XRP 차별화",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UR1FWaEtjdDVPLXFiTExQRWRSOHc5Ql9RTkhidEFBdmNOaHdsVS0zUXdfUjdMT2c0d1pqdmtXWlAyRmxWNWY0UkVObnl0NWlrM0ZxVnMzS3F1UDRsZWNTY2MyZ0Q4M1U?oc=5",
-          "source": "제민일보",
-          "published_at": "2026-12-17T14:57:40+00:00",
-          "category": "BTC"
-        },
-        {
-          "title": "이더리움 가격이 10% 상승",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1oVG1JLWczLWxVYm5hYmNzckRWekRkN3FMMzJRZFh5NURVdnZZb25oODQzNWpNc1BSTE1UVHl4dmZNS0FFMkRNYkxQNjhZbTl6MTdFYTVhRlVSVU9tNTNNTjlCT3o0Ty1NZkpGbGZKUlZ2YTQ?oc=5",
-          "source": "Investing.com 한국어",
-          "published_at": "2026-12-17T14:56:00+00:00",
-          "category": "ETH"
-        },
-        {
-          "title": "올해 암호화폐 해킹 피해 100억弗 '역대 최대'…北 소행만 80억弗 추정",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVRzhCdFNIelhPT21ka1dvZ1ZyZUNaeDJCd0tYekdYZGZHOHBLUzducEQ3aGpjX084eVVwZXUxcHltdzZQUXpyRUhWR0d5MGFZWDBHdXE1Um5GZw?oc=5",
-          "source": "한국경제",
-          "published_at": "2026-12-17T14:35:00+00:00",
-          "category": "ALT"
-        },
-        {
-          "title": "\"알트코인 상승에도…비트코인 도미넌스 여전히 높아\"",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1LOXhfcEVMR2RmOThRdzFuOUxOUXhYU3RzQnB0MTJLSWJKX2VQOWM3azQ4aDZPUGVMTDlLbW1pbUItaUhud1h6bXJLTUNUVUo4OVhEOTREcVd4cmNVWkgtdW9GcmZMRTJFY0JnTA?oc=5",
-          "source": "TradingView",
-          "published_at": "2026-12-17T14:31:24+00:00",
-          "category": "BTC"
-        },
-        {
-          "title": "암호화폐 관련 보안 우려가 커지면서 MARA 홀딩스(MARA) 주가가 공정 가치보다 높게 형성될 수 있다",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQY0t0cjNTYThWTnk0WU1tNWxzTUpycWdFbGd4TFBBUGpaSHZvNkU2YzlGM25KTjlnNHNDZG5yWndKUHp6SVJwcXRTamlCeVE5X2lpZVIyTGRqSDBtRnM0VWZObGlzQmFQNVJ4ZElpQUM3eElmaWVjX19DX25sT0E1LUgwaE9WTEUzUHd2UjJ4UDFQTUYxNnc?oc=5",
-          "source": "Simply Wall St",
-          "published_at": "2026-12-17T14:13:01+00:00",
-          "category": "ALT"
-        },
-        {
-          "title": "솔스트래티지, 솔라나 6.9만개 팔았다…\"추가 매도 가능성\"",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5xeXFPM2tJRlpoRkRDNTZ6RXMzcTF5Y3hBa3czTjJXTVJWWVNpZ2t4Tk5qaXJLSW92TkFqdkhUa3h6T1VibUlRb0N5VU42Y3hz?oc=5",
-          "source": "블루밍비트",
-          "published_at": "2026-12-17T14:12:42+00:00",
-          "category": "ALT"
-        },
-        {
-          "title": "비트코인 단기 보유자 투매, 2022년 중반 수준 도달",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUUZKUDZlb29HSHdnNzNOY0hkdUxURjNnYnZtOGxvZEE2R3ktd0VfXzc1NWtHclNHd1hGcnhCT2RhRVpnOE5mblNyU2VzRG14VDBIblgwbmhpTXB5enpfWk91OTFJWXh4aGVsb0hwZURRYTBRMUFMRUhCVWg2VWFRYVBiRk9HRkpBMEs1QVE5b0c3enNrQm00?oc=5",
-          "source": "CoinMarketCap",
-          "published_at": "2026-12-17T14:00:00+00:00",
-          "category": "BTC"
-        },
-        {
-          "title": "트럼프 관련 비트코인 기업의 추락…투자자 29억 달러 손실, 가상자산 담보대출 부담 가중",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03RkxheUdDNHdKLTdWRzBFNnJnOXdOVHlubWU3MENXQkFHWERrZ2prcG1DT1JUWDlPR3JwTzF5LTVILXo0R0dWRmRuVXBieFlxZFJ5Zkg3MlpOdENURW55YzFNN0VqRUE?oc=5",
-          "source": "제민일보",
-          "published_at": "2026-12-17T13:52:25+00:00",
-          "category": "BTC"
-        },
-        {
-          "title": "CleanSpark, 텍사스 전력 승인·비트코인 3억 7,200만 달러 매각에 상승",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxZEFQNFhwVzVZNW4xREtDSE5vVTRDTnFYbTV5d1lzOE5HNWdxUzNvOXFWVk1fYmNKaWFjZnU5d3NrdWNkS2pHY1FfUEVLeHlFendvN3dBR2tQT1JGS2xrM3VpT1l4Tjg2VWtWMGVWTTA?oc=5",
-          "source": "Investing.com 한국어",
-          "published_at": "2026-12-17T13:44:00+00:00",
-          "category": "BTC"
-        },
-        {
-          "title": "암호화폐 업계의 잃어버린 5년, 무엇이 투자자를 다시 돌아오게 할 것인가?",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQUFvMGZmcC1sc0Z5U2lvUzBFbG93Y0d6UHdHeFg3SkNpYVhRUV9vU3J5QkFJZXpud2t2TWxEUmtRRzhVZE5JdldCeHhBTUQwZEdaODJZYnZMclN2a2JMU1pSUHNVOEloZ1JOdXd1eUtpc2N1ZmFZYUpMUl9BR2VzUU1ITk1HcnJESUVTd2NjUkZTRjd3RnI0V082bndrbW1WQ01Ga21OTQ?oc=5",
-          "source": "深潮TechFlow",
-          "published_at": "2026-12-17T13:42:56+00:00",
-          "category": "ALT"
-        },
-        {
-          "title": "[이슈+] EU, 가상자산 우회차단 수단 첫 국가 단위 발동...대상은 키르기스스탄",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3NzNwQUJJVGtJd3NNbmFBdzFPNEEtZG13S0dpTk50ZjJWczdyT05YaDM4aEVTU0M0UEJuX0Y2ckFFX0ljbS03Vk1Kd3NDVHVjazBoajZFU1BOeDdCbnFSVVlhd2gyNVhSWkdFUjVOM3A?oc=5",
-          "source": "비즈트리뷴",
-          "published_at": "2026-12-17T13:31:48+00:00",
-          "category": "ALT"
-        },
-        {
-          "title": "비트코인 공포지수 70%로⋯선물 80만BTC 육박",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBZNDYtdzFlX09wcmtlUTZYSnZfTUhub0QzWDlXZEdJMTFzZTQ1VGZwYnVQN3JSRGJDb1drTXphTmFqa2hYTE90cFVzQUVNTWVwLXdva0hsY1Y?oc=5",
-          "source": "블록미디어",
-          "published_at": "2026-12-17T13:12:56+00:00",
-          "category": "BTC"
-        },
-        {
-          "title": "비트코인 폭락에 트럼프家 기업 투자자 3.9조 손실",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA3dXJZcFlEWjZUaHRMTGNsclZGdERRcjVybDV0a21DMW14TzBnaERPdHBBMF9HZXowRFBTeTUwVmkxbF92a1JzcU0zRE5YX0dHR3I2c2tKUHY?oc=5",
-          "source": "뉴스1",
-          "published_at": "2026-12-17T13:11:03+00:00",
-          "category": "BTC"
-        },
-        {
-          "title": "[시세] 밈코어(M) 7% 하락…비트코인 4만 4,000달러 시험대",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5ldnpya0phU1YwdjRhV3NXWm1UMjY0VmMxanJDM3F5dVBQV19IcmtGMkh0QzAxZi1uSHFVdHNnWS0zUXVRS3lPWm13?oc=5",
-          "source": "코인리더스",
-          "published_at": "2026-12-17T13:06:33+00:00",
-          "category": "BTC"
-        },
-        {
-          "title": "CleanSpark, 텍사스 585MW 기저부하 분류 확정…비트코인 3억7200만 달러 매각",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLSWtPUEZWRXdtY1B3TUd5ODJ2bjg2LWZEOFU0Q2lpTm16OHJuY29yNV9yTGFCSG1WdGd4Rl9tLWRvQ3ZsNlJPQnhKcU5hUnRtdUhncGZLdFB1WVVfNmc3My1HcHNHQ3gxajZKZjExNGQ?oc=5",
-          "source": "Investing.com 한국어",
-          "published_at": "2026-12-17T13:05:00+00:00",
-          "category": "BTC"
-        },
-        {
-          "title": "크라켄 모회사 페이워드, xPO 플랫폼 출시…토큰화 비상장주식·상장 전 투자 지원",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVG03TVpMMjhUVmltWWZzRFRneGQtYlZMVjlQRENHY3AxUHV3UlBYUC1hZllsTU11Mm9iQVNHMjdXbW9Va0oyQVAxWEFOYkl6SHdab1NuNFY5OVVzN2RseVdNbFlQbGtfbGdtX3hYTXdoTEQ1WVNzeVR2REhSU1dfOTVyNE1RbEotV3E4ZF82R2ViUG9Dd0thcHlDZ0xNN1BaMWhFWktDRFhQWFNlUk5pQlUxcEcyWEpWZm1aWi1aMVZkakFrZDdWY05XaFkxa3I5YkxRc2lKVFl4NE9vVVg5RDAwX2lqUQ?oc=5",
-          "source": "CoinDesk",
-          "published_at": "2026-12-17T13:03:59+00:00",
-          "category": "ALT"
-        },
-        {
-          "title": "비트코인 떨어지더라니…트럼프 일가 코인·관련주 평가액 88% ‘뚝’",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCWWVGdVZ4ZE5WOXFYOWktOXVRU3pZR05ZZ000Q2FZM01BbTZFQWdzX1dLRTZWc192WEF0a1Q1TlFnc203YXhwdzNuSGlsM1lfdnc?oc=5",
-          "source": "매일경제",
-          "published_at": "2026-12-17T12:59:37+00:00",
-          "category": "BTC"
-        },
-        {
-          "title": "솔라나 \"내년 1분기 중 양자내성 블록 확정성 도입\"",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSlV4Z0duUlJheWNVTldGN2RST3hacEZUOWhIMHRSUEpZWlRoRTM5WDdfZVhrekM3UnQwb2ZHRWlaUy1KODBSTU1udElSbm1ad09BU0luRUI4NVVIamFvVV9IZTRiMUpDVWhoZXozRWhpbE9YZlR1b1VMQ3RGejFtbA?oc=5",
-          "source": "이데일리",
-          "published_at": "2026-12-17T12:40:32+00:00",
-          "category": "ALT"
-        },
-        {
-          "title": "‘천만 원 주면 비트코인 7개’…코인사기에 묶인 200억 원",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBxUHU1dzVMbDRnd2Y2SDJoRXh5MTB0NnZRTEhkWGhnTDJiZEpsN1JyNllCWC1EZkpFcXFNeDhYVVRYWHpjUWJnT1NlN1kxbjd4QWRMczVYWG1UX1F2RVFNdi04UU12QQ?oc=5",
-          "source": "KBS 뉴스",
-          "published_at": "2026-12-17T12:34:00+00:00",
-          "category": "BTC"
-        },
-        {
-          "title": "[크립토 데일리] BTC에 가장 무서운 신호 등장…과거엔 강세로 전개",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObTFKcWc3UjNlNmlNNGVqZGtjZ2tSVVhJYWtDUjQzNXBGdlV5NDE3RjFLZG1icE9yRkhiSjRISHczdGt2a3YzeWVfMkpwdVRLTDhQYkVJd01HVGFVYXNXNktCdWJoRmtSYmd1dFRxd0VvSHBjX2dOTWs5VzVTcXRjcWp5T005UHhMd19ycUdYS1ZXcHkzNTlXbEtCV3dxR0NTVDd6eUhPUnFqcGRJZ0hGX2Fn?oc=5",
-          "source": "CoinDesk",
-          "published_at": "2026-12-17T12:26:31+00:00",
-          "category": "ALT"
-        },
-        {
-          "title": "CZ \"개인 보유 BNB 평가액, 비트코인보다 훨씬 커\"",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE40dmdfaHNVcUJ6bmVNa1V6cnNXNGR6UEkydzRReHFrRXh0QXFHZUNfU1pnY1h5SXpoSjBCTnh1YkE4RmUyZVRKc1FJUXJwZF9J?oc=5",
-          "source": "블루밍비트",
-          "published_at": "2026-12-17T12:22:30+00:00",
-          "category": "BTC"
-        },
-        {
-          "title": "비트코인 2만 달러 붕괴·스트래티지 파산 위기…피터 쉬프의 잔혹한 2027년 전망",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE81Z0RqTXNFZi1MQnUyUkZqOGM3dHA0WlNaMzFnbThQZVZYY2htM3RaR0t2cFZwaVNaNVdOSXVPa2VJR05rVUtGeVln?oc=5",
-          "source": "코인리더스",
-          "published_at": "2026-12-17T12:05:00+00:00",
-          "category": "BTC"
-        },
-        {
-          "title": "비트코인 4만 5,000달러 반등, 데드캣 바운스인가…결국 3만 2,000달러까지 추락할까",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAyMlZPZldXQ3BCWnQydmRWbFV2dXlobm1PSTJKbmVDYTB4aHE2Zk4zTldnaER1SFByMmZPZ3ZpZjc3SW1qbHhxNGlR?oc=5",
-          "source": "코인리더스",
-          "published_at": "2026-12-17T12:02:00+00:00",
-          "category": "BTC"
-        },
-        {
-          "title": "비트코인의 '잔인한 연말'…ETF 16억 3,000만 달러 이탈에 달러 21개월 최고",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE50MUpFSWc5V2xGU1BJSEVqYkQ3T21UaUZyUldCZmdSZTBUdVZ4UmdjQzdwQy12TkJXTXhqeC1HeFR1NlZHUjFmREtB?oc=5",
-          "source": "코인리더스",
-          "published_at": "2026-12-17T11:59:00+00:00",
-          "category": "BTC"
-        },
-        {
-          "title": "크립토퀀트 \"비트코인, 3만달러대 추락할 수도\"…장기 통계는 반등 가능성",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8zMTBYUE5CdkxJLU4xMS04WHJlb0lXQU1hVzRWUTdfd1JLTE1yNHFNYVctZWwteWIzdnRFM2p1TjlaNUZhd01TaVZkdkZraUV1bzBKTG9Rb2U?oc=5",
-          "source": "블록미디어",
-          "published_at": "2026-12-17T11:30:27+00:00",
-          "category": "BTC"
-        },
-        {
-          "title": "[코인 시황] 비트코인, 4만5000달러선 등락…양자컴퓨터 공포에 알트코인보다 더 떨어져",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE00S1dvWjJrZFdaalM2d1FQbDJuUjdvS2c2dk1uTlNvS1RGRldCQVNtVUpIN0YzYzZIeE9XS2JHVW1RRVoxekluSXN2LUMwNG5MYTVteTQ2ZWU5ZTVF?oc=5",
-          "source": "뉴스핌",
-          "published_at": "2026-12-17T11:05:00+00:00",
-          "category": "BTC"
-        },
-        {
-          "title": "비트코인 1분 만에 660달러 급락, 4만 3,359달러로 12월 이후 최저 경신",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zX3NUcThwbllnWVJYdkJPVFhuY29yYnk2NFJfd1NIZDdZM1RwVmxDSFZHYkx1ODlCNVlzYnZ3MG91M0NtTjhfal9tV3JoUHdMNkIwX21B?oc=5",
-          "source": "위키트리",
-          "published_at": "2026-12-17T11:03:00+00:00",
-          "category": "BTC"
-        },
-        {
-          "title": "암호화폐 시장, 24시간 동안 레버리지 포지션 4억5964만달러 청산",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCRVY5T3ktRkN3SmVVemN1QTFxaGhjZXJ6WGFyMVRWVU1BaWxDYlhnLUx2WGVJWGVFR2tBaUdNYjkzcV80VWtTSjlqNl9aaUxNclNTNFlka3XSAV5BVV95cUxPZlJyMUFNRkNhdFlUbm1rY0xGYnNYcDh2YWtHLUZURFVxYXlwMlBPNTFBTXcxam42ajJtM05rMFdvSDhvandzLWR3dDdLR0h3NHpHVmJHWUZxZUVCVkVn?oc=5",
-          "source": "토큰포스트",
-          "published_at": "2026-12-17T11:01:28+00:00",
-          "category": "ALT"
-        },
-        {
-          "title": "AI·암호화폐에 양자컴까지…프랭클린템플턴이 꼽은 '21세기 게임체인저'",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBmMm5NcFFhaVY1YnJ5SFpqdTNxSVY1YTl4ZUxvWlk4SklvOXY4dS1UZWZaOGhSRnNTMHA3WnFBczBFOUVDNFN6bUtiTzFPSHh3RHg1TXN4RWFYNEdPSU5xM0pxbmVlNVFINndxMlJLMEZLenc?oc=5",
-          "source": "디지털투데이",
-          "published_at": "2026-12-17T11:00:00+00:00",
-          "category": "ALT"
-        },
-        {
-          "title": "멀티버스엑스(EGLD) 유의 딱지 뗐다…3개 거래쌍 해제",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1KZnhvSHJ1SlZWMHF3TUxJVVMtTl9QSUxOZ2JLbnVJT1NHOHJ4WHRJQmhGeG0yWmRTUzFXRWhHSzB4TW9DUFR1MHNB?oc=5",
-          "source": "코인리더스",
-          "published_at": "2026-12-17T10:47:16+00:00",
-          "category": "ALT"
-        },
-        {
-          "title": "카바 거래유의 1월 셋째 주까지…업비트 ‘추가 검토’",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBfSGY0SmZWY0MtaDlZTU15dklyTG9YS2ZFZ1VXWVJ1MGx2LVNOaGtZamJUUEpEQ3pnNVJtbkN4Rk1IMkYzU2E5blZn?oc=5",
-          "source": "코인리더스",
-          "published_at": "2026-12-17T10:46:34+00:00",
-          "category": "ALT"
-        },
-        {
-          "title": "업비트 레이 거래 1월 18일 종료…출금은 2월 17일까지",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9CbXdTNnN6LUxFYXVLMlh3SWZsR1M5X0RJYXBEeS1CSnlIVW1xZmlPOUZsY3hfV2t0YUh5RlVaNndqOXpoZ01VaW9n?oc=5",
-          "source": "코인리더스",
-          "published_at": "2026-12-17T10:45:55+00:00",
-          "category": "ALT"
-        },
-        {
-          "title": "‘사면초가’ 비트코인 올해 49.8% 급락…2018년 약세장보다 더 떨어졌다",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9KWE0wZGhsYmF1Ym5Ic3dnNGdaNnlHZTgwa0NoVkhSVWhsUFE5NG5SWGFRemZHQ1RkcE4xcDg1MXBzRzVINkIxYzVwUmdDdTVoQlNtaDlPOUc?oc=5",
-          "source": "블록미디어",
-          "published_at": "2026-12-17T10:30:30+00:00",
-          "category": "BTC"
-        },
-        {
-          "title": "XRP 사상 최고가 대비 80% 폭락! 바이낸스 거래 활동마저 8년 만에 최저",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBmLW5HMFg2Y2JTTVNFb3pvRUdSSk1OUXRfQTRvZkxzejVscldEQVdqV3BCbUNkREJwNWMwUHU1V05LYURlZnVyZkJR?oc=5",
-          "source": "코인리더스",
-          "published_at": "2026-12-17T10:24:00+00:00",
-          "category": "ALT"
-        },
-        {
-          "title": "비트코인 '300억 달러 대이동'…양자컴퓨터 공포에 고래들이 움직였다",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBCeGJ6LU5Ia25wYU5SakNIVjJRMmhERVhjeExQSnlPeVZmMmtZa2hjZF9Rem1ET2d0YkZPajhPU2JvT1NZcVFLcnBn?oc=5",
-          "source": "코인리더스",
-          "published_at": "2026-12-17T10:17:00+00:00",
-          "category": "BTC"
-        },
-        {
-          "title": "[암호화폐] 비트코인, 2주 만에 26% 급락…3년 만에 알트코인보다 더 떨어졌다",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5OTGZuWHU4aVcyYlU2RjYycDVCWnk3eXdTTG02TXB3U0hiUHVuRW5QeDluTWhhOWg4SmhaWm5kaWQxcXZFNzJQVjZ4U1JEbDZQamowZWx1ZGdVdVM1X1B4ZzROZTUzN1NOdFNjUTJOZ2U?oc=5",
-          "source": "굿모닝베트남미디어",
-          "published_at": "2026-12-17T10:02:29+00:00",
-          "category": "BTC"
-        },
-        {
-          "title": "[코인 예측] 비트코인(BTC) 3만 7,500달러 추락 확률 22%…12%p 증발",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBibkVNeGlucFBZUkt4eXJrYXJZOFJsTWxPZnl0NnNKUGZaUmQteEQwN0JVNUxMeUZ2OHpNeGlsLWpsR0ZVei16dWhn?oc=5",
-          "source": "코인리더스",
-          "published_at": "2026-12-17T10:02:14+00:00",
-          "category": "BTC"
-        },
-        {
-          "title": "4대 거래소 비트코인 김프 평균 '1.06%'",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE12QUFiWlYzTFZfZkpfMkpPbmQ1NW5iZVg0VFJjdEh5MzAwVUZCQTdwTmNNTTJlTlhPal9EN0QxWUozZnBvcmN5cy1tSWx3YlRDT0FRRDZYelZPZjVPY2JvdnF4bzhGTGRiSlE0bzIxQTFyQQ?oc=5",
-          "source": "디지털애셋",
-          "published_at": "2026-12-17T10:00:00+00:00",
-          "category": "BTC"
-        },
-        {
-          "title": "\"구글 양자컴퓨팅 돌파구에 비트코인 보안 논쟁 재점화\"",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1EQzR5aFhaMWs2UllWMU1oT2ZsS2pDUDlNTWRWcnh3QUVMX0xBMGw0R0xmcGViUjVzMmxEb3lSbDRaUWdkTV9VSUZ0Z21aUTl1cFFjRzZLbmxJQVZZbWo3SWhNdk5iQ2ZWOFZwcA?oc=5",
-          "source": "TradingView",
-          "published_at": "2026-12-17T09:58:05+00:00",
-          "category": "BTC"
         }
       ],
-      "news_updated_at": "2026-12-17T21:59:25.323646+00:00",
+      "news_updated_at": "2026-12-18T01:28:20.596904+00:00",
       "quotes": [
         {
           "name": "비트코인",
           "symbol": "KRW-BTC",
-          "price": 62136000.0,
+          "price": 61420000.0,
           "currency": "KRW",
-          "change_pct": 2.70413223,
-          "as_of": "2026-12-17T21:59:25.392000+00:00",
-          "fetched_at": "2026-12-17T21:59:25.662060+00:00",
+          "change_pct": 1.07126989,
+          "as_of": "2026-12-18T01:28:19.327000+00:00",
+          "fetched_at": "2026-12-18T01:28:20.780657+00:00",
           "source": "업비트 · UTC 0시 기준 등락",
           "stale": false
         },
         {
           "name": "이더리움",
           "symbol": "KRW-ETH",
-          "price": 2012000.0,
+          "price": 1966000.0,
           "currency": "KRW",
-          "change_pct": 7.708779440000001,
-          "as_of": "2026-12-17T21:59:20.549000+00:00",
-          "fetched_at": "2026-12-17T21:59:25.662066+00:00",
+          "change_pct": 0.87224218,
+          "as_of": "2026-12-18T01:28:18.937000+00:00",
+          "fetched_at": "2026-12-18T01:28:20.780666+00:00",
           "source": "업비트 · UTC 0시 기준 등락",
           "stale": false
         },
         {
           "name": "리플",
           "symbol": "KRW-XRP",
-          "price": 1055.0,
+          "price": 1047.0,
           "currency": "KRW",
-          "change_pct": 4.66269841,
-          "as_of": "2026-12-17T21:59:25.068000+00:00",
-          "fetched_at": "2026-12-17T21:59:25.662071+00:00",
+          "change_pct": 1.3552758999999999,
+          "as_of": "2026-12-18T01:28:20.290000+00:00",
+          "fetched_at": "2026-12-18T01:28:20.780671+00:00",
           "source": "업비트 · UTC 0시 기준 등락",
           "stale": false
         },
         {
           "name": "솔라나",
           "symbol": "KRW-SOL",
-          "price": 78250.0,
+          "price": 76300.0,
           "currency": "KRW",
-          "change_pct": 5.033557050000001,
-          "as_of": "2026-12-17T21:59:04.212000+00:00",
-          "fetched_at": "2026-12-17T21:59:25.662074+00:00",
+          "change_pct": 0.3287311,
+          "as_of": "2026-12-18T01:28:11.676000+00:00",
+          "fetched_at": "2026-12-18T01:28:20.780675+00:00",
           "source": "업비트 · UTC 0시 기준 등락",
           "stale": false
         }
